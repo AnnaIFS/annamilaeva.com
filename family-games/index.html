@@ -464,7 +464,7 @@ h1,h2,h3,p{margin:0}
 .hbtn .i{width:18px;height:18px}
 #talk .hbtn{background:#3D312A;color:#FAF7F2;box-shadow:none}
 @media (max-width:390px){.bar-title{font-size:14px;line-height:18px}.hbtn{padding:0 10px 0 7px;font-size:12px}}
-@media (max-width:359px){.sq.free .fp{left:4px;right:4px;bottom:4px;padding:3px 2px 4px;font-size:9px;line-height:11px;letter-spacing:.02em}.sq > .i{top:3px;right:3px;width:12px;height:12px}}
+@media (max-width:359px){.sq.free .fp{left:4px;right:4px;bottom:4px;padding:3px 2px 4px;font-size:8.5px;line-height:11px;letter-spacing:0}.sq > .i{top:3px;right:3px;width:12px;height:12px}}
 .tile .tl{font:500 13px/17px var(--text);opacity:.92}
 .hook{font:italic 600 18px/24px var(--display);color:#A94A22}
 .together{font:700 18px/24px var(--text);color:#7A3418}
@@ -539,8 +539,8 @@ h1,h2,h3,p{margin:0}
     </div>
     <button class="tbtn center" type="button" id="try">Try the parts game first, no email<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chev"></use></svg></button>
     <ul class="glist" aria-label="The four games">
-      <li style="--dot:#A94A22"><span><b>Family Charades</b>Phone on your forehead. The others act. You guess.</span></li>
-      <li style="--dot:#5F7A61"><span><b>Family Dinner Bingo</b>Tap what happens at the table. Three in a row wins.</span></li>
+      <li style="--dot:#A94A22"><span><b>Family Charades</b>Phone on your forehead. Everyone else acts. You guess.</span></li>
+      <li style="--dot:#5F7A61"><span><b>Family Dinner Bingo</b>Tap what happens. Three squares in a row wins.</span></li>
       <li style="--dot:#2B211C"><span><b>Questions for the Table</b>Questions that bring out the family stories. Anyone can pass.</span></li>
       <li style="--dot:#E8A020"><span><b>Which Part of You Came to Dinner?</b>Find the part of you that showed up. Then a 30-second reset.</span></li>
     </ul>
@@ -556,13 +556,13 @@ h1,h2,h3,p{margin:0}
   <div class="body">
     <h1 class="h1">Pick a game</h1>
     <div class="tiles" id="tiles">
-      <button class="tile s-terra" type="button" data-go="charades" style="--tr:-2deg"><span class="arch a-wide" style="--fx:49%;--fy:30%"><img src="img/s_daniel_phone.jpg" alt=""></span><span class="tn">Family Charades</span><span class="meta">3+ players &#xB7; 90-second turns</span><span class="tl">Phone on your forehead. The others act.</span></button>
-      <button class="tile s-sage" type="button" data-go="bingo" style="--tr:2deg;animation-delay:50ms"><span class="arch a-wide" style="--fx:56%;--fy:37%"><img src="img/s_priya_bingo.jpg" alt=""></span><span class="tn">Family Dinner Bingo</span><span class="meta">Everyone &#xB7; all day</span><span class="tl">Tap what happens. Three in a row wins.</span></button>
+      <button class="tile s-terra" type="button" data-go="charades" style="--tr:-2deg"><span class="arch a-wide" style="--fx:49%;--fy:30%"><img src="img/s_daniel_phone.jpg" alt=""></span><span class="tn">Family Charades</span><span class="meta">3+ players &#xB7; 90-second rounds</span><span class="tl">Phone on your forehead. Everyone else acts.</span></button>
+      <button class="tile s-sage" type="button" data-go="bingo" style="--tr:2deg;animation-delay:50ms"><span class="arch a-wide" style="--fx:56%;--fy:37%"><img src="img/s_priya_bingo.jpg" alt=""></span><span class="tn">Family Dinner Bingo</span><span class="meta">Everyone &#xB7; all day</span><span class="tl">Tap what happens. Three squares in a row wins.</span></button>
       <button class="tile s-night" type="button" data-go="talk" style="--tr:-2deg;animation-delay:100ms"><span class="arch a-wide" style="--fx:48%;--fy:34%"><img src="img/s_tom_story.jpg" alt=""></span><span class="tn">Questions for the Table</span><span class="meta">2+ players &#xB7; after the meal</span><span class="tl">Easy questions. Anyone can pass.</span></button>
-      <button class="tile s-gold" type="button" data-go="parts" style="--tr:2deg;animation-delay:150ms"><span class="arch a-wide" style="--fx:50%;--fy:27%"><img src="img/s_kate.jpg" alt=""></span><span class="tn">Which Part of You Came to Dinner?</span><span class="meta">Just you &#xB7; 1 minute</span><span class="tl">Find the part of you that showed up.</span></button>
+      <button class="tile s-gold" type="button" data-go="parts" style="--tr:2deg;animation-delay:150ms"><span class="arch a-wide" style="--fx:50%;--fy:27%"><img src="img/s_kate.jpg" alt=""></span><span class="tn">Which Part of You Came to Dinner?</span><span class="meta">Just you or the whole table &#xB7; 2 minutes</span><span class="tl">Find the part of you that showed up.</span></button>
     </div>
     <div class="invite">
-      <p>Playing bingo? Send it before the first &#x201C;What do you do again?&#x201D;</p>
+      <p>Playing bingo? Send everyone their card before the first relative asks &#x201C;What do you do again?&#x201D;</p>
       <button class="btn sage" type="button" id="invite"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-share"></use></svg>Send bingo to the family chat</button>
     </div>
     <div class="gifts">
@@ -617,7 +617,7 @@ h1,h2,h3,p{margin:0}
       <p class="lab" id="ch-who">Guesser 1</p>
       <div class="score"><span id="ch-final" class="num">0</span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span class="sr">guessed</span></div>
       <p class="quip" id="ch-line"></p>
-      <div id="ch-away" class="stack-s"><p class="lab">The ones that got away</p><ul class="away" id="ch-away-list"></ul></div>
+      <div id="ch-away" class="stack-s"><p class="lab">The ones you passed</p><ul class="away" id="ch-away-list"></ul></div>
       <div id="ch-gotbox" class="stack-s"><p class="lab">Guessed</p><div class="chips-list" id="ch-got-list"></div></div>
       <div class="board" id="ch-board"></div>
       <button class="tbtn center" type="button" id="ch-endgame">End game and see the winner<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chev"></use></svg></button>
@@ -649,9 +649,9 @@ h1,h2,h3,p{margin:0}
       <ol class="steps" style="--nb:#5F7A61;--nf:#FFFFFF">
         <li><span><b>Everyone opens their own card when people arrive.</b> It runs until the last goodbye.</span></li>
         <li><span><b>When it happens,</b> tap the square and say it out loud.</span></li>
-        <li><span><b>Three in a row?</b> Shout &#x201C;Bingo!&#x201D; and show your phone.</span></li>
+        <li><span><b>Three squares in a row?</b> Shout &#x201C;Bingo!&#x201D; and show your phone.</span></li>
       </ol>
-      <p class="hint">Every square is a moment, never a person.</p>
+      <p class="hint">The squares are things that happen, never about one person. Phones down during the meal. Your card waits.</p>
       <button class="tbtn" type="button" data-help="bingo">How to play<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chev"></use></svg></button>
     </div>
     <div class="bprog"><span class="goal" id="bn-goal">Your card</span><span class="dots" id="bn-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="num" id="bn-count">0 of 8</span></div>
@@ -682,7 +682,7 @@ h1,h2,h3,p{margin:0}
       <h2 class="h1">Easy questions. Real family stories.</h2>
       <ol class="steps" style="--nb:#E8A020;--nf:#2B211C">
         <li><span><b>Pick a level:</b> Light, Stories, Deeper or New Year.</span></li>
-        <li><span><b>Read it out and answer.</b> Then hand the phone on.</span></li>
+        <li><span><b>Pick one of the two questions.</b> Read it out, answer, then hand the phone on.</span></li>
         <li><span><b>Anyone can pass.</b> No reason needed.</span></li>
       </ol>
       <button class="tbtn" type="button" data-help="talk">How to play<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chev"></use></svg></button>
@@ -712,7 +712,7 @@ h1,h2,h3,p{margin:0}
       <h2 class="h1">Something triggered you?</h2>
       <ol class="steps" style="--nb:#E8A020;--nf:#2B211C">
         <li><span><b>Everyone has parts.</b> Part of you loves this. Part of you wants a nap.</span></li>
-        <li><span><b>Meet the parts one by one.</b> Tap &#x201C;That&#x2019;s me!&#x201D; on yours.</span></li>
+        <li><span><b>Meet the parts one at a time.</b> Tap &#x201C;That&#x2019;s me!&#x201D; on yours.</span></li>
         <li><span><b>Read the gift it brings.</b> Then try the 30-second reset.</span></li>
       </ol>
       <button class="tbtn" type="button" data-help="parts">How to play<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chev"></use></svg></button>
@@ -1015,25 +1015,26 @@ const LAST={q:"One word for today. Go round the table.",who:"Last question \u00B
 const HELP={
 charades:`<h3>How to play: Family Charades</h3>
 <h4>Who plays</h4><p>Three or more. One person guesses. Everyone else acts.</p>
-<h4>Get ready</h4><ul><li>Pick a round: 90 seconds, 2 minutes, or no timer for small kids.</li><li>The guesser taps \u201CI\u2019m the guesser. Start\u201D. A 3-2-1 countdown begins.</li><li>The first time, a practice card shows how it works. No timer.</li><li>Lift the phone to your forehead, screen facing the room. No peeking.</li></ul>
+<h4>Get ready</h4><ul><li>Pick a round: 90 seconds, 2 minutes, or no timer for small kids.</li><li>The guesser taps \u201CI\u2019m the guesser. Start\u201D. A 3-2-1 countdown begins.</li><li>The first time, a practice card shows how it works. No timer.</li><li>Lift the phone to your forehead, screen facing out. No peeking.</li></ul>
 <h4>Acting</h4><ul><li>A family moment shows on the screen, like \u201CGrandpa\u2019s glasses are on his head\u201D.</li><li>Everyone else acts it out. Sounds are fine. Words are not.</li><li>No pointing at the screen.</li></ul>
 <h4>Scoring</h4><ul><li>Got it? Tap the bottom half of the screen. One point.</li><li>Too hard? Tap the top half to pass. No point lost.</li></ul>
-<h4>The timer</h4><p>A bar shrinks as time runs out. The screen pulses in the last 10 seconds.</p>
-<h4>Next turn</h4><p>Tap \u201CNext guesser\u201D and hand the phone on. The game keeps everyone\u2019s score. When you\u2019re done, tap \u201CEnd game\u201D to see the winner.</p>
+<h4>The timer</h4><p>A bar shrinks as time runs out. The screen pulses in the last 10 seconds. At zero you get one last chance at the card on screen.</p>
+<h4>Next guesser</h4><p>Tap \u201CNext guesser\u201D and hand the phone on. The game keeps everyone\u2019s score. When you\u2019re done, tap \u201CEnd game and see the winner\u201D.</p>
 <h4>Big group?</h4><p>Play in two teams. Type the team name in \u201CWho\u2019s guessing?\u201D.</p>
 <h4>With small kids</h4><p>Choose \u201CNo timer\u201D. A grown-up can whisper the card to a child who can\u2019t read yet.</p>
 <h4>Your family\u2019s words</h4><p>Tap \u201CAdd our family\u2019s words\u201D to mix in the pet\u2019s name, the famous dish or a family saying.</p>`,
 bingo:`<h3>How to play: Family Dinner Bingo</h3>
-<h4>Before you eat</h4><ul><li>Your card runs from the first hello to the last goodbye, not just the meal.</li><li>Send the link to the family chat. Everyone opens it on their own phone and gets their own card.</li><li>No phone? Share one. Kids can team up with a grown-up.</li></ul>
-<h4>During the meal</h4><ul><li>Put your phone down on the table and enjoy the meal. Your card waits for you.</li><li>When something on your card happens, pick up your phone, tap that square and say it out loud.</li><li>The middle square is free. You made it.</li><li>Tapped by mistake? Tap again to undo.</li></ul>
-<h4>Winning</h4><ul><li>Three in a line wins: across, down or corner to corner.</li><li>Shout \u201CBingo!\u201D, show your phone, and tell the table what happened.</li><li>Keep going. A second line is Double Bingo. A full card makes you a family legend.</li></ul>
-<h4>House rules</h4><ul><li><b>No cheating.</b> Don\u2019t make a square happen on purpose. Fixing someone\u2019s phone is fine. That\u2019s just kind.</li><li><b>Nosy question?</b> You don\u2019t have to answer. Say \u201CTomorrow!\u201D and move on.</li><li><b>Nobody is the joke.</b> Every square is a moment, never a person.</li></ul>`,
+<h4>Before people arrive</h4><ul><li>Your card runs from the first hello to the last goodbye, not just the meal.</li><li>Send the link to the family chat. Everyone opens it on their own phone and gets their own card.</li><li>No phone? Share one. Kids can team up with a grown-up.</li></ul>
+<h4>All day</h4><ul><li>When something on your card happens, tap that square and say it out loud.</li><li>The middle square is already ticked for everyone. You get it for showing up.</li><li>Tapped by mistake? Tap again to undo.</li></ul>
+<h4>During the meal</h4><ul><li>Put your phone down and enjoy the meal. Your card waits for you.</li><li>Something happens while you eat? Say it out loud. Tap it after the meal.</li></ul>
+<h4>Winning</h4><ul><li>Three tapped squares in a row win: across, down or corner to corner. The free middle square counts.</li><li>Shout \u201CBingo!\u201D, show your phone, and tell everyone what happened.</li><li>Keep going. A second row of three is Double Bingo. All eight squares tapped is a full card. You are the family legend.</li></ul>
+<h4>House rules</h4><ul><li><b>Play fair.</b> Tap a square only when it really happens. Don\u2019t make it happen on purpose.</li><li><b>A question you don\u2019t want to answer?</b> You don\u2019t have to. Smile, say \u201CAsk me tomorrow!\u201D, tap the square and change the subject.</li><li><b>Laugh together, not at anyone.</b> The squares are things that happen at family gatherings. They are never about one person.</li></ul>`,
 talk:`<h3>How to play: Questions for the Table</h3>
-<h4>When</h4><p>After the main course, or with dessert, when people sit back. Two or more people.</p>
+<h4>When</h4><p>With dessert or after the meal, when people sit back. Two or more people.</p>
 <h4>Pick a level</h4><ul><li>Light: quick and funny. Start here.</li><li>Stories: memories and family moments.</li><li>Deeper: things that matter. Only if the table wants to. Works best with teens and adults.</li><li>New Year: the year behind and the year ahead.</li></ul>
-<h4>How a turn works</h4><ul><li>Whoever holds the phone reads the question out loud and answers.</li><li>Some cards have an \u201CAsk one more\u201D question. Anyone can ask it.</li><li>Then hand the phone to the next person. They tap \u201CNext question\u201D.</li><li>Want everyone to answer? Tap \u201CAsk everyone\u201D.</li><li>Want a game? Tap \u201CMake it a guessing game\u201D. The phone holder thinks of an answer, everyone else guesses, then the holder tells.</li></ul>
+<h4>How a turn works</h4><ul><li>Whoever holds the phone picks one of the two questions, reads it out loud and answers.</li><li>Some cards have an \u201CAsk one more\u201D question. Anyone can ask it.</li><li>Then hand the phone to the next person. They tap \u201CNext question\u201D.</li><li>Want everyone to answer? Tap \u201CAsk everyone\u201D.</li><li>Want a game? Tap \u201CMake it a guessing game\u201D. The phone holder thinks of an answer, everyone else guesses, then the holder tells.</li></ul>
 <h4>Passing</h4><p>Anyone can say \u201CPass\u201D at any time. No reason needed.</p>
-<h4>Good to know</h4><p>Listen, don\u2019t fix. Don\u2019t argue with someone\u2019s memory. Laughing is allowed.</p>
+<h4>Good to know</h4><p>Listen. No advice needed. Don\u2019t argue with someone\u2019s memory. Laughing is allowed.</p>
 <h4>Someone missing?</h4><p>Send a question to the family chat, so they can answer too.</p>
 <h4>Ending</h4><p>Tap \u201CLast question\u201D for one closing question that everyone answers.</p>`,
 parts:`<h3>How to play: Which Part of You Came to Dinner?</h3>
@@ -1183,7 +1184,7 @@ $('#keep').addEventListener('click',keepSheet);
 
 /* ================= home ================= */
 function dealHome(){const t=$('#tiles');if(homeDealt||RM())return;homeDealt=true;t.classList.add('deal');setTimeout(()=>t.classList.remove('deal'),800)}
-const INVITE_TEXT='We\u2019re playing bingo at the table. Get your own card on your phone before we sit down: '+BINGO_LINK;
+const INVITE_TEXT='We\u2019re playing family bingo all day. Get your own card on your phone before you arrive: '+BINGO_LINK;
 $('#invite').addEventListener('click',()=>sendShare(INVITE_TEXT,null,'invite',null));
 $('#bn-invite').addEventListener('click',()=>sendShare(INVITE_TEXT,null,'invite',null));
 
@@ -1449,7 +1450,7 @@ function chPractice(){
   openLayer('round',()=>chPracticeClose());
   let pi=0;
   const o=document.createElement('div');o.className='fh practice';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label','Practice card');
-  o.innerHTML='<div class="pr-head"><b>Practice card</b><span>Phone on your forehead, screen facing out. The others act. Tap the bottom half if you got it, the top half to pass.</span></div>'+
+  o.innerHTML='<div class="pr-head"><b>Practice card</b><span>Phone on your forehead, screen facing out. Everyone else acts. Tap the bottom half if you got it, the top half to pass.</span></div>'+
     '<button class="fh-zone top" type="button" aria-label="Pass"><span class="zl">PASS'+I('up')+'</span></button>'+
     '<button class="fh-zone bot" type="button" aria-label="Got it"><span class="zl">GOT IT'+I('down')+'</span></button>'+
     '<div class="fh-prompt" aria-live="polite"><p class="in-down">'+esc(PRACTICE[0])+'</p></div>'+
@@ -1494,7 +1495,7 @@ $('#ch-share').addEventListener('click',()=>{const r=ch.rounds[ch.rounds.length-
     text:'We laughed more than we guessed. Your turn: '+SHARE_LINK});return}
   shareSheet({what:'charades-score',suit:'terra',kicker:NAMES.charades,img:'s_daniel_phone',
     big:L?'I guessed '+n+' in '+fmtLen(L):'I guessed '+n+' family moment'+(n===1?'':'s'),
-    small:ch.passed.length?'The one that got away: \u201C'+stripQ(ch.passed[0])+'\u201D':'Not a single pass.',
+    small:ch.passed.length?'The one I passed: \u201C'+stripQ(ch.passed[0])+'\u201D':'Not a single pass.',
     text:L?'I guessed '+n+' family moment'+(n===1?'':'s')+' in '+fmtLen(L)+'. Your turn: '+SHARE_LINK:'I guessed '+n+' family moment'+(n===1?'':'s')+' in Family Charades. Your turn: '+SHARE_LINK})});
 $('#ch-wshare').addEventListener('click',()=>{const w=ch.winner;if(!w)return;
   shareSheet({what:'charades-winner',suit:'terra',kicker:NAMES.charades,img:'s_daniel_phone',big:w.names+' won our family charades',small:w.n+' guessed. Can your family beat it?',
@@ -1509,7 +1510,7 @@ function bnSave(){store.set('bingo2',{card:bn.card,marks:bn.marks,won:bn.won})}
 function lineSet(){const w=new Set();LINES.forEach(l=>{if(l.every(i=>bn.marks[i]))l.forEach(i=>w.add(i))});return w}
 function bnDraw(){const g=$('#bn-grid');g.innerHTML='';const w=lineSet();
   for(let i=0;i<9;i++){
-    if(i===4){const d=document.createElement('div');d.className='sq free';d.setAttribute('role','img');d.setAttribute('aria-label','Free square: you made it');d.innerHTML='<img src="img/s_llama.jpg" alt=""><span class="fp" aria-hidden="true"><span>Free</span><span>You made it</span></span>';g.appendChild(d);continue}
+    if(i===4){const d=document.createElement('div');d.className='sq free';d.setAttribute('role','img');d.setAttribute('aria-label','Free square: for showing up');d.innerHTML='<img src="img/s_llama.jpg" alt=""><span class="fp" aria-hidden="true"><span>Free</span><span>For showing up</span></span>';g.appendChild(d);continue}
     const txt=bn.card[i<4?i:i-1];const b=document.createElement('button');b.type='button';
     b.className='sq'+(bn.marks[i]?' on':'')+(bn.won&&w.has(i)?' win':'');b.setAttribute('aria-pressed',bn.marks[i]?'true':'false');
     b.innerHTML='<span class="daub" aria-hidden="true"></span><span class="t">'+esc(txt)+'</span>'+I('check');
@@ -1541,7 +1542,7 @@ function bnTap(i,b,txt){
   if(bn.marks[i]){
     if(bn.won<1&&lc>=1){bn.won=1;bnSave();bnCount();bnBingo(txt);return}
     if(n===8&&bn.won<3){bn.won=3;bnSave();bnWinMarks();confetti();vib([30,60,30,60,80]);toast('Full card! Family legend.')}
-    else if(lc>=2&&bn.won<2){bn.won=2;bnSave();bnWinMarks();toast('Double Bingo! Two lines. Keep going.')}
+    else if(lc>=2&&bn.won<2){bn.won=2;bnSave();bnWinMarks();toast('Double Bingo! Two rows of three. Keep going.')}
   }
   bnSave();bnWinMarks();bnCount();
 }
@@ -1552,8 +1553,8 @@ function bnBingo(last){
   live('Bingo!');confetti();vib([30,60,30,60,80]);
   setTimeout(()=>{ban.remove();bnWinMarks();if(current==='bingo')bnShare(last)},1300);
 }
-function bnShare(last){const s=stripQ(last);shareSheet({what:'bingo',suit:'sage',lead:'Bingo! Tell the table what happened.',kicker:NAMES.bingo,big:'Bingo at our table!',small:'Winning square: \u201C'+s+'\u201D',img:'s_priya_bingo',
-  text:'Bingo at our family table! Winning square: \u201C'+s+'\u201D. It\u2019s not just your family. Get your own card: '+BINGO_LINK,
+function bnShare(last){const s=stripQ(last);shareSheet({what:'bingo',suit:'sage',lead:'Bingo! Tell everyone what happened.',kicker:NAMES.bingo,big:'Bingo at our family dinner!',small:'Winning square: \u201C'+s+'\u201D',img:'s_priya_bingo',
+  text:'Bingo at our family dinner! Winning square: \u201C'+s+'\u201D. It\u2019s not just your family. Get your own card: '+BINGO_LINK,
   after:()=>{if(!unlocked&&current==='bingo'){const u=$('#bn-unlock');u.hidden=false;try{u.scrollIntoView({behavior:RM()?'auto':'smooth',block:'center'})}catch(e){}}}})}
 $('#bn-new').addEventListener('click',()=>{
   if(!bn.armed){bn.armed=true;$('#bn-new-t').textContent='Tap again to clear your card';clearTimeout(bn.armTo);bn.armTo=setTimeout(()=>{bn.armed=false;$('#bn-new-t').textContent='New card'},3000);return}
@@ -1607,7 +1608,7 @@ const pt={mode:'deck',idx:0,started:false,playing:false,el:0,lt:0,raf:0,tx:0,aut
   cards.push('<div class="pcard s-paper" data-k="'+NONE+'" role="group" aria-roledescription="slide" aria-label="None of these?">'+pic('s_llama','arch a-wide')+'<h3 class="pname">None of these?</h3><p class="psub">Make your own in three taps.</p></div>');
   $('#pt-track').innerHTML=cards.join('');
   $('#pt-segs').innerHTML=Array.from({length:NONE},()=>'<i><b></b></i>').join('');
-  $('#pt-faces').innerHTML=PARTS.map((p,i)=>'<button class="face" type="button" data-k="'+(i+1)+'" aria-label="'+esc(p.n)+'">'+pic(p.img,'av',1.55)+'</button>').join('')+'<button class="ownpill" type="button" id="pt-own">'+I('plus')+'Your own</button>';
+  $('#pt-faces').innerHTML=PARTS.map((p,i)=>'<button class="face" type="button" data-k="'+(i+1)+'" aria-label="'+esc(p.n)+'">'+pic(p.img,'av',1.55)+'</button>').join('')+'<button class="ownpill" type="button" id="pt-own">'+I('plus')+'Make your own</button>';
 })();
 function setDock(n){['deck','res','mk','table'].forEach(k=>{$('#pt-dock-'+k).hidden=k!==n})}
 function ptLayout(anim){
@@ -1696,7 +1697,7 @@ window.addEventListener('resize',()=>{if(current==='parts'&&pt.mode==='deck')ptL
     if(!moved){const c=e.target.closest('.pcard');if(c){const k=+c.dataset.k;if(k!==pt.idx&&!(pt.started&&k===0)){pt.started=true;ptGo(k)}}}});
   dk.addEventListener('pointercancel',()=>{if(on){on=false;ptLayout(true)}});
 })();
-function resetHTML(text){return '<div class="reset"><div><p class="lab">Try a 30-second reset</p><p>'+esc(text)+'</p></div><button class="ring" type="button" aria-label="Start the 30-second reset"><span class="ring-n num">30</span></button></div>'}
+function resetHTML(text){return '<div class="reset"><div><p class="lab">Try a 30-second reset. Tap 30 to start.</p><p>'+esc(text)+'</p></div><button class="ring" type="button" aria-label="Start the 30-second reset"><span class="ring-n num">30</span></button></div>'}
 function coachHTML(){return '<p class="coach">Same part, every year? Anna works with this in IFS coaching. <a href="https://annamilaeva.com/coaching" target="_blank" rel="noopener" data-track="coaching_click">See how she works'+I('chev')+'</a></p>'}
 function unlockHTML(){return '<div class="unlock"><div class="ufan" aria-hidden="true"><span class="uc s-terra" style="--r:-8deg"><span>Charades</span></span><span class="uc s-sage"><span>Bingo</span></span><span class="uc s-night" style="--r:8deg"><span>Questions</span></span></div>'+
   '<h2 class="h2">Liked it? Get the other three games, free.</h2>'+
@@ -1783,7 +1784,7 @@ $('#pt-share').addEventListener('click',()=>{
   if(pt.mode==='own'&&pt.own){const o=pt.own;shareSheet({what:'own-part',suit:'gold',kicker:'A part of me came to dinner',big:o.name,small:'It wants to '+o.want.want+'.',img:'s_llama',
     text:'A part of me came to dinner: '+o.name+'. It wants to '+o.want.want+'. Which part are you? '+SHARE_LINK});return}
   if(pt.chosen===null)return;const p=PARTS[pt.chosen];
-  shareSheet({what:'part',suit:p.suit,kicker:'Which part of me came to dinner?',big:p.n,small:p.card,img:p.img,text:'Which part of me came to dinner? '+p.n+'. Which one are you? '+SHARE_LINK});
+  shareSheet({what:'part',suit:p.suit,kicker:'Which part of me came to dinner?',big:p.n,small:p.card,img:p.img,text:'Which part of me came to dinner? '+p.n+'. Which part are you? '+SHARE_LINK});
 });
 $('#pt-send').addEventListener('click',()=>{
   sheet({label:'Who are you thanking?',html:'<h2 class="h2">Who are you thanking?</h2><p class="fine">Pick the part you see in them. You get a kind, funny note to send.</p><div class="typick">'+
