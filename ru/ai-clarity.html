@@ -33,7 +33,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap">
   <link rel="stylesheet" href="/styles.css?v=47">
   <style>
     /* Two circles, one mark. On the outer card the ring breathes and sends a
@@ -65,6 +65,9 @@
   <!-- Analytics: Umami, no cookies. The website ID comes from cloud.umami.is -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="d81dd3f9-1d51-4c90-a8b2-aab224a36bac" data-domains="annamilaeva.com"></script>
   <style>
+    /* Russian headings: PT Serif, a clean serif drawn for Cyrillic (Playfair's Cyrillic looked ornate; Anna, 30 Nov 2026) */
+    html[lang="ru"] { --font-heading: 'PT Serif', Georgia, serif; }
+    html[lang="ru"] h1, html[lang="ru"] h2, html[lang="ru"] h3, html[lang="ru"] .nav__logo { letter-spacing: 0; }
     .nav__en { font-size: 0.62em; font-weight: 600; letter-spacing: 0.06em; opacity: 0.6; margin-left: 3px; vertical-align: 0.15em; }
   </style>
 </head>
