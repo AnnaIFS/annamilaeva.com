@@ -2800,3 +2800,9 @@ p {
     margin-bottom: 20px;
   }
 }
+
+/* Three languages in the menu: tighten the row on narrow desktops and tablets so it does not wrap more than before */
+@media (min-width: 769px) and (max-width: 1060px) {
+  .nav__links { gap: 20px; }
+  .nav__lang { gap: 6px; margin-left: 10px; padding-left: 10px; font-size: 0.78rem; }
+}

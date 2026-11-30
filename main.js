@@ -154,7 +154,11 @@ document.querySelectorAll('.ajax-form').forEach(form => {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
     const originalText = btn.textContent;
-    btn.textContent = 'Sending...';
+    const pageLang = (document.documentElement.lang || 'en').slice(0, 2);
+    const msg = ({
+      ru: { sending: 'Отправляю...', failed: 'Не получилось. Попробуйте ещё раз.' }
+    })[pageLang] || { sending: 'Sending...', failed: 'Something went wrong. Try again.' };
+    btn.textContent = msg.sending;
     btn.disabled = true;
 
     fetch(form.action, {
@@ -164,17 +168,18 @@ document.querySelectorAll('.ajax-form').forEach(form => {
     }).then(response => {
       if (response.ok) {
         form.style.display = 'none';
-        const successEl = form.nextElementSibling;
-        if (successEl && successEl.classList.contains('form-success')) {
+        // The thank-you box is not always the very next element (a privacy line can sit between).
+        const successEl = form.parentElement && form.parentElement.querySelector('.form-success');
+        if (successEl) {
           successEl.style.display = 'block';
         }
       } else {
-        btn.textContent = 'Something went wrong. Try again.';
+        btn.textContent = msg.failed;
         btn.disabled = false;
         setTimeout(() => { btn.textContent = originalText; }, 3000);
       }
     }).catch(() => {
-      btn.textContent = 'Something went wrong. Try again.';
+      btn.textContent = msg.failed;
       btn.disabled = false;
       setTimeout(() => { btn.textContent = originalText; }, 3000);
     });
@@ -233,6 +238,7 @@ document.querySelectorAll('a[href^="#"]:not(.skip-link)').forEach(link => {
 
   if (new Date() >= HOLIDAY_BAR_END) return;
   if (/^\/(gifts|holiday-offer|es\/regalos)(\.html)?\/?$/.test(path)) return; // already on a gifts or offer page
+  if (/^\/ru(\/|$)/.test(path)) return; // Russian pages: the gifts are in English and Spanish only
   var es = /^\/es(\/|$)/.test(path);
   var t = es ? {
     region: 'Regalos para estas fiestas', href: '/es/regalos', img: '/gifts-book-es.jpg', title: 'Regalos para estas fiestas',

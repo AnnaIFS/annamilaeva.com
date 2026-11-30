@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="canonical" href="https://annamilaeva.com/ru/ai-clarity">
+  <link rel="alternate" hreflang="en" href="https://annamilaeva.com/ai-clarity">
+  <link rel="alternate" hreflang="es" href="https://annamilaeva.com/es/claridad-ia">
+  <link rel="alternate" hreflang="ru" href="https://annamilaeva.com/ru/ai-clarity">
+  <link rel="alternate" hreflang="x-default" href="https://annamilaeva.com/ai-clarity">
+  <title>ИИ-коучинг на русском: как начать работать с ИИ. AI Clarity с Anna Milaeva</title>
+  <meta name="description" content="ИИ-коучинг и практическая настройка для профессионалов в период перемен. Настраиваем Claude, ChatGPT и простые рабочие процессы под вашу реальную работу и знакомимся с той частью, которая этому сопротивляется. Онлайн, на русском, английском и испанском.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:url" content="https://annamilaeva.com/ru/ai-clarity">
+  <meta property="og:title" content="ИИ-коучинг для профессионалов в период перемен. AI Clarity с Anna Milaeva">
+  <meta property="og:description" content="ИИ-коучинг и практическая настройка для профессионалов в период перемен. Настраиваем Claude, ChatGPT и простые рабочие процессы под вашу реальную работу и знакомимся с той частью, которая этому сопротивляется. Онлайн, на русском, английском и испанском.">
+  <meta property="og:image" content="https://annamilaeva.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ИИ-коучинг для профессионалов в период перемен. AI Clarity с Anna Milaeva">
+  <meta name="twitter:description" content="ИИ-коучинг и практическая настройка для профессионалов в период перемен. Настраиваем Claude, ChatGPT и простые рабочие процессы под вашу реальную работу и знакомимся с той частью, которая этому сопротивляется. Онлайн, на русском, английском и испанском.">
+  <meta name="twitter:image" content="https://annamilaeva.com/og-image.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap">
+  <link rel="stylesheet" href="/styles.css?v=47">
+  <style>
+    /* Two circles, one mark. On the outer card the ring breathes and sends a
+       ring outward; on the inner card the core does, half a cycle later, so
+       the two icons take turns rather than pulsing at each other. */
+    .layer-mark { display: block; overflow: visible; }
+    .layer-mark circle { transform-box: fill-box; transform-origin: center; }
+    .layer-mark__pulse { animation: layerPulse 3.4s ease-in-out infinite; }
+    .layer-mark__echo { animation: layerEcho 3.4s ease-in-out infinite; }
+    .layer-mark--inner .layer-mark__pulse,
+    .layer-mark--inner .layer-mark__echo { animation-delay: 1.7s; }
+
+    @keyframes layerPulse {
+      0%, 50%, 100% { transform: scale(1); }
+      22% { transform: scale(1.1); }
+    }
+
+    @keyframes layerEcho {
+      0% { transform: scale(1); opacity: 0.45; }
+      45%, 100% { transform: scale(1.34); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .layer-mark__pulse, .layer-mark__echo { animation: none; }
+      .layer-mark__echo { opacity: 0; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://annamilaeva.com/#anna","name":"Anna Milaeva","url":"https://annamilaeva.com/about","image":"https://annamilaeva.com/anna-about.jpg","jobTitle":"IFS Coach for People in Transition","description":"IFS coach trained through all three levels at the IFS Institute and a certified Deep Transformational Coach, working with professionals, leaders and people in transition.","knowsLanguage":[{"@type":"Language","name":"English"},{"@type":"Language","name":"Spanish"},{"@type":"Language","name":"Russian"}],"alumniOf":[{"@type":"Organization","name":"IFS Institute","url":"https://ifs-institute.com/"},{"@type":"CollegeOrUniversity","name":"Florida International University"}],"knowsAbout":["Internal Family Systems","IFS coaching","burnout","leadership","operations","career transition"],"sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT","https://www.goodreads.com/author/show/69908090.Anna_Milaeva","https://www.amazon.com/e/B0GXYDLZBF","https://fino.website/about/"],"worksFor":{"@id":"https://fino.website/#org"}},{"@type":"ProfessionalService","@id":"https://annamilaeva.com/#practice","name":"Anna Milaeva","url":"https://annamilaeva.com/","image":"https://annamilaeva.com/og-image.png","description":"IFS coaching for professionals, leaders and people in transition. Online, in English and Spanish.","founder":{"@id":"https://annamilaeva.com/#anna"},"provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableLanguage":["en","es","ru"],"priceRange":"$105-$2550","currenciesAccepted":"USD","sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT"]},{"@type":"Service","name":"AI Clarity","description":"Getting clear on what you want from AI, setting up simple tools that fit your real work, and meeting the inner resistance.","url":"https://annamilaeva.com/ai-clarity","inLanguage":"en","serviceType":"AI consulting and coaching","provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://annamilaeva.com/ai-clarity","availableLanguage":["en","es","ru"]},"offers":[{"@type":"Offer","name":"AI Clarity Session","price":"135","priceCurrency":"USD","availability":"https://schema.org/InStock"},{"@type":"Offer","name":"AI Clarity Program","price":"750","priceCurrency":"USD","availability":"https://schema.org/InStock"}]}]}</script>
+  <!-- Analytics: Umami, no cookies. The website ID comes from cloud.umami.is -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="d81dd3f9-1d51-4c90-a8b2-aab224a36bac" data-domains="annamilaeva.com"></script>
+  <style>
+    .nav__en { font-size: 0.62em; font-weight: 600; letter-spacing: 0.06em; opacity: 0.6; margin-left: 3px; vertical-align: 0.15em; }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="/ru/" class="nav__logo">Anna Milaeva <span class="nav__logo-role">IFS-коуч для людей в период перемен</span></a>
+      <div class="nav__links">
+        <a href="/ru/about">Обо мне</a>
+        <div class="nav__dropdown">
+          <a href="/ru/work-with-me" class="nav__dropdown-toggle">Работа со мной <span class="nav__dropdown-arrow"></span></a>
+          <div class="nav__dropdown-menu">
+            <a href="/ru/coaching">Коучинг 1:1</a>
+            <a href="/ru/ai-clarity">ИИ-коучинг</a>
+            <a href="/self-quest" hreflang="en">Программа Self-Quest <span class="nav__en">EN</span></a>
+            <a href="/sacred-circles" hreflang="en">Sacred Circles <span class="nav__en">EN</span></a>
+            <a href="/couples" hreflang="en">Коучинг для пар <span class="nav__en">EN</span></a>
+            <a data-umami-event="fino-click" href="https://www.fino.website" target="_blank" rel="noopener noreferrer">Работа с командами <span class="nav__en">EN</span></a>
+          </div>
+        </div>
+        <a href="/book" hreflang="en">Книга <span class="nav__en">EN</span></a>
+        <a href="/ru/contact">Контакты</a>
+      </div>
+      <div class="nav__lang" aria-label="Язык">
+        <a href="/ai-clarity" lang="en" hreflang="en">English</a>
+        <span class="nav__lang-sep">|</span>
+        <a href="/es/claridad-ia" lang="es" hreflang="es">Espa&ntilde;ol</a>
+        <span class="nav__lang-sep">|</span>
+        <a href="/ru/ai-clarity" class="active" lang="ru">Русский</a>
+      </div>
+      <button class="nav__hamburger" id="hamburger" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileNav">
+      <a href="/ru/about">Обо мне</a>
+      <div class="nav__mobile-dropdown">
+        <a href="/ru/work-with-me" class="nav__mobile-dropdown-link">Работа со мной</a>
+        <button class="nav__mobile-dropdown-toggle" aria-label="Открыть список услуг"><span class="nav__mobile-dropdown-arrow"></span></button>
+        <div class="nav__mobile-dropdown-menu">
+          <a href="/ru/coaching">Коучинг 1:1</a>
+            <a href="/ru/ai-clarity">ИИ-коучинг</a>
+            <a href="/self-quest" hreflang="en">Программа Self-Quest <span class="nav__en">EN</span></a>
+            <a href="/sacred-circles" hreflang="en">Sacred Circles <span class="nav__en">EN</span></a>
+            <a href="/couples" hreflang="en">Коучинг для пар <span class="nav__en">EN</span></a>
+            <a data-umami-event="fino-click" href="https://www.fino.website" target="_blank" rel="noopener noreferrer">Работа с командами <span class="nav__en">EN</span></a>
+        </div>
+      </div>
+      <a href="/book" hreflang="en">Книга <span class="nav__en">EN</span></a>
+      <a href="/ru/contact">Контакты</a>
+      <div class="nav__lang-mobile" aria-label="Язык">
+        <a href="/ai-clarity" lang="en" hreflang="en">English</a>
+        <span class="nav__lang-sep">|</span>
+        <a href="/es/claridad-ia" lang="es" hreflang="es">Espa&ntilde;ol</a>
+        <span class="nav__lang-sep">|</span>
+        <a href="/ru/ai-clarity" class="active" lang="ru">Русский</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+
+  <!-- Hero -->
+  <section class="hero hero--compact" style="background: radial-gradient(ellipse at 60% 40%, #F0E8DE 0%, #FAF7F2 65%);">
+    <div class="container">
+      <div class="hero__content hero__content--center fade-in">
+        <div class="service-block__label">AI Clarity · часть <a href="/ru/coaching" style="color: inherit;">коучинга 1:1</a></div>
+        <h1>ИИ приведёт вас туда, куда вы его направите. Сначала давайте разберёмся, куда вы идёте.</h1>
+        <hr class="line-accent line-accent--center" style="width: 60px; height: 3px;">
+        <p class="hero__sub">Когда меняется работа или жизнь, ИИ может взять на себя многое. Но если вы сами не понимаете, чего хотите, дел просто становится больше. Я работаю с профессионалами, которые хотят пользоваться им по-настоящему: настроить всё просто, выработать привычки, которые приживутся, и понять внутреннее сопротивление, которое мешает.</p>
+        <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Записаться на бесплатную встречу-знакомство</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave Divider -->
+  <div class="wave-divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0 48h1440V24C1280 0 1120 48 960 36 800 24 640 0 480 12 320 24 160 48 0 36V48z" fill="#FFFFFF"/>
+    </svg>
+  </div>
+
+  <!-- Who this is for -->
+  <section class="section" style="background: #fff;">
+    <div class="container">
+      <h2 class="fade-in">Кому это подойдёт</h2>
+      <hr class="line-accent">
+      <div class="checklist fade-in" style="margin-top: 40px;">
+        <div class="checklist__item">
+          <span class="checklist__check">&#10003;</span>
+          <span>Вы ищете работу, и каждый отклик съедает целый вечер</span>
+        </div>
+        <div class="checklist__item">
+          <span class="checklist__check">&#10003;</span>
+          <span>Вам нужно дописать большой документ: диссертацию, заявку на грант, предложение. А он всё никак не дописывается</span>
+        </div>
+        <div class="checklist__item">
+          <span class="checklist__check">&#10003;</span>
+          <span>Впереди трудный разговор, и вы хотите сначала увидеть перед собой реальные цифры</span>
+        </div>
+        <div class="checklist__item">
+          <span class="checklist__check">&#10003;</span>
+          <span>Вы начинаете и бросаете, и ни к чему полезному так и не приходите</span>
+        </div>
+        <div class="checklist__item">
+          <span class="checklist__check">&#10003;</span>
+          <span>Вы уходите с должности и хотите забрать свои навыки с собой, уже прокачанными</span>
+        </div>
+        <div class="checklist__item">
+          <span class="checklist__check">&#10003;</span>
+          <span>Что-то внутри сопротивляется всему этому, и вы не понимаете почему</span>
+        </div>
+        <div class="checklist__item">
+          <span class="checklist__check">&#10003;</span>
+          <span>Вы хотите перестать отставать и начать двигаться вперёд</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What we work on -->
+  <section class="section">
+    <div class="container">
+      <h2 class="fade-in">Над чем мы работаем</h2>
+      <hr class="line-accent">
+      <div class="grid-2 fade-in" style="margin-top: 48px; gap: 32px;">
+        <div class="card" style="text-align: left;">
+          <div style="margin-bottom: 20px;">
+            <svg class="layer-mark layer-mark--outer" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle class="layer-mark__echo" cx="24" cy="24" r="17" stroke="#C85A2A" stroke-width="1.5"/>
+              <circle class="layer-mark__pulse" cx="24" cy="24" r="17" stroke="#C85A2A" stroke-width="2"/>
+              <circle cx="24" cy="24" r="6" stroke="#C85A2A" stroke-width="2" opacity="0.4"/>
+            </svg>
+          </div>
+          <h3>Внешний слой</h3>
+          <p>Какие инструменты действительно подходят для вашей работы. Как настроить их просто. Рабочие процессы, инструкции и внутренние инструменты там, где они нужны. Без жаргона. Без перегруза. <strong>Если этим не сможет пользоваться ваша бабушка, мы упрощаем, пока не сможет.</strong></p>
+        </div>
+        <div class="card" style="text-align: left;">
+          <div style="margin-bottom: 20px;">
+            <svg class="layer-mark layer-mark--inner" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="24" cy="24" r="17" stroke="#C85A2A" stroke-width="2" opacity="0.4"/>
+              <circle class="layer-mark__echo" cx="24" cy="24" r="6" stroke="#C85A2A" stroke-width="1.5"/>
+              <circle class="layer-mark__pulse" cx="24" cy="24" r="6" fill="#C85A2A"/>
+            </svg>
+          </div>
+          <h3>Внутренний слой</h3>
+          <p>Те ваши части, которые сопротивляются, замирают, откладывают или начинают работать на износ, когда появляется что-то новое. Это IFS (Internal Family Systems, «внутренние семейные системы») применительно к технологиям. О себе вы узнаёте больше, чем ожидали.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What changes -->
+  <section class="section" style="background: #fff;">
+    <div class="container">
+      <h2 class="fade-in">Что меняется</h2>
+      <hr class="line-accent">
+      <div class="steps fade-in" style="margin-top: 48px;">
+        <div class="steps__item">
+          <div class="steps__number">1</div>
+          <div class="steps__content">
+            <h3>Рутины становится меньше.</h3>
+            <p>Задачи, которые съедали ваше время, больше не висят на вас.</p>
+          </div>
+        </div>
+        <div class="steps__item">
+          <div class="steps__number">2</div>
+          <div class="steps__content">
+            <h3>Вы перестаёте реагировать на каждый новый инструмент и начинаете строить то, что работает именно для вас.</h3>
+          </div>
+        </div>
+        <div class="steps__item">
+          <div class="steps__number">3</div>
+          <div class="steps__content">
+            <h3>Возвращается энергия.</h3>
+            <p>Потому что вы перестали делать не то.</p>
+          </div>
+        </div>
+        <div class="steps__item">
+          <div class="steps__number">4</div>
+          <div class="steps__content">
+            <h3>Прокрастинация отпускает. На её месте появляется азарт.</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- People come for both -->
+  <section class="section section--sm">
+    <div class="container" style="max-width: 760px;">
+      <h2 class="fade-in" style="text-align: center;">Люди приходят и за тем, и за другим.</h2>
+      <hr class="line-accent line-accent--center">
+      <div class="card fade-in" style="text-align: left; margin-top: 36px;">
+        <p style="color: var(--text);">Он пришёл с двумя запросами. Внутренняя работа, потому что большой проект застрял у самого финиша. Помощь с ИИ, потому что он попробовал три инструмента, и ни один не прижился.</p>
+        <p style="color: var(--text);">Мы настроили один проект с его файлами, его голосом и его правилами. ИИ проверяет и наводит порядок. Пишет он сам. Потом мы познакомились с частью, которая боялась закончить, и проект снова сдвинулся с места.</p>
+        <p style="margin-bottom: 0; font-size: 0.9rem; font-style: italic;">Собирательный образ. Человека я придумала, сложив его из нескольких клиентов. Настройка настоящая.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="container text-center">
+      <h2 class="fade-in">Что говорят клиенты</h2>
+      <hr class="line-accent line-accent--center">
+      <div class="grid-2 fade-in" style="margin-top: 48px; gap: 28px; align-items: start;">
+        <div class="card" style="text-align: left;">
+          <p style="font-family: var(--font-heading); font-style: italic; font-size: 1.05rem; line-height: 1.7; color: var(--text);">«Вдруг у меня прибавилось энергии, и я вижу больше точек зрения.»</p>
+        </div>
+        <div class="card" style="text-align: left;">
+          <p style="font-family: var(--font-heading); font-style: italic; font-size: 1.05rem; line-height: 1.7; color: var(--text);">«Прокрастинация превратилась в азарт, потому что мне стало легче двигаться вперёд.»</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section" style="background: #fff;">
+    <div class="container text-center">
+      <h2 class="fade-in">Стоимость</h2>
+      <hr class="line-accent line-accent--center">
+      <div class="pricing-grid fade-in" style="margin-top: 48px;">
+        <div class="pricing-card">
+          <h3>Бесплатная встреча-знакомство</h3>
+          <div class="pricing-card__price">Бесплатно</div>
+          <p>30 минут. Вы рассказываете, что происходит. Я рассказываю, как работаю. Вместе понимаем, подходим ли мы друг другу.</p>
+          <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Записаться</a>
+        </div>
+        <div class="pricing-card pricing-card--featured">
+          <h3>Сессия AI Clarity</h3>
+          <div class="pricing-card__price">$135</div>
+          <p>90 минут. Мы разбираем вашу работу, ваше сопротивление и ваши цели. Вы уходите с ясной картиной и простым планом. С этого мы начинаем.</p>
+          <a data-umami-event="checkout" data-umami-event-package="209380" href="https://app.paperbell.com/checkout/packages/209380" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Записаться</a>
+        </div>
+        <div class="pricing-card">
+          <h3>Программа AI Clarity</h3>
+          <div class="pricing-card__price">$750</div>
+          <p>Четыре недели. Мы смотрим на ваши инструменты, ваши файлы и на то, как на самом деле устроена ваша работа. Потом вместе собираем вашу настройку: сессия каждую неделю плюс работа, которую я делаю между ними.</p>
+          <a data-umami-event="checkout" data-umami-event-package="209381" href="https://app.paperbell.com/checkout/packages/209381" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Записаться</a>
+        </div>
+      </div>
+      <p style="text-align: center; color: #6B6B6B; font-size: 1.05rem; margin-top: 16px;">Цены указаны в долларах США. Цены в евро по запросу.</p>
+      <div class="fade-in" style="max-width: 680px; margin: 44px auto 0; text-align: left; display: grid; gap: 20px;">
+        <div class="service-block__label" style="margin-bottom: 0;">Программа AI Clarity</div>
+        <p style="margin: 0;">В стоимость входит работа, которую я делаю между сессиями. Вы покупаете работающую настройку, а на сессиях мы её собираем.</p>
+        <p style="margin: 0;">Что входит: полный разбор ваших нынешних инструментов и подписок, настройка, которую мы собираем вместе на сессиях, рабочие процессы для ваших реальных повторяющихся задач и поддержка по почте между сессиями.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why I do this -->
+  <section class="section">
+    <div class="container">
+      <div class="how-i-work fade-in" style="max-width: 720px; margin: 0 auto;">
+        <p>Я всю жизнь пробую новое одной из первых. Появляется новая технология, а я уже внутри: проверяю, где у неё границы, разбираюсь, что она умеет на самом деле, а что о ней только говорят.</p>
+
+        <p>ИИ я пользуюсь с самого начала. Попробовала почти всё, что есть: Claude, ChatGPT, Gemini, Grok, Perplexity. Каждый день пишу, думаю и создаю с его помощью. Я не разработчик, но с ИИ-инструментами делала веб-приложения. Больше десяти лет я проработала в стартапах, где вся работа и состояла в том, чтобы понять, что действительно работает под давлением.</p>
+
+        <p>Ещё я знаю, каково это, когда внешние возможности растут быстрее внутренней ясности. Больше инструментов, больше вариантов, больше шума. А под всем этим один и тот же вопрос: что я на самом деле хочу построить и зачем?</p>
+        <p><a data-umami-event="substack-click" href="https://annamilaeva.substack.com" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Я писала об этом здесь (на английском)</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Strip -->
+  <section class="cta-strip">
+    <div class="container fade-in">
+      <h2>Готовы начать?</h2>
+      <p>Давайте поговорим о том, где вы сейчас и подходит ли вам такая работа.</p>
+      <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Записаться на бесплатную встречу-знакомство</a>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__quote-block">
+        <hr class="footer__quote-line">
+        <p class="footer__quote">«ИИ пойдёт туда, куда вы его направите. Научиться направлять его из ясного места. В этом и есть работа.»</p>
+      </div>
+      <div class="footer__follow">
+        <p class="footer__follow-title">Already in a Meeting: IFS на каждый день</p>
+        <p class="footer__follow-text">Истории и короткие практики для тех наших частей, которые управляют нашим днём. Бесплатно, раз или два в неделю. На английском.</p>
+        <a data-umami-event="substack-click" class="footer__follow-link" href="https://annamilaeva.substack.com" target="_blank" rel="noopener noreferrer">Читать на Substack &rarr;</a>
+        <p class="footer__follow-listen">Удобнее слушать? Практики моим голосом (на английском) есть на <a data-umami-event="spotify-click" href="https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT" target="_blank" rel="noopener noreferrer">Spotify</a> и <a data-umami-event="youtube-click" href="https://www.youtube.com/@anna_milaeva_ifs" target="_blank" rel="noopener noreferrer">YouTube</a>.</p>
+      </div>
+      <div class="footer__main">
+        <div class="footer__brand">
+          <span class="footer__brand-name">Anna Milaeva</span>
+          <span class="footer__brand-role">IFS-коуч для людей в период перемен</span>
+          <span class="footer__brand-url">annamilaeva.com</span>
+        </div>
+        <div class="footer__nav">
+          <a href="/ru/about">Обо мне</a>
+          <a href="/ru/work-with-me">Работа со мной</a>
+          <a href="/book" hreflang="en">Книга <span class="nav__en">EN</span></a>
+          <a href="/ru/contact">Контакты</a>
+        </div>
+        <div class="footer__social">
+          <a href="https://www.linkedin.com/in/anna-milaeva/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="currentColor"/></svg></a>
+          <a href="https://www.instagram.com/anna_milaeva_ifs/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" fill="currentColor"/></svg></a>
+          <a data-umami-event="substack-click" href="https://annamilaeva.substack.com" target="_blank" rel="noopener noreferrer" aria-label="Substack"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="11" fill="currentColor"/><text x="12" y="17" text-anchor="middle" fill="white" font-family="Georgia, serif" font-size="14" font-weight="700">S</text></svg></a>
+          <a data-umami-event="spotify-click" href="https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT" target="_blank" rel="noopener noreferrer" aria-label="Spotify"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" fill="currentColor"/></svg></a>
+          <a data-umami-event="youtube-click" href="https://www.youtube.com/@anna_milaeva_ifs" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" fill="currentColor"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Anna Milaeva. Все права защищены. <a href="/privacy" class="footer__legal-link" hreflang="en">Конфиденциальность (EN)</a></span>
+        <span>Коучинг не является психотерапией и не предназначен для диагностики, лечения или профилактики каких-либо заболеваний или психических расстройств. Если вы переживаете острый психологический кризис, пожалуйста, обратитесь к лицензированному специалисту.</span>
+        <span style="font-weight:bold;color:#e87a2e;">Сайт сделан в <a data-umami-event="fino-click" href="https://fino.website/studio/" target="_blank" rel="noopener noreferrer" style="color:#e87a2e;font-weight:bold;">FINO Studio</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/main.js?v=12"></script>
+</body>
+</html>
