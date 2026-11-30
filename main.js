@@ -232,7 +232,7 @@ document.querySelectorAll('a[href^="#"]:not(.skip-link)').forEach(link => {
   var path = window.location.pathname;
 
   if (new Date() >= HOLIDAY_BAR_END) return;
-  if (/^\/(gifts|es\/regalos)(\.html)?\/?$/.test(path)) return; // already on a gifts page
+  if (/^\/(gifts|holiday-offer|es\/regalos)(\.html)?\/?$/.test(path)) return; // already on a gifts or offer page
   var es = /^\/es(\/|$)/.test(path);
   var t = es ? {
     region: 'Regalos para estas fiestas', href: '/es/regalos', img: '/gifts-book-es.jpg', title: 'Regalos para estas fiestas',

@@ -33,10 +33,27 @@
     .offer-grid{margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));max-width:980px;margin-left:auto;margin-right:auto}
     .offer-tag{font-size:0.75rem;text-transform:uppercase;letter-spacing:2px;color:var(--accent);font-weight:600;margin:0 0 8px}
     .offer-more{display:block;margin-top:14px;color:var(--accent);font-weight:600;font-size:0.95rem}
-    .friend-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px;max-width:760px;margin:36px auto 0;text-align:left}
-    .friend h3{font-family:var(--font-heading);font-size:1.2rem;color:#1A1A1A;margin:0 0 8px}
-    .friend p{margin:0 0 10px;color:#4A4A4A;line-height:1.7}
-    @media (max-width:700px){.friend-grid{grid-template-columns:1fr}}
+    .offer-grid{max-width:680px}
+    .gain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:900px;margin:36px auto 0}
+    .gain__card{background:#FFFFFF;border:1px solid #E6DED4;border-radius:14px;padding:24px 18px 22px;text-align:center;animation:gainIn .6s ease both}
+    .gain__card:nth-child(1){animation-delay:.15s}.gain__card:nth-child(2){animation-delay:.35s}.gain__card:nth-child(3){animation-delay:.55s}
+    .gain .gain__who{margin:0;font-size:0.75rem;text-transform:uppercase;letter-spacing:2px;color:#6B6B6B;font-weight:600}
+    .gain__plus{display:flex;justify-content:center;gap:22px;margin:14px 0 12px}
+    .plus{display:flex;flex-direction:column;align-items:center;gap:4px;animation:plusPop .55s cubic-bezier(.3,1.6,.5,1) both}
+    .plus b{font-family:var(--font-heading);font-weight:600;font-size:2.6rem;line-height:1;color:var(--accent)}
+    .plus i{font-style:normal;font-size:0.85rem;color:#6B6B6B}
+    .gain__card:nth-child(1) .plus{animation-delay:.6s}
+    .gain__card:nth-child(2) .plus:nth-child(1){animation-delay:.8s}.gain__card:nth-child(2) .plus:nth-child(2){animation-delay:1s}
+    .gain__card:nth-child(3) .plus:nth-child(1){animation-delay:1.2s}.gain__card:nth-child(3) .plus:nth-child(2){animation-delay:1.4s}
+    .gain .gain__text{margin:0;color:#4A4A4A;line-height:1.55;font-size:1rem}
+    .gain__note{max-width:600px;margin:28px auto 0;text-align:center;font-size:1.05rem;line-height:1.7;color:#4A4A4A}
+    @keyframes gainIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    @keyframes plusPop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+    @media (max-width:760px){.gain{grid-template-columns:1fr;max-width:420px}}
+    @media (prefers-reduced-motion:reduce){.gain__card,.plus{animation:none}}
+    .cert{max-width:420px;margin:28px 0 0}
+    .cert img{width:100%;height:auto;border-radius:8px;box-shadow:0 18px 40px -22px rgba(61,37,24,.45)}
+    .cert figcaption{margin-top:10px;color:#6B6B6B;font-size:0.95rem}
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://annamilaeva.com/#anna","name":"Anna Milaeva","url":"https://annamilaeva.com/about","image":"https://annamilaeva.com/anna-about.jpg","jobTitle":"IFS Coach for People in Transition","description":"IFS coach trained through all three levels at the IFS Institute and a certified Deep Transformational Coach, working with professionals, leaders and people in transition.","knowsLanguage":[{"@type":"Language","name":"English"},{"@type":"Language","name":"Spanish"},{"@type":"Language","name":"Russian"}],"alumniOf":[{"@type":"Organization","name":"IFS Institute","url":"https://ifs-institute.com/"},{"@type":"CollegeOrUniversity","name":"Florida International University"}],"knowsAbout":["Internal Family Systems","IFS coaching","burnout","leadership","operations","career transition"],"sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT","https://www.goodreads.com/author/show/69908090.Anna_Milaeva","https://www.amazon.com/e/B0GXYDLZBF","https://fino.website/about/"],"worksFor":{"@id":"https://fino.website/#org"}},{"@type":"ProfessionalService","@id":"https://annamilaeva.com/#practice","name":"Anna Milaeva","url":"https://annamilaeva.com/","image":"https://annamilaeva.com/og-image.png","description":"IFS coaching for professionals, leaders and people in transition. Online, in English and Spanish.","founder":{"@id":"https://annamilaeva.com/#anna"},"provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableLanguage":["en","es"],"priceRange":"$105-$2550","currenciesAccepted":"USD","sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT"]}]}</script>
   <!-- Analytics: Umami, no cookies. The website ID comes from cloud.umami.is -->
@@ -123,60 +140,50 @@
     <div class="container">
       <div class="hero__content hero__content--center fade-in">
         <h1>One extra session, on me</h1>
-        <p class="hero__sub">Book any package by 7 January and I add one more session. For you, or as a gift for someone you love.</p>
+        <p class="hero__sub">Book a package by 7 January and you get one extra session. Give it as a gift or send a friend, and you get a free session too.</p>
       </div>
+      <div class="gain" aria-label="What you get">
+        <div class="gain__card">
+          <p class="gain__who">Book for yourself</p>
+          <div class="gain__plus"><span class="plus"><b>+1</b><i>for you</i></span></div>
+          <p class="gain__text">You get one extra session.</p>
+        </div>
+        <div class="gain__card">
+          <p class="gain__who">Give it as a gift</p>
+          <div class="gain__plus"><span class="plus"><b>+1</b><i>for them</i></span><span class="plus"><b>+1</b><i>for you</i></span></div>
+          <p class="gain__text">They get one extra session. You get a free session too.</p>
+        </div>
+        <div class="gain__card">
+          <p class="gain__who">Send a friend</p>
+          <div class="gain__plus"><span class="plus"><b>+1</b><i>for them</i></span><span class="plus"><b>+1</b><i>for you</i></span></div>
+          <p class="gain__text">When they book, they get one extra session. You get a free session too.</p>
+        </div>
+      </div>
+      <p class="gain__note">If you&rsquo;ve wanted to recommend this work to a friend, or give it to someone you love, this is a great moment :)</p>
     </div>
   </section>
 
-  <!-- The three choices -->
-  <section class="section" style="padding-top: 32px; padding-bottom: 24px;">
+  <!-- The two packages -->
+  <section class="section" style="padding-top: 24px; padding-bottom: 24px;">
     <div class="container text-center">
-      <h2 class="fade-in">Choose yours</h2>
+      <h2 class="fade-in">Choose a package</h2>
       <hr class="line-accent line-accent--center">
-      <p class="fade-in" style="max-width: 600px; margin: 24px auto 0; font-size: 1.05rem; line-height: 1.7;">Each session is 60 minutes, online, in English or Spanish. The price stays the same. You get one session more.</p>
+      <p class="fade-in" style="max-width: 600px; margin: 24px auto 0; font-size: 1.05rem; line-height: 1.7;">For you or as a gift. Each session is 60 minutes, online, in English or Spanish. The price stays the same.</p>
       <div class="pricing-grid offer-grid fade-in">
         <div class="pricing-card">
-          <p class="offer-tag">4 sessions + 1</p>
+          <p class="offer-tag">4 sessions + 1 extra</p>
           <h3>Five sessions</h3>
           <div class="pricing-card__price">$380</div>
           <p>Enough time to build trust, go deep, and start seeing real shifts.</p>
-          <a data-umami-event="checkout" data-umami-event-package="131128" data-umami-event-place="holiday-offer" href="https://app.paperbell.com/checkout/packages/131128" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Book five sessions</a>
+          <a data-umami-event="checkout" data-umami-event-package="131128" data-umami-event-place="holiday-offer" href="https://app.paperbell.com/checkout/packages/131128" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Book or give five sessions</a>
         </div>
         <div class="pricing-card pricing-card--featured">
-          <p class="offer-tag">8 sessions + 1</p>
+          <p class="offer-tag">8 sessions + 1 extra</p>
           <h3>Self-Quest</h3>
           <div class="pricing-card__price">$1,250</div>
           <p>My eight-week program, now with nine 1:1 sessions. A journal and email support included. Payment plans available.</p>
-          <a data-umami-event="checkout" data-umami-event-package="88572" data-umami-event-place="holiday-offer" href="https://app.paperbell.com/checkout/packages/88572" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Start Self-Quest</a>
+          <a data-umami-event="checkout" data-umami-event-package="88572" data-umami-event-place="holiday-offer" href="https://app.paperbell.com/checkout/packages/88572" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Book or give Self-Quest</a>
           <a href="self-quest" class="offer-more">How Self-Quest works &rarr;</a>
-        </div>
-        <div class="pricing-card">
-          <p class="offer-tag">As a gift</p>
-          <h3>Give sessions</h3>
-          <div class="pricing-card__price">$380</div>
-          <p>Give four sessions and they get five. You get a gift certificate with their name on it.</p>
-          <a data-umami-event="gift-click" data-umami-event-place="holiday-offer" href="gifts" class="btn btn--outline">See the gifts</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Send a friend -->
-  <section class="section" style="padding-top: 24px; padding-bottom: 24px;">
-    <div class="container text-center">
-      <p class="fade-in" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 3px; color: var(--accent); margin-bottom: 12px;">Thinking of someone?</p>
-      <h2 class="fade-in">Send a friend, and you both get a session</h2>
-      <hr class="line-accent line-accent--center">
-      <p class="fade-in" style="max-width: 600px; margin: 24px auto 0; font-size: 1.05rem; line-height: 1.7;">If you&rsquo;ve wanted to recommend this work to a friend, this is a great moment :)</p>
-      <div class="friend-grid fade-in">
-        <div class="friend">
-          <h3>Send them this page</h3>
-          <p>When your friend books a package, they get the extra session. You get a free session too, as my thank-you. They just tell me your name.</p>
-        </div>
-        <div class="friend">
-          <h3>Or give it to them yourself</h3>
-          <p>Give the sessions as a gift. I make a gift certificate with their name, ready to print or forward.</p>
-          <a data-umami-event="gift-click" data-umami-event-place="holiday-offer-friend" href="gifts" style="color: var(--accent); font-weight: 600;">See how the gift works &rarr;</a>
         </div>
       </div>
     </div>
@@ -189,11 +196,17 @@
         <h3 style="font-family: var(--font-heading); font-size: 1.25rem; color: #1A1A1A; margin-bottom: 14px;">How it works</h3>
         <ol style="margin: 0; padding-left: 22px; line-height: 1.8; color: #4A4A4A;">
           <li>Book at the usual price. The checkout shows the regular number of sessions.</li>
-          <li>I add your extra session myself and confirm it by email.</li>
-          <li>Did a friend send you? Reply with their name, and they get a free session.</li>
+          <li>I email you to confirm your extra session. I add it myself.</li>
+          <li><strong>Is it a gift?</strong> Reply with their name. I send you a gift certificate, ready to print or forward, and I add your own free session.</li>
+          <li><strong>Did a friend send you?</strong> Reply with their name, and they get their free session.</li>
         </ol>
-        <p style="margin-top: 24px; line-height: 1.7; color: #4A4A4A;">The offer covers Hanukkah, Christmas, New Year, Three Kings and Orthodox Christmas. It ends on Thursday 7 January 2027.</p>
-        <p style="margin-top: 16px; color: #6B6B6B;">New here? <a data-umami-event="book-call" data-umami-event-place="holiday-offer" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600;">Book a free 30-minute call</a> first.</p>
+        <figure class="cert">
+          <img src="gift-certificate-sample.jpg?v=1" alt="Sample gift certificate for IFS coaching sessions, with a painted llama, the name Alex and four 60-minute sessions" loading="lazy" width="1200" height="750">
+          <figcaption>A sample gift certificate. Yours has their name on it.</figcaption>
+        </figure>
+        <p style="margin-top: 28px; line-height: 1.7; color: #4A4A4A;">The extra and free sessions come with these two packages. The offer ends on Thursday 7 January 2027.</p>
+        <p style="margin-top: 16px; color: #6B6B6B;">Looking for a single session or my novel as a gift? <a data-umami-event="gift-click" data-umami-event-place="holiday-offer" href="gifts" style="color: var(--accent); font-weight: 600;">See all the gifts &rarr;</a></p>
+        <p style="margin-top: 10px; color: #6B6B6B;">New here? <a data-umami-event="book-call" data-umami-event-place="holiday-offer" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600;">Book a free 30-minute call</a> first.</p>
       </div>
     </div>
   </section>
@@ -242,6 +255,6 @@
     </div>
   </footer>
 
-  <script src="main.js?v=11"></script>
+  <script src="main.js?v=12"></script>
 </body>
 </html>
