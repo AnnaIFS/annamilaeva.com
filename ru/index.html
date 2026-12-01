@@ -174,7 +174,7 @@
     }
     @media (prefers-reduced-motion: reduce) { .vw__card { transition: none; } .vw__card:hover { transform: none; } }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://annamilaeva.com/#anna","name":"Anna Milaeva","url":"https://annamilaeva.com/about","image":"https://annamilaeva.com/anna-about.jpg","jobTitle":"IFS Coach for People in Transition","description":"IFS coach trained through all three levels at the IFS Institute and a certified Deep Transformational Coach, working with professionals, leaders and people in transition.","knowsLanguage":[{"@type":"Language","name":"English"},{"@type":"Language","name":"Spanish"},{"@type":"Language","name":"Russian"}],"alumniOf":[{"@type":"Organization","name":"IFS Institute","url":"https://ifs-institute.com/"},{"@type":"CollegeOrUniversity","name":"Florida International University"}],"knowsAbout":["Internal Family Systems","IFS coaching","burnout","leadership","operations","career transition","AI coaching","AI adoption for professionals","Claude and ChatGPT setup"],"sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT","https://www.goodreads.com/author/show/69908090.Anna_Milaeva","https://www.amazon.com/e/B0GXYDLZBF","https://fino.website/about/"],"worksFor":{"@id":"https://fino.website/#org"}},{"@type":"ProfessionalService","@id":"https://annamilaeva.com/#practice","name":"Anna Milaeva","url":"https://annamilaeva.com/","image":"https://annamilaeva.com/og-image.png","description":"IFS coaching for professionals, leaders and people in transition. Online, in English and Spanish.","founder":{"@id":"https://annamilaeva.com/#anna"},"provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableLanguage":["en","es","ru"],"priceRange":"$105-$2550","currenciesAccepted":"USD","sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT"]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://annamilaeva.com/#anna","name":"Anna Milaeva","url":"https://annamilaeva.com/about","image":"https://annamilaeva.com/anna-about.jpg","jobTitle":"IFS Coach for People in Transition","description":"IFS coach trained through all three levels at the IFS Institute and a certified Deep Transformational Coach, working with professionals, leaders and people in transition.","knowsLanguage":[{"@type":"Language","name":"English"},{"@type":"Language","name":"Spanish"},{"@type":"Language","name":"Russian"}],"alumniOf":[{"@type":"Organization","name":"IFS Institute","url":"https://ifs-institute.com/"},{"@type":"CollegeOrUniversity","name":"Florida International University"}],"knowsAbout":["Internal Family Systems","IFS coaching","burnout","leadership","operations","career transition","AI coaching","AI adoption for professionals","Claude and ChatGPT setup"],"sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT","https://www.goodreads.com/author/show/69908090.Anna_Milaeva","https://www.amazon.com/e/B0GXYDLZBF","https://fino.website/about/"],"worksFor":{"@id":"https://fino.website/#org"}},{"@type":"ProfessionalService","@id":"https://annamilaeva.com/#practice","name":"Anna Milaeva","url":"https://annamilaeva.com/","image":"https://annamilaeva.com/og-image.png","description":"IFS coaching for professionals, leaders and people in transition. Online, in English, Spanish and Russian.","founder":{"@id":"https://annamilaeva.com/#anna"},"provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableLanguage":["en","es","ru"],"priceRange":"$105-$2550","currenciesAccepted":"USD","sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT"]}]}</script>
   <!-- Analytics: Umami, no cookies. The website ID comes from cloud.umami.is -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="d81dd3f9-1d51-4c90-a8b2-aab224a36bac" data-domains="annamilaeva.com"></script>
   <style>
@@ -199,6 +199,10 @@
       html[lang="ru"] body, html[lang="ru"] p, html[lang="ru"] li { font-size: 17px !important; }
       html[lang="ru"] .hero__creds { font-size: 14px !important; }
     }
+    /* Longer Russian text: price cards keep one height and their buttons on one line; long links may wrap */
+    html[lang="ru"] .pricing-grid { align-items: stretch; }
+    html[lang="ru"] .pricing-card > .btn:last-child, html[lang="ru"] .pricing-card > a.btn { margin-top: auto; }
+    html[lang="ru"] .bonus-note a { white-space: normal; }
     .nav__en { font-size: 0.62em; font-weight: 600; letter-spacing: 0.06em; opacity: 0.6; margin-left: 3px; vertical-align: 0.15em; }
   </style>
 </head>
@@ -216,14 +220,21 @@
           <a href="/ru/work-with-me" class="nav__dropdown-toggle">Работа со мной <span class="nav__dropdown-arrow"></span></a>
           <div class="nav__dropdown-menu">
             <a href="/ru/coaching">Коучинг 1:1</a>
+            <a href="/ru/self-quest">Программа Self-Quest</a>
             <a href="/ru/ai-clarity">ИИ-коучинг</a>
-            <a href="/self-quest" hreflang="en">Программа Self-Quest <span class="nav__en">EN</span></a>
-            <a href="/sacred-circles" hreflang="en">Sacred Circles <span class="nav__en">EN</span></a>
-            <a href="/couples" hreflang="en">Коучинг для пар <span class="nav__en">EN</span></a>
+            <a href="/ru/sacred-circles">Священные круги</a>
+            <a href="/ru/couples">Коучинг для пар</a>
             <a data-umami-event="fino-click" href="https://www.fino.website" target="_blank" rel="noopener noreferrer">Работа с командами <span class="nav__en">EN</span></a>
           </div>
         </div>
         <a href="/book" hreflang="en">Книга <span class="nav__en">EN</span></a>
+        <div class="nav__dropdown">
+          <a href="/ru/writing" class="nav__dropdown-toggle">Тексты <span class="nav__dropdown-arrow"></span></a>
+          <div class="nav__dropdown-menu">
+            <a href="/ru/writing#essays">Эссе</a>
+            <a href="/ru/writing#listen">Практики</a>
+          </div>
+        </div>
         <a href="/ru/contact">Контакт</a>
       </div>
       <div class="nav__lang" aria-label="Язык">
@@ -246,14 +257,22 @@
         <button class="nav__mobile-dropdown-toggle" aria-label="Открыть список услуг"><span class="nav__mobile-dropdown-arrow"></span></button>
         <div class="nav__mobile-dropdown-menu">
           <a href="/ru/coaching">Коучинг 1:1</a>
+            <a href="/ru/self-quest">Программа Self-Quest</a>
             <a href="/ru/ai-clarity">ИИ-коучинг</a>
-            <a href="/self-quest" hreflang="en">Программа Self-Quest <span class="nav__en">EN</span></a>
-            <a href="/sacred-circles" hreflang="en">Sacred Circles <span class="nav__en">EN</span></a>
-            <a href="/couples" hreflang="en">Коучинг для пар <span class="nav__en">EN</span></a>
+            <a href="/ru/sacred-circles">Священные круги</a>
+            <a href="/ru/couples">Коучинг для пар</a>
             <a data-umami-event="fino-click" href="https://www.fino.website" target="_blank" rel="noopener noreferrer">Работа с командами <span class="nav__en">EN</span></a>
         </div>
       </div>
       <a href="/book" hreflang="en">Книга <span class="nav__en">EN</span></a>
+      <div class="nav__mobile-dropdown">
+        <a href="/ru/writing" class="nav__mobile-dropdown-link">Тексты</a>
+        <button class="nav__mobile-dropdown-toggle" aria-label="Открыть список текстов"><span class="nav__mobile-dropdown-arrow"></span></button>
+        <div class="nav__mobile-dropdown-menu">
+          <a href="/ru/writing#essays">Эссе</a>
+            <a href="/ru/writing#listen">Практики</a>
+        </div>
+      </div>
       <a href="/ru/contact">Контакт</a>
       <div class="nav__lang-mobile" aria-label="Язык">
         <a href="/" lang="en" hreflang="en">English</a>
@@ -274,8 +293,8 @@
         <div class="hero__content">
           <h1>Главная работа происходит внутри. Остальное приходит следом.</h1>
           <p class="hero__sub">Для тех, кто сейчас посреди перемен. Работа, брак, команда, которая перестала работать, жизнь после диплома. Решение вы уже видите. Но что-то внутри продолжает ходить вокруг него кругами.</p>
-          <p class="hero__sub">Именно с этим «что-то» мы и работаем. Метод называется IFS (Internal Family Systems), модель внутренних семейных систем. А потом вместе готовим то, что будет дальше: план, трудный разговор, систему, которая снимет с вас часть нагрузки. Онлайн, на русском, английском и испанском.</p>
-          <p class="hero__creds">Прошла обучение в IFS Institute до третьего, высшего уровня. Сертифицированный коуч по глубинной трансформации (Certified Deep Transformational Coach). Больше десяти лет в операционном управлении. Клиенты более чем из 15 стран. Автор романа <em>Already in a Meeting</em>.</p>
+          <p class="hero__sub">Именно с этим «что-то» мы и работаем. Метод называется IFS, это модель внутренних семейных систем. А потом вместе готовим то, что будет дальше: план, трудный разговор, систему, которая снимет с вас часть нагрузки. Онлайн, на русском, английском и испанском.</p>
+          <p class="hero__creds">Прошла обучение в IFS Institute до третьего, высшего уровня. Сертифицированный коуч по глубинной трансформации. Больше десяти лет в операционном управлении. Клиенты более чем из 15 стран. Автор романа <em>Already in a Meeting</em>.</p>
           <div class="hero__buttons" style="display: flex; gap: 16px; flex-wrap: wrap;">
             <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Записаться на бесплатную встречу-знакомство</a>
             <a href="/ru/coaching" class="btn btn--outline">Как я работаю</a>
@@ -316,7 +335,7 @@
             <span class="shelf-card__tag">Новинка &middot; Мой первый роман</span>
             <span class="shelf-card__title"><em>Already in a Meeting</em></span>
             <span class="shelf-card__text">Пять человек, одна компания в беде и совещания, которых никто не видит: те, что идут внутри каждого из них. История о наших частях, которые никогда не перестают работать.</span>
-            <span class="shelf-card__text shelf-card__note">На английском. В мягкой обложке и на Kindle, бесплатно в Kindle+.</span>
+            <span class="shelf-card__text shelf-card__note">Роман вышел на английском и испанском. Русского издания пока нет. В мягкой обложке и на Kindle, бесплатно в Kindle+.</span>
             <span class="shelf-card__cta">
               <a data-umami-event="amazon-click" data-umami-event-product="already-in-a-meeting" href="https://www.amazon.com/dp/B0HD3GVY6Z/" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Купить на Amazon</a>
               <a data-umami-event="spotify-click" data-umami-event-product="already-in-a-meeting-audiobook" data-umami-event-place="home-shelf" href="https://open.spotify.com/show/2jGqSeqZqTpMonIxQKE9jx" target="_blank" rel="noopener noreferrer" class="btn btn--outline" aria-label="Аудиокнига на Spotify">Слушать на Spotify</a>
@@ -469,18 +488,18 @@
             <p>Мы строим то, что будет дальше. План с настоящими этапами, резюме, слова для разговора в четверг. Там, где часть нагрузки может взять на себя ИИ, настраиваем его вместе.</p>
           </div>
         </div>
-        <p class="hm-feature__foot">Можно выбрать одну сессию, четыре сессии или <a href="/self-quest" class="fino-link" style="font-weight: 600;" hreflang="en">Self-Quest</a>, восемь недель с полным погружением (страница на английском). <a href="/ru/coaching" class="fino-link" style="font-weight: 600;">Как устроен коучинг &rarr;</a></p>
+        <p class="hm-feature__foot">Можно выбрать одну сессию, четыре сессии или <a href="/ru/self-quest" class="fino-link" style="font-weight: 600;">Self-Quest</a>, восемь недель с полным погружением. <a href="/ru/coaching" class="fino-link" style="font-weight: 600;">Как устроен коучинг &rarr;</a></p>
       </div>
       <div class="grid-2" style="margin-top: 28px; gap: 28px; align-items: stretch;">
         <div class="card fade-in">
           <span class="card__icon">02</span>
-          <h3>Sacred Circles</h3>
-          <p>Семь недель глубокой работы в небольшой группе. Что-то меняется, когда вы видите, как другие проходят через то, что казалось только вашим. Круги идут на английском, иногда на испанском. <a href="/sacred-circles" class="fino-link" hreflang="en">Подробнее (на английском) &rarr;</a></p>
+          <h3>Священные круги</h3>
+          <p>Семь недель глубокой работы в небольшой группе. Что-то меняется, когда вы видите, как другие проходят через то, что казалось только вашим. Круги идут на английском, иногда на испанском. <a href="/ru/sacred-circles" class="fino-link">Подробнее &rarr;</a></p>
         </div>
         <div class="card fade-in">
           <span class="card__icon">03</span>
           <h3>Коучинг для пар</h3>
-          <p>Два человека, два набора частей, одни отношения. С парами мы работаем вдвоём с моим мужем Дарио. Он организационный психолог и прошёл обучение IFS. Одной и той же ссоры по кругу уже достаточно, чтобы прийти. <a href="/couples" class="fino-link" hreflang="en">Подробнее (на английском) &rarr;</a></p>
+          <p>Два человека, два набора частей, одни отношения. С парами мы работаем вдвоём с моим мужем Дарио. Он организационный психолог и прошёл обучение IFS. Одной и той же ссоры по кругу уже достаточно, чтобы прийти. <a href="/ru/couples" class="fino-link">Подробнее &rarr;</a></p>
         </div>
       </div>
       <a class="hm-teams fade-in" data-umami-event="ai-click" href="/ru/ai-clarity">
@@ -508,7 +527,7 @@
           <hr class="line-accent">
           <p>Я родилась в России. В 13 лет переехала в Аргентину, в 20 в Соединённые Штаты. Сама оплатила университет и магистратуру, работая на двух работах. Потом больше десяти лет в стартапах, всегда в той комнате, где что-то ломалось. Я тоже выгорела. Медленно, пока не перестала себя узнавать.</p>
           <p>Тогда я перестала чинить то, что снаружи. Внутренней работой я занималась уже много лет. Дыхательные практики, медитация, круги в разных частях света. Когда я нашла IFS, что-то встало на своё место.</p>
-          <p>Я прошла обучение в IFS Institute, все три уровня, и я сертифицированный коуч по глубинной трансформации (Certified Deep Transformational Coach). Годы в операционном управлении остались со мной. Когда вам нужен план, бюджет или система для того, что дальше, мы строим их вместе прямо на сессии. С тех пор я работала с клиентами более чем из 15 стран. Что бы вас сюда ни привело, вам здесь рады.</p>
+          <p>Я прошла обучение в IFS Institute, все три уровня, и я сертифицированный коуч по глубинной трансформации. Годы в операционном управлении остались со мной. Когда вам нужен план, бюджет или система для того, что дальше, мы строим их вместе прямо на сессии. С тех пор я работала с клиентами более чем из 15 стран. Что бы вас сюда ни привело, вам здесь рады.</p>
           <a href="/ru/about" class="btn btn--ghost">Моя история целиком</a>
         </div>
       </div>
@@ -599,6 +618,7 @@
           <a href="/ru/about">Обо мне</a>
           <a href="/ru/work-with-me">Работа со мной</a>
           <a href="/book" hreflang="en">Книга <span class="nav__en">EN</span></a>
+          <a href="/ru/writing">Тексты</a>
           <a href="/ru/contact">Контакт</a>
         </div>
         <div class="footer__social">
@@ -610,7 +630,7 @@
         </div>
       </div>
       <div class="footer__bottom">
-        <span>&copy; 2026 Анна Милаева. Все права защищены. <a href="/privacy" class="footer__legal-link" hreflang="en">Конфиденциальность (EN)</a></span>
+        <span>&copy; 2026 Анна Милаева. Все права защищены. <a href="/ru/privacy" class="footer__legal-link">Конфиденциальность</a></span>
         <span>Коучинг не является психотерапией и не предназначен для диагностики, лечения или профилактики каких-либо заболеваний или психических расстройств. Если вы переживаете острый психологический кризис, пожалуйста, обратитесь к лицензированному специалисту.</span>
         <span style="font-weight:bold;color:#e87a2e;">Сайт сделан в <a data-umami-event="fino-click" href="https://fino.website/studio/" target="_blank" rel="noopener noreferrer" style="color:#e87a2e;font-weight:bold;">FINO Studio</a></span>
       </div>
