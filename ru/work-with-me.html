@@ -33,23 +33,33 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600&amp;display=swap">
   <link rel="stylesheet" href="/styles.css?v=47">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://annamilaeva.com/#anna","name":"Anna Milaeva","url":"https://annamilaeva.com/about","image":"https://annamilaeva.com/anna-about.jpg","jobTitle":"IFS Coach for People in Transition","description":"IFS coach trained through all three levels at the IFS Institute and a certified Deep Transformational Coach, working with professionals, leaders and people in transition.","knowsLanguage":[{"@type":"Language","name":"English"},{"@type":"Language","name":"Spanish"},{"@type":"Language","name":"Russian"}],"alumniOf":[{"@type":"Organization","name":"IFS Institute","url":"https://ifs-institute.com/"},{"@type":"CollegeOrUniversity","name":"Florida International University"}],"knowsAbout":["Internal Family Systems","IFS coaching","burnout","leadership","operations","career transition"],"sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT","https://www.goodreads.com/author/show/69908090.Anna_Milaeva","https://www.amazon.com/e/B0GXYDLZBF","https://fino.website/about/"],"worksFor":{"@id":"https://fino.website/#org"}},{"@type":"ProfessionalService","@id":"https://annamilaeva.com/#practice","name":"Anna Milaeva","url":"https://annamilaeva.com/","image":"https://annamilaeva.com/og-image.png","description":"IFS coaching for professionals, leaders and people in transition. Online, in English and Spanish.","founder":{"@id":"https://annamilaeva.com/#anna"},"provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableLanguage":["en","es","ru"],"priceRange":"$105-$2550","currenciesAccepted":"USD","sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT"]}]}</script>
   <!-- Analytics: Umami, no cookies. The website ID comes from cloud.umami.is -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="d81dd3f9-1d51-4c90-a8b2-aab224a36bac" data-domains="annamilaeva.com"></script>
   <style>
-    /* Russian pages use one family, Manrope, for headings and text. Anna picked it on 30 Nov 2026 after
-       rejecting serif Cyrillic (Playfair, PT Serif) and Inter. Manrope has no italic, so nothing is slanted. */
-    html[lang="ru"] { --font-heading: 'Manrope', sans-serif; --font-body: 'Manrope', sans-serif; }
-    html[lang="ru"] body, html[lang="ru"] button, html[lang="ru"] input, html[lang="ru"] textarea { font-family: 'Manrope', sans-serif; }
+    /* Russian pages: one plain sans for headings and text, sizes in line with Russian professional sites
+       (headings 37 to 50px, text 16 to 17px). No slanted text. */
+    html[lang="ru"] { --font-heading: 'Nunito Sans', sans-serif; --font-body: 'Nunito Sans', sans-serif; }
+    html[lang="ru"] body, html[lang="ru"] button, html[lang="ru"] input, html[lang="ru"] textarea { font-family: 'Nunito Sans', sans-serif; }
     html[lang="ru"] body * { font-style: normal !important; }
-    html[lang="ru"] h1, html[lang="ru"] h2, html[lang="ru"] h3, html[lang="ru"] h4 { font-weight: 600; letter-spacing: -0.022em; line-height: 1.22; }
-    html[lang="ru"] h1 { font-size: clamp(1.85rem, 4vw, 2.9rem); }
-    html[lang="ru"] .hero--home h1 { font-size: clamp(1.8rem, 2.8vw, 2.5rem); line-height: 1.2; }
-    html[lang="ru"] h2 { font-size: clamp(1.5rem, 2.8vw, 2.1rem); }
-    html[lang="ru"] h3 { font-size: clamp(1.12rem, 2vw, 1.3rem); line-height: 1.3; }
-    html[lang="ru"] .nav__logo { font-size: 1.12rem; font-weight: 600; letter-spacing: -0.015em; }
+    html[lang="ru"] h1, html[lang="ru"] h2, html[lang="ru"] h3, html[lang="ru"] h4 { font-weight: 600; letter-spacing: 0; line-height: 1.25; }
+    html[lang="ru"] h1 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); }
+    html[lang="ru"] .hero--home h1 { font-size: clamp(1.7rem, 2.6vw, 2.3rem); line-height: 1.22; }
+    html[lang="ru"] h2 { font-size: clamp(1.45rem, 2.4vw, 1.95rem); }
+    html[lang="ru"] h3 { font-size: clamp(1.1rem, 1.6vw, 1.25rem); line-height: 1.3; }
+    html[lang="ru"] .hero__sub { font-size: 1.06rem; line-height: 1.65; }
+    html[lang="ru"] .nav__logo { font-size: 1.1rem; font-weight: 600; letter-spacing: 0; }
+    html[lang="ru"] .btn { letter-spacing: 0.01em; }
+    /* Phones: the shared stylesheet forces h1 38px, h2 30px, h3 22px and text 18px; Russian words are longer */
+    @media (max-width: 768px) {
+      html[lang="ru"] h1, html[lang="ru"] .hero--home h1 { font-size: 29px !important; line-height: 1.22 !important; }
+      html[lang="ru"] h2 { font-size: 24px !important; line-height: 1.25 !important; }
+      html[lang="ru"] h3 { font-size: 19px !important; }
+      html[lang="ru"] body, html[lang="ru"] p, html[lang="ru"] li { font-size: 17px !important; }
+      html[lang="ru"] .hero__creds { font-size: 14px !important; }
+    }
     .nav__en { font-size: 0.62em; font-weight: 600; letter-spacing: 0.06em; opacity: 0.6; margin-left: 3px; vertical-align: 0.15em; }
   </style>
 </head>
@@ -122,9 +132,9 @@
   <section class="hero hero--compact" style="background: radial-gradient(ellipse at 60% 40%, #F0E8DE 0%, #FAF7F2 65%);">
     <div class="container">
       <div class="hero__content hero__content--center fade-in">
-        <h1>Работа, которую мы делаем вместе</h1>
+        <h1>Как мы работаем вместе</h1>
         <hr class="line-accent line-accent--center" style="width: 60px; height: 3px;">
-        <p class="hero__sub">Три способа работать со мной и отдельная дверь для команд. Все они начинаются в одном и том же месте.</p>
+        <p class="hero__sub">Три формата работы со мной и отдельный — для команд. Все они начинаются в одном и том же месте.</p>
       </div>
     </div>
   </section>
@@ -144,8 +154,8 @@
           <div class="service-block__label">01</div>
           <h2>Коучинг 1:1</h2>
           <hr class="line-accent">
-          <p>Внутренняя работа и внешняя, в одних и тех же сессиях. Мы работаем по методу IFS (Internal Family Systems, «внутренние семейные системы») и знакомимся с частями, которые подгоняют, защищают или отключаются. Внутренний критик, перфекционист, та часть, что давно без сил. Потом строим то, что дальше: план с настоящими этапами, резюме, слова для разговора в четверг. Если часть нагрузки может взять на себя ИИ, мы настраиваем его вместе и знакомимся с той вашей частью, которая этому сопротивляется.</p>
-          <p>Выберите то, что подходит: одна сессия, четыре сессии или <a href="/self-quest" class="fino-link" style="font-weight: 600;" hreflang="en">Self-Quest (на английском)</a>, восемь недель с полным погружением в восемь качеств Селф-лидерства.</p>
+          <p>Внутренняя работа и внешняя, в одних и тех же сессиях. Мы работаем по методу IFS (Internal Family Systems, модель внутренних семейных систем) и знакомимся с частями, которые подгоняют, защищают или отключаются. Внутренний критик, перфекционист, та часть, что давно без сил. Потом строим то, что дальше: план с настоящими этапами, резюме, слова для разговора в четверг. Если часть нагрузки может взять на себя ИИ, мы настраиваем его вместе и знакомимся с той вашей частью, которая этому сопротивляется.</p>
+          <p>Выберите то, что подходит: одна сессия, четыре сессии или <a href="/self-quest" class="fino-link" style="font-weight: 600;" hreflang="en">Self-Quest (на английском)</a>, восемь недель с полным погружением в восемь качеств лидерства Селф.</p>
         </div>
         <div>
           <a href="/ru/coaching" class="btn btn--primary">Подробнее</a>
@@ -196,7 +206,7 @@
           <div class="service-block__label">Для команд</div>
           <h2>У вашей команды тоже есть части.</h2>
           <hr class="line-accent">
-          <p>Конфликт, который никто не называет вслух. Совещание, которое ходит по кругу. Через <a data-umami-event="fino-click" href="https://www.fino.website" target="_blank" rel="noopener noreferrer" class="fino-link">FINO</a> я работаю с командами и компаниями над обеими системами, на которых держится любая команда: процессы и инструменты, а ещё люди внутри них. Часто я приглашаю команды в эту работу через свой роман <a href="/book" hreflang="en">Already in a Meeting (на английском)</a>.</p>
+          <p>Конфликт, который никто не называет вслух. Совещание, которое ходит по кругу. Через <a data-umami-event="fino-click" href="https://www.fino.website" target="_blank" rel="noopener noreferrer" class="fino-link">FINO</a> я работаю с командами и компаниями над обеими системами, на которых держится любая команда: процессы и инструменты, а ещё люди внутри них. Часто команды приходят в эту работу через мой роман <a href="/book" hreflang="en">Already in a Meeting (на английском)</a>.</p>
         </div>
         <div>
           <a data-umami-event="fino-click" href="https://www.fino.website" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Сайт FINO (на английском)</a>

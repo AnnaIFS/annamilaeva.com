@@ -33,7 +33,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600&amp;display=swap">
   <link rel="stylesheet" href="/styles.css?v=47">
   <style>
     /* Two circles, one mark. On the outer card the ring breathes and sends a
@@ -65,17 +65,27 @@
   <!-- Analytics: Umami, no cookies. The website ID comes from cloud.umami.is -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="d81dd3f9-1d51-4c90-a8b2-aab224a36bac" data-domains="annamilaeva.com"></script>
   <style>
-    /* Russian pages use one family, Manrope, for headings and text. Anna picked it on 30 Nov 2026 after
-       rejecting serif Cyrillic (Playfair, PT Serif) and Inter. Manrope has no italic, so nothing is slanted. */
-    html[lang="ru"] { --font-heading: 'Manrope', sans-serif; --font-body: 'Manrope', sans-serif; }
-    html[lang="ru"] body, html[lang="ru"] button, html[lang="ru"] input, html[lang="ru"] textarea { font-family: 'Manrope', sans-serif; }
+    /* Russian pages: one plain sans for headings and text, sizes in line with Russian professional sites
+       (headings 37 to 50px, text 16 to 17px). No slanted text. */
+    html[lang="ru"] { --font-heading: 'Nunito Sans', sans-serif; --font-body: 'Nunito Sans', sans-serif; }
+    html[lang="ru"] body, html[lang="ru"] button, html[lang="ru"] input, html[lang="ru"] textarea { font-family: 'Nunito Sans', sans-serif; }
     html[lang="ru"] body * { font-style: normal !important; }
-    html[lang="ru"] h1, html[lang="ru"] h2, html[lang="ru"] h3, html[lang="ru"] h4 { font-weight: 600; letter-spacing: -0.022em; line-height: 1.22; }
-    html[lang="ru"] h1 { font-size: clamp(1.85rem, 4vw, 2.9rem); }
-    html[lang="ru"] .hero--home h1 { font-size: clamp(1.8rem, 2.8vw, 2.5rem); line-height: 1.2; }
-    html[lang="ru"] h2 { font-size: clamp(1.5rem, 2.8vw, 2.1rem); }
-    html[lang="ru"] h3 { font-size: clamp(1.12rem, 2vw, 1.3rem); line-height: 1.3; }
-    html[lang="ru"] .nav__logo { font-size: 1.12rem; font-weight: 600; letter-spacing: -0.015em; }
+    html[lang="ru"] h1, html[lang="ru"] h2, html[lang="ru"] h3, html[lang="ru"] h4 { font-weight: 600; letter-spacing: 0; line-height: 1.25; }
+    html[lang="ru"] h1 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); }
+    html[lang="ru"] .hero--home h1 { font-size: clamp(1.7rem, 2.6vw, 2.3rem); line-height: 1.22; }
+    html[lang="ru"] h2 { font-size: clamp(1.45rem, 2.4vw, 1.95rem); }
+    html[lang="ru"] h3 { font-size: clamp(1.1rem, 1.6vw, 1.25rem); line-height: 1.3; }
+    html[lang="ru"] .hero__sub { font-size: 1.06rem; line-height: 1.65; }
+    html[lang="ru"] .nav__logo { font-size: 1.1rem; font-weight: 600; letter-spacing: 0; }
+    html[lang="ru"] .btn { letter-spacing: 0.01em; }
+    /* Phones: the shared stylesheet forces h1 38px, h2 30px, h3 22px and text 18px; Russian words are longer */
+    @media (max-width: 768px) {
+      html[lang="ru"] h1, html[lang="ru"] .hero--home h1 { font-size: 29px !important; line-height: 1.22 !important; }
+      html[lang="ru"] h2 { font-size: 24px !important; line-height: 1.25 !important; }
+      html[lang="ru"] h3 { font-size: 19px !important; }
+      html[lang="ru"] body, html[lang="ru"] p, html[lang="ru"] li { font-size: 17px !important; }
+      html[lang="ru"] .hero__creds { font-size: 14px !important; }
+    }
     .nav__en { font-size: 0.62em; font-weight: 600; letter-spacing: 0.06em; opacity: 0.6; margin-left: 3px; vertical-align: 0.15em; }
   </style>
 </head>
@@ -228,7 +238,7 @@
             </svg>
           </div>
           <h3>Внутренний слой</h3>
-          <p>Те ваши части, которые сопротивляются, замирают, откладывают или начинают работать на износ, когда появляется что-то новое. Это IFS (Internal Family Systems, «внутренние семейные системы») применительно к технологиям. О себе вы узнаёте больше, чем ожидали.</p>
+          <p>Те ваши части, которые сопротивляются, замирают, откладывают или начинают работать на износ, когда появляется что-то новое. Это IFS (Internal Family Systems, модель внутренних семейных систем) применительно к технологиям. О себе вы узнаёте больше, чем ожидали.</p>
         </div>
       </div>
     </div>
@@ -250,7 +260,7 @@
         <div class="steps__item">
           <div class="steps__number">2</div>
           <div class="steps__content">
-            <h3>Вы перестаёте реагировать на каждый новый инструмент и начинаете строить то, что работает именно для вас.</h3>
+            <h3>Вы перестаёте дёргаться из-за каждого нового инструмента и начинаете строить то, что работает именно для вас.</h3>
           </div>
         </div>
         <div class="steps__item">
@@ -337,7 +347,7 @@
   <section class="section">
     <div class="container">
       <div class="how-i-work fade-in" style="max-width: 720px; margin: 0 auto;">
-        <p>Я всю жизнь пробую новое одной из первых. Появляется новая технология, а я уже внутри: проверяю, где у неё границы, разбираюсь, что она умеет на самом деле, а что о ней только говорят.</p>
+        <p>Я всю жизнь пробую новое одной из первых. Появляется новая технология, а я уже в ней разбираюсь: проверяю, где у неё границы, разбираюсь, что она умеет на самом деле, а что о ней только говорят.</p>
 
         <p>ИИ я пользуюсь с самого начала. Попробовала почти всё, что есть: Claude, ChatGPT, Gemini, Grok, Perplexity. Каждый день пишу, думаю и создаю с его помощью. Я не разработчик, но с ИИ-инструментами делала веб-приложения. Больше десяти лет я проработала в стартапах, где вся работа и состояла в том, чтобы понять, что действительно работает под давлением.</p>
 

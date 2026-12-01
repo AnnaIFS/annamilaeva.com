@@ -34,7 +34,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600&amp;display=swap">
   <link rel="stylesheet" href="/styles.css?v=47">
   <style>
     /* Composite cards: flip on desktop hover/click, crossfade on touch.
@@ -178,17 +178,27 @@
   <!-- Analytics: Umami, no cookies. The website ID comes from cloud.umami.is -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="d81dd3f9-1d51-4c90-a8b2-aab224a36bac" data-domains="annamilaeva.com"></script>
   <style>
-    /* Russian pages use one family, Manrope, for headings and text. Anna picked it on 30 Nov 2026 after
-       rejecting serif Cyrillic (Playfair, PT Serif) and Inter. Manrope has no italic, so nothing is slanted. */
-    html[lang="ru"] { --font-heading: 'Manrope', sans-serif; --font-body: 'Manrope', sans-serif; }
-    html[lang="ru"] body, html[lang="ru"] button, html[lang="ru"] input, html[lang="ru"] textarea { font-family: 'Manrope', sans-serif; }
+    /* Russian pages: one plain sans for headings and text, sizes in line with Russian professional sites
+       (headings 37 to 50px, text 16 to 17px). No slanted text. */
+    html[lang="ru"] { --font-heading: 'Nunito Sans', sans-serif; --font-body: 'Nunito Sans', sans-serif; }
+    html[lang="ru"] body, html[lang="ru"] button, html[lang="ru"] input, html[lang="ru"] textarea { font-family: 'Nunito Sans', sans-serif; }
     html[lang="ru"] body * { font-style: normal !important; }
-    html[lang="ru"] h1, html[lang="ru"] h2, html[lang="ru"] h3, html[lang="ru"] h4 { font-weight: 600; letter-spacing: -0.022em; line-height: 1.22; }
-    html[lang="ru"] h1 { font-size: clamp(1.85rem, 4vw, 2.9rem); }
-    html[lang="ru"] .hero--home h1 { font-size: clamp(1.8rem, 2.8vw, 2.5rem); line-height: 1.2; }
-    html[lang="ru"] h2 { font-size: clamp(1.5rem, 2.8vw, 2.1rem); }
-    html[lang="ru"] h3 { font-size: clamp(1.12rem, 2vw, 1.3rem); line-height: 1.3; }
-    html[lang="ru"] .nav__logo { font-size: 1.12rem; font-weight: 600; letter-spacing: -0.015em; }
+    html[lang="ru"] h1, html[lang="ru"] h2, html[lang="ru"] h3, html[lang="ru"] h4 { font-weight: 600; letter-spacing: 0; line-height: 1.25; }
+    html[lang="ru"] h1 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); }
+    html[lang="ru"] .hero--home h1 { font-size: clamp(1.7rem, 2.6vw, 2.3rem); line-height: 1.22; }
+    html[lang="ru"] h2 { font-size: clamp(1.45rem, 2.4vw, 1.95rem); }
+    html[lang="ru"] h3 { font-size: clamp(1.1rem, 1.6vw, 1.25rem); line-height: 1.3; }
+    html[lang="ru"] .hero__sub { font-size: 1.06rem; line-height: 1.65; }
+    html[lang="ru"] .nav__logo { font-size: 1.1rem; font-weight: 600; letter-spacing: 0; }
+    html[lang="ru"] .btn { letter-spacing: 0.01em; }
+    /* Phones: the shared stylesheet forces h1 38px, h2 30px, h3 22px and text 18px; Russian words are longer */
+    @media (max-width: 768px) {
+      html[lang="ru"] h1, html[lang="ru"] .hero--home h1 { font-size: 29px !important; line-height: 1.22 !important; }
+      html[lang="ru"] h2 { font-size: 24px !important; line-height: 1.25 !important; }
+      html[lang="ru"] h3 { font-size: 19px !important; }
+      html[lang="ru"] body, html[lang="ru"] p, html[lang="ru"] li { font-size: 17px !important; }
+      html[lang="ru"] .hero__creds { font-size: 14px !important; }
+    }
     .nav__en { font-size: 0.62em; font-weight: 600; letter-spacing: 0.06em; opacity: 0.6; margin-left: 3px; vertical-align: 0.15em; }
   </style>
 </head>
@@ -264,7 +274,7 @@
         <div class="hero__content">
           <h1>Главная работа происходит внутри. Остальное приходит следом.</h1>
           <p class="hero__sub">Для тех, кто сейчас посреди перемен. Работа, брак, команда, которая перестала работать, жизнь после диплома. Решение вы уже видите. Но что-то внутри продолжает ходить вокруг него кругами.</p>
-          <p class="hero__sub">С этим «что-то» мы и работаем, с помощью IFS (Internal Family Systems, «внутренние семейные системы»). А потом вместе строим то, что будет дальше: план, трудный разговор, систему, которая снимет с вас часть нагрузки. Онлайн, на русском, английском и испанском.</p>
+          <p class="hero__sub">Именно с этим «что-то» мы и работаем. Метод называется IFS (Internal Family Systems), модель внутренних семейных систем. А потом вместе готовим то, что будет дальше: план, трудный разговор, систему, которая снимет с вас часть нагрузки. Онлайн, на русском, английском и испанском.</p>
           <p class="hero__creds">Прошла обучение в IFS Institute до третьего, высшего уровня. Сертифицированный коуч по глубинной трансформации (Certified Deep Transformational Coach). Больше десяти лет в операционном управлении. Клиенты более чем из 15 стран. Автор романа <em>Already in a Meeting</em>.</p>
           <div class="hero__buttons" style="display: flex; gap: 16px; flex-wrap: wrap;">
             <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Записаться на бесплатную встречу-знакомство</a>
@@ -287,7 +297,7 @@
           <cite class="voice__who">Клиентка, США</cite>
         </blockquote>
         <blockquote class="voice">
-          <p class="voice__quote">Она умеет слушать с любопытством и без осуждения, и поэтому отлично замечает части. Она даёт моему процессу идти своим ходом и доверяет моему чутью, даже когда я сама себе не доверяю.</p>
+          <p class="voice__quote">Она умеет слушать с любопытством и без осуждения, и поэтому из неё получается настоящий «детектор частей». Она даёт моему процессу идти своим ходом и доверяет моему чутью, даже когда я сама себе не доверяю.</p>
           <cite class="voice__who">Yailen, руководитель аналитики</cite>
         </blockquote>
       </div>
@@ -321,7 +331,7 @@
           <span class="shelf-card__body">
             <span class="shelf-card__tag">Рабочая тетрадь</span>
             <span class="shelf-card__title">The Self-Journal</span>
-            <span class="shelf-card__text">Восемь недель. Восемь качеств Селф-лидерства из IFS. Место, чтобы писать от руки, рисовать свои части на полях и сделать тетрадь своей. На английском и испанском.</span>
+            <span class="shelf-card__text">Восемь недель. Восемь качеств лидерства Селф из IFS. Место, чтобы писать от руки, рисовать свои части на полях и сделать тетрадь своей. На английском и испанском.</span>
             <span class="shelf-card__cta">
               <a data-umami-event="amazon-click" data-umami-event-product="self-journal" href="https://www.amazon.com/Self-Journal-Weeks-Self-leadership-Exploration/dp/B0GXYMVK87/" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Купить на Amazon</a>
               <a data-umami-event="amazon-click" data-umami-event-product="diario-de-tus-partes" href="https://www.amazon.com/dp/B0H38NM77Y/" target="_blank" rel="noopener noreferrer" class="shelf-card__undercta">Издание на испанском &rarr;</a>
@@ -348,17 +358,17 @@
         <div class="col-card fade-in">
           <div class="col-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11h19"/><path d="M8.5 11a3.5 3.5 0 0 1 7 0"/><path d="M12 3.5v1.5M6.2 5.6l1 1M17.8 5.6l-1 1"/><path d="M11.3 11C10.8 15 7 17 5 21"/><path d="M12.7 11c.5 4 4.3 6 6.3 10"/><path d="M12 14.5v1.5M12 18.5v2"/></svg></div>
           <h3>Люди в период перемен</h3>
-          <p>В вашей жизни сдвигается что-то большое. Работа, с которой пора уходить, или та, которую страшно захотеть. Отношения, в которых вы никак не можете определиться. Диплом, который не получается закончить, потому что закончить — значит выбрать, что дальше. Вам не нужен человек, который решит за вас. Вам нужно услышать всех себя, прежде чем решать.</p>
+          <p>В вашей жизни сдвигается что-то большое. Работа, с которой пора уходить, или та, которую страшно захотеть. Отношения, в которых вы никак не можете определиться. Диплом, который не получается закончить, потому что закончить — значит выбрать, что дальше. Вам не нужен человек, который решит за вас. Вам нужно услышать себя целиком, прежде чем решать.</p>
         </div>
         <div class="col-card fade-in">
           <div class="col-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.2 8.8l-1.9 4.5-4.5 1.9 1.9-4.5z"/><path d="M12 3v1.6M12 19.4V21M3 12h1.6M19.4 12H21"/></svg></div>
           <h3>Специалисты и руководители</h3>
-          <p>Вы хорошо делаете своё дело, на вас рассчитывают. В последнее время это стоит дороже, чем должно. Вы тянете команду или дом почти в одиночку. Работа мечты превратилась во что-то другое, и вы уже думаете, как не выгореть на следующей. Внутренний критик называет себя мотивацией. На деле он просто выматывает.</p>
+          <p>Вы хорошо делаете своё дело, на вас рассчитывают. В последнее время это обходится вам слишком дорого. Вы тянете команду или дом почти в одиночку. Работа мечты превратилась во что-то другое, и вы уже думаете, как не выгореть на следующей. Внутренний критик называет себя мотивацией. На деле он просто выматывает.</p>
         </div>
         <div class="col-card fade-in">
           <div class="col-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13.5h16"/><path d="M12 13.5V7.5"/><path d="M12 9.5C9.2 9.5 7.6 8 7.6 5.6c2.8 0 4.4 1.5 4.4 3.9z"/><path d="M12 8.5c2.8 0 4.4-1.5 4.4-3.9-2.8 0-4.4 1.5-4.4 3.9z"/><path d="M12 13.5v7M12 16.5l-3.2 2.8M12 16.5l3.2 2.8"/></svg></div>
           <h3>Те, кто идёт глубже</h3>
-          <p>За плечами у вас ретриты, терапия, работа над собой. Что-то сдвинулось. Теперь хочется это встроить в жизнь: чтобы то, что вы увидели, держалось в обычные дни, в том, как вы говорите с близкими, в том, какой вы приходите на работу в самый обычный вторник. Ясность не должна исчезать к четвергу. Здесь она остаётся.</p>
+          <p>За плечами у вас ретриты, терапия, работа над собой. Что-то сдвинулось. Теперь хочется это встроить в жизнь: чтобы то, что вы увидели, держалось в обычные дни, в том, как вы говорите с близкими, в том, какой вы приходите на работу в самый обычный вторник. Ясность не должна исчезать к четвергу. Здесь мы делаем так, чтобы она осталась.</p>
         </div>
       </div>
     </div>
@@ -389,7 +399,7 @@
             </div>
             <div class="hm-card__face hm-card__back">
               <span class="hm-inside-label">Совещание внутри</span>
-              <p>Мы познакомились с частью, которая держала её незаметной с тех пор, как она была новенькой в новой стране. Этой части казалось: когда тебя недооценивают, так безопаснее. Мы поблагодарили её и попросили на час пересесть в задний ряд. Потом написали её историю, проговорили вслух, и на собеседование она вошла, зная, что она сделала.</p>
+              <p>Мы познакомились с частью, которая держала её незаметной с тех пор, как она была новенькой в новой стране. Этой части казалось: когда тебя недооценивают, так безопаснее. Мы поблагодарили её и попросили на час пересесть в задний ряд. Потом написали её историю, проговорили вслух, и на собеседование она вошла, точно зная, чего добилась.</p>
             </div>
           </div>
         </div>
@@ -434,7 +444,7 @@
         </div>
       </div>
       <p class="fade-in" style="text-align: center; margin-top: 36px; max-width: 600px; margin-left: auto; margin-right: auto; font-size: 0.95rem; color: var(--text-light); font-style: italic;">Эти четверо — собирательные образы. Людей я выдумала. А вот части совершенно настоящие, и они записываются на сессии каждую неделю.</p>
-      <p class="fade-in" style="text-align: center; margin-top: 14px; max-width: 680px; margin-left: auto; margin-right: auto;"><a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none; font-weight: 600;">Если одна из них откликнулась, пока вы читали, об этом стоит поговорить &rarr;</a></p>
+      <p class="fade-in" style="text-align: center; margin-top: 14px; max-width: 680px; margin-left: auto; margin-right: auto;"><a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none; font-weight: 600;">Если, пока вы читали, в вас что-то отозвалось, об этом стоит поговорить &rarr;</a></p>
     </div>
   </section>
 
@@ -448,7 +458,7 @@
       <div class="card fade-in hm-feature" style="margin-top: 48px;">
         <span class="card__icon">01</span>
         <h3>Коучинг 1:1</h3>
-        <p class="hm-feature__lead">Внутренняя работа и внешняя, в одних и тех же сессиях.</p>
+        <p class="hm-feature__lead">Внутренняя и внешняя работа — на одних и тех же сессиях.</p>
         <div class="hm-feature__cols">
           <div>
             <span class="hm-feature__label">Внутри</span>
@@ -474,7 +484,7 @@
         </div>
       </div>
       <a class="hm-teams fade-in" data-umami-event="ai-click" href="/ru/ai-clarity">
-        <span class="hm-teams__title">ИИ сейчас слишком много.</span>
+        <span class="hm-teams__title">Вокруг ИИ сейчас слишком много всего.</span>
         <span class="hm-teams__text">Так и есть. Меня всё время просят с этим помочь, поэтому мы делаем это прямо в коучинге. Настраиваем инструменты вроде Claude и ChatGPT под вашу настоящую работу и знакомимся с той вашей частью, которая им сопротивляется.</span>
         <span class="hm-teams__cta">ИИ-коучинг &rarr;</span>
       </a>
@@ -512,7 +522,7 @@
       <hr class="line-accent line-accent--center">
       <div class="vw fade-in" id="clientVoices">
         <blockquote class="vw__lead">
-          <p>«На нашей первой сессии мои сопротивляющиеся и защищающие части сразу дали о себе знать. &hellip; Своим присутствием и тёплыми словами она очень быстро помогла мне почувствовать себя в безопасности.»</p>
+          <p>«На нашей первой сессии мои сопротивляющиеся и защитные части сразу дали о себе знать. &hellip; Своим присутствием и тёплыми словами она очень быстро помогла мне почувствовать себя в безопасности.»</p>
           <cite>Ilinca S.</cite>
         </blockquote>
         <div class="vw__wall">
@@ -525,11 +535,11 @@
             <cite><strong>Katja</strong>, риелтор, США</cite>
           </blockquote>
           <blockquote class="vw__card">
-            <p>«Анна замечательная, и у неё огромный запас знаний! Я безмерно благодарен за возможность работать с ней и <span class="vw__hi">погрузиться глубоко во внутренние миры</span>. Очень рекомендую всем, кто хочет выйти на новый уровень в жизни и карьере.»</p>
+            <p>«Анна замечательная, и она очень много знает! Я безмерно благодарен за возможность работать с ней и <span class="vw__hi">погрузиться глубоко во внутренние миры</span>. Очень рекомендую всем, кто хочет выйти на новый уровень в жизни и карьере.»</p>
             <cite><strong>Christian</strong></cite>
           </blockquote>
           <blockquote class="vw__card">
-            <p>«IFS стал последним кусочком пазла в исцелении моего внутреннего мира. Я не ожидала, что нечто настолько простое может быть таким сильным. С Анной я познакомилась со своими частями. <span class="vw__hi">Моя травма потеряла своё напряжение</span> и власть над моим дыханием и телом.»</p>
+            <p>«IFS стал последним кусочком пазла в исцелении моего внутреннего мира. Я не ожидала, что нечто настолько простое может быть таким сильным. С Анной я познакомилась со своими частями. <span class="vw__hi">Моя травма перестала бить током</span> и больше не властна над моим дыханием и телом.»</p>
             <cite><strong>S.M.</strong>, творческий предприниматель, Хорватия</cite>
           </blockquote>
           <blockquote class="vw__card">
