@@ -150,6 +150,9 @@ document.querySelectorAll('.faq__question').forEach(btn => {
 
 // AJAX form submission (no redirect when Formspree accepts it)
 document.querySelectorAll('.ajax-form').forEach(form => {
+  // A form marked target="_blank" is sent the normal way: Formspree's page (with its
+  // CAPTCHA) opens in a new tab and this page stays open behind it.
+  if (form.target === '_blank') return;
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
