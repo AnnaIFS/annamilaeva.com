@@ -562,6 +562,7 @@
       <div style="max-width: 400px; margin: 40px auto 0; text-align: center;">
         <p style="font-size: 0.95rem; color: var(--text); margin-bottom: 16px;">Эти даты не подходят? Запишитесь в лист ожидания на круг №13.</p>
         <form class="ajax-form" id="waitlistFormCta" action="https://formspree.io/f/mlgpnddo" method="POST" style="display: flex; flex-direction: column; gap: 12px;">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="_subject" value="Sacred Circles Waitlist">
           <input type="text" name="name" placeholder="Ваше имя и фамилия" required autocomplete="name" style="padding: 14px 18px; border: 1px solid var(--divider); border-radius: 6px; font-family: var(--font-body); font-size: 0.95rem; color: var(--text); background: var(--white); outline: none; width: 100%;">
           <input type="email" name="email" placeholder="Ваша электронная почта" required autocomplete="email" style="padding: 14px 18px; border: 1px solid var(--divider); border-radius: 6px; font-family: var(--font-body); font-size: 0.95rem; color: var(--text); background: var(--white); outline: none; width: 100%;">
@@ -619,6 +620,6 @@
     </div>
   </footer>
 
-  <script src="/main.js?v=12"></script>
+  <script src="/main.js?v=13"></script>
 </body>
 </html>

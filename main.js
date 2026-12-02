@@ -148,7 +148,7 @@ document.querySelectorAll('.faq__question').forEach(btn => {
   });
 });
 
-// AJAX form submission (no redirect)
+// AJAX form submission (no redirect when Formspree accepts it)
 document.querySelectorAll('.ajax-form').forEach(form => {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -174,9 +174,12 @@ document.querySelectorAll('.ajax-form').forEach(form => {
           successEl.style.display = 'block';
         }
       } else {
-        btn.textContent = msg.failed;
+        // Formspree refused the background send (for example its CAPTCHA is on).
+        // Send the form the normal way, so the visitor reaches Formspree's own
+        // page and the message still arrives. Nobody is left stuck here.
+        btn.textContent = originalText;
         btn.disabled = false;
-        setTimeout(() => { btn.textContent = originalText; }, 3000);
+        HTMLFormElement.prototype.submit.call(form);
       }
     }).catch(() => {
       btn.textContent = msg.failed;
