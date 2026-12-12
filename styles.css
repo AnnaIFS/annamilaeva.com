@@ -251,7 +251,12 @@ p {
   font-weight: 400;
   color: var(--accent);
   letter-spacing: 0.06em;
-  margin-top: 2px;
+  margin-top: 2px;  line-height: 1.35;
+}
+
+/* Role line as a two-line block under the name (Dec 2026) */
+.role-l2 {
+  display: block;
 }
 
 .nav__links {
@@ -1554,7 +1559,7 @@ p {
 
 .footer__brand-role {
   font-size: 0.82rem;
-  color: var(--accent);
+  color: var(--accent);  line-height: 1.4;
 }
 
 .footer__brand-url {
