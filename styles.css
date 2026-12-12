@@ -2289,6 +2289,7 @@ p {
     display: block !important;
     margin-top: 6px !important;
     padding-bottom: 4px !important;
+    text-wrap: balance;
   }
 
   .nav__mobile a {
