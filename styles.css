@@ -229,7 +229,7 @@ p {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 72px;
+  height: 88px;
 }
 
 .nav__logo {
@@ -238,6 +238,7 @@ p {
   font-weight: 500;
   color: var(--text);
   letter-spacing: -0.01em;
+  line-height: 1.15;
 }
 
 .nav__logo:hover {
@@ -251,7 +252,8 @@ p {
   font-weight: 400;
   color: var(--accent);
   letter-spacing: 0.06em;
-  margin-top: 2px;  line-height: 1.35;
+  margin-top: 4px;
+  line-height: 1.35;
 }
 
 /* Role line as a two-line block under the name (Dec 2026) */
