@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="ru" href="https://annamilaeva.com/ru/self-quest">
   <link rel="alternate" hreflang="x-default" href="https://annamilaeva.com/self-quest">
   <title>Self-Quest. Un programa de IFS de ocho semanas. Anna Milaeva</title>
-  <meta name="description" content="Ocho semanas, ocho cualidades del liderazgo desde el Self. Una sesi&oacute;n de IFS por semana, una pr&aacute;ctica diaria, y espacio para que algo cambie.">
+  <meta name="description" content="Ocho semanas, uno a uno, para trabajar los hábitos que llevan tus días. Una sesión de IFS cada semana, prácticas semanales, El Diario de tus Partes y tu propia página privada.">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -19,7 +19,7 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:url" content="https://annamilaeva.com/es/self-quest">
   <meta property="og:title" content="Self-Quest. Un programa de IFS de ocho semanas">
-  <meta property="og:description" content="Ocho semanas de trabajo interior enfocado. Una cualidad del liderazgo desde el Self cada semana, con sesiones, respiraci&oacute;n y pr&aacute;ctica diaria.">
+  <meta property="og:description" content="Ocho semanas, uno a uno. Una sesión de IFS cada semana, y tu propia página privada entre una y otra.">
   <meta property="og:image" content="https://annamilaeva.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -27,7 +27,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Self-Quest. Un programa de IFS de ocho semanas">
-  <meta name="twitter:description" content="Ocho semanas de trabajo interior enfocado. Una cualidad del liderazgo desde el Self cada semana.">
+  <meta name="twitter:description" content="Ocho semanas, uno a uno. Una sesión de IFS cada semana, y tu propia página privada entre una y otra.">
   <meta name="twitter:image" content="https://annamilaeva.com/og-image.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,123 +35,188 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap">
   <link rel="stylesheet" href="/styles.css?v=51">
   <style>
-    /* The eight qualities, named but not sequenced */
-    .qualities {
-      display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;
-      max-width: 720px; margin: 36px auto 0;
-    }
-    .quality {
-      border: 1px solid #E3D5C6; border-radius: 100px; padding: 10px 22px;
-      font-family: var(--font-heading); font-size: 1rem; color: #3D2518; background: #FFFFFF;
-      transition: border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
-    }
-    /* One terracotta wave down the row when it comes into view */
-    @keyframes qualityGlow {
-      0%   { border-color: #E3D5C6; color: #3D2518; box-shadow: none; }
-      7%   { border-color: var(--accent); color: var(--accent); box-shadow: 0 0 0 5px rgba(200,90,42,0.13); }
-      16%  { border-color: var(--accent); color: var(--accent); box-shadow: 0 0 0 5px rgba(200,90,42,0.13); }
-      26%  { border-color: #E3D5C6; color: #3D2518; box-shadow: none; }
-      100% { border-color: #E3D5C6; color: #3D2518; box-shadow: none; }
-    }
-    .qualities.visible .quality { animation: qualityGlow 7s ease-in-out infinite; }
-    .qualities.visible .quality:nth-child(1) { animation-delay: 0.0s; }
-    .qualities.visible .quality:nth-child(2) { animation-delay: 0.35s; }
-    .qualities.visible .quality:nth-child(3) { animation-delay: 0.70s; }
-    .qualities.visible .quality:nth-child(4) { animation-delay: 1.05s; }
-    .qualities.visible .quality:nth-child(5) { animation-delay: 1.40s; }
-    .qualities.visible .quality:nth-child(6) { animation-delay: 1.75s; }
-    .qualities.visible .quality:nth-child(7) { animation-delay: 2.10s; }
-    .qualities.visible .quality:nth-child(8) { animation-delay: 2.45s; }
-    .quality:hover { border-color: var(--accent); color: var(--accent); }
-    @media (prefers-reduced-motion: reduce) {
-      .qualities.visible .quality { animation: none; }
-    }
+    /* Self-Quest page, Dec 2026. Everything here starts with q- so nothing else on the site changes */
+    .q-hero { padding: 124px 0 0; text-align: center; overflow: hidden;
+      background: linear-gradient(180deg, #FAF7F2 0, #FCEFD9 30%, #FAD8A1 64%); }
+    .q-hero h1 { font-size: clamp(3rem, 6.4vw, 4.9rem); line-height: 1.05; margin: 0 0 6px; color: #1E110A; }
+    .q-kicker { display: block; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #A94A22; margin-bottom: 14px; }
+    .q-hero .q-tag { font-family: var(--font-heading); font-size: clamp(1.35rem, 2.6vw, 1.8rem); color: #3D2518; margin: 0 auto 16px; }
+    .q-hero .q-sub { max-width: 660px; margin: 0 auto 28px; font-size: 1.1rem; text-wrap: balance; color: #3D2518; }
+    .q-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+    .q-hero .btn--outline { background: #FFFCF6; color: #A94A22; border-color: #A94A22; }
+    .q-hero .btn--outline:hover { background: #A94A22; color: #fff; }
+    .q-scene { margin-top: -10px; background: linear-gradient(transparent 60%, #3A2013 60%); }
+    .q-scene img { width: 100%; height: clamp(280px, 31vw, 560px); object-fit: cover; object-position: 38% 100%;
+      -webkit-mask-image: linear-gradient(transparent 0, #000 24%, #000 88%, transparent 100%);
+              mask-image: linear-gradient(transparent 0, #000 24%, #000 88%, transparent 100%); }
 
-    /* Sample week */
-    .taster {
-      max-width: 700px; margin: 56px auto 0; background: #FAF7F2;
-      border: 1px solid var(--divider); border-radius: 12px; padding: 36px 34px;
-      text-align: left;
-    }
-    .taster__label {
-      display: block; font-size: 0.72rem; letter-spacing: 3px;
-      text-transform: uppercase; color: var(--accent); margin-bottom: 12px;
-    }
-    .taster__title { font-family: var(--font-heading); font-size: 1.4rem; color: #1A1A1A; margin: 0 0 14px; }
-    .taster p { margin-bottom: 20px; }
-    .route__lines { border-top: 1px solid var(--divider); padding-top: 14px; }
-    .route__line { display: flex; gap: 12px; margin-bottom: 8px; font-size: 0.95rem; line-height: 1.6; }
-    .route__line:last-child { margin-bottom: 0; }
-    .route__label {
-      flex: 0 0 92px; font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase;
-      color: #8A7A6B; padding-top: 4px;
-    }
-    .route__text { color: #4A4A4A; }
+    .q-ground { background: linear-gradient(#3A2013, #22100A); color: #F6E9D8; text-align: center; padding: 8px 0 96px; }
+    .q-facts { display: grid; grid-template-columns: repeat(4, 1fr); max-width: 900px; margin: 0 auto 76px; padding: 0; }
+    .q-facts li { padding: 4px 14px; font-size: 0.95rem; line-height: 1.45; color: #E9D3B8; border-left: 1px solid rgba(246,233,216,0.2); }
+    .q-facts li:first-child { border-left: 0; }
+    .q-facts b { display: block; font-family: var(--font-heading); font-weight: 500; font-size: 1.6rem; line-height: 1.3; color: #FFF6E6; }
+    .q-ground h2 { color: #FFF6E6; font-size: clamp(2.1rem, 4.6vw, 3.3rem); margin-bottom: 16px; }
+    .q-ground p { max-width: 590px; margin: 0 auto 14px; font-size: 1.15rem; color: #F0DEC6; }
 
-    /* Included list */
-    .included { max-width: 720px; margin: 40px auto 0; }
-    .included__item { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--divider); text-align: left; }
-    .included__item:last-child { border-bottom: none; }
-    .included__mark { color: var(--accent); font-size: 1.1rem; line-height: 1.5; }
-    .included__text { color: #4A4A4A; line-height: 1.65; }
-    .included__text strong { color: #1A1A1A; font-weight: 600; }
+    .q-climb { max-width: 660px; margin: 0 auto; }
+    .q-climb h2, .q-head h2 { margin-bottom: 18px; }
+    .q-climb p { font-size: 1.08rem; margin-bottom: 18px; }
+    .q-climb .q-wide { font-family: var(--font-heading); font-size: 1.3rem; line-height: 1.6; color: #3D2518; border-left: 3px solid var(--accent); padding-left: 24px; margin: 36px 0 0; }
 
-    /* Fit columns */
-    .fit-col h3 { font-family: var(--font-heading); font-size: 1.15rem; margin-bottom: 14px; color: #1A1A1A; }
-    .fit-col ul { list-style: none; padding: 0; margin: 0; }
-    .fit-col li { position: relative; padding-left: 26px; margin-bottom: 12px; color: #4A4A4A; line-height: 1.6; }
-    .fit-col li::before { content: '\2014'; position: absolute; left: 0; color: var(--accent); }
+    .q-head { max-width: 660px; margin: 0 auto 52px; text-align: center; }
+    .q-head p { margin: 0 auto; color: #4A4A4A; }
 
-    .hero__tagline {
-      font-family: var(--font-heading); font-size: clamp(1.2rem, 2.4vw, 1.6rem);
-      color: #3D2518; margin: 0 auto 4px; max-width: 640px;
+
+    .q-strip { max-width: 820px; margin: 0 auto 56px; display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; }
+    .q-day { position: relative; padding-top: 74px; font-size: 0.9rem; color: #6B5B4E; }
+    .q-day::before { content: ''; position: absolute; left: 0; right: 0; top: 95px; border-top: 2px dashed #E3C9A8; }
+    .q-day:first-child::before { left: 50%; } .q-day:last-child::before { right: 50%; }
+    .q-day i { position: relative; display: block; width: 20px; height: 20px; margin: 11px auto 14px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 6px #FFF3D9; }
+    .q-day span { position: absolute; top: 0; left: 50%; transform: translateX(-50%); white-space: nowrap; background: var(--accent); color: #fff; font-weight: 500; font-size: 0.88rem; line-height: 1.35; padding: 9px 16px; border-radius: 8px; }
+    .q-day span::after { content: ''; position: absolute; left: 50%; bottom: -14px; height: 14px; border-left: 2px solid currentColor; color: var(--accent); }
+    .q-day span.q-mail { background: #3D2518; } .q-day span.q-mail::after { color: #3D2518; }
+    .q-strip__note { text-align: center; margin: -34px auto 52px; font-size: 0.95rem; color: #6B5B4E; }
+    .q-strip__note i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); margin-right: 8px; vertical-align: -1px; }
+    .q-week { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px 48px; max-width: 1040px; margin: 0 auto; }
+    .q-week h3 { margin-bottom: 2px; }
+    .q-week .q-when { font-size: 0.92rem; font-weight: 500; color: #A94A22; margin-bottom: 10px; }
+    .q-week p { color: #4A4A4A; }
+    .q-hold { max-width: 720px; text-align: center; font-family: var(--font-heading); font-size: 1.3rem; line-height: 1.6; color: #3D2518; margin: 64px auto 0; }
+
+
+    .q-why { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px 88px; align-items: center; max-width: 1040px; }
+    .q-why .q-climb { margin: 0; }
+    .q-dots { max-width: 360px; width: 100%; justify-self: end; }
+    .q-dots__g { display: flex; justify-content: space-between; }
+    .q-dots__g div { display: grid; gap: 15px; justify-items: center; }
+    .q-dots__g i { width: 22px; height: 22px; border-radius: 50%; background: #E8A020; }
+    .q-dots__g div:nth-child(1) i { opacity: 0.2; } .q-dots__g div:nth-child(2) i { opacity: 0.3; } .q-dots__g div:nth-child(3) i { opacity: 0.4; } .q-dots__g div:nth-child(4) i { opacity: 0.52; }
+    .q-dots__g div:nth-child(5) i { opacity: 0.64; } .q-dots__g div:nth-child(6) i { opacity: 0.76; } .q-dots__g div:nth-child(7) i { opacity: 0.88; }
+    .q-dots__g div i.s { background: var(--accent); opacity: 1; }
+    .q-dots__w { display: flex; justify-content: space-between; font-size: 0.85rem; color: #6B5A4E; margin-top: 14px; }
+    .q-dots p { margin: 18px 0 0; font-family: var(--font-heading); font-size: 1.25rem; line-height: 1.45; color: #3D2518; }
+    .q-dots p b { font-weight: 500; color: #8A5A00; } .q-dots p b, .q-dots p em { white-space: nowrap; } .q-dots p em { font-style: normal; color: #B04A1E; }
+
+    .q-page { background: radial-gradient(circle at 72% 62%, #8F4F26 0, #4B2917 36%, #24120A 78%) #24120A; padding-bottom: 0; overflow: hidden; }
+    .q-page__in { display: grid; grid-template-columns: 1fr 340px; gap: 40px 88px; align-items: center; max-width: 1000px; }
+    .q-page__t { padding-bottom: 84px; }
+    .q-page h2 { color: #FFF6E6; margin-bottom: 22px; }
+    .q-page p { color: #F0DEC6; font-size: 1.08rem; margin-bottom: 14px; }
+    .q-page .q-hush { font-family: var(--font-heading); font-style: italic; font-size: 1.6rem; color: #F6C77A; margin: 28px 0 0; }
+    .q-phone { background: #120A05; border-radius: 48px 48px 0 0; padding: 11px 11px 0; box-shadow: 0 0 0 1.5px #7A5540, 0 0 110px rgba(250, 200, 120, 0.34); }
+    .q-phone img { display: block; width: 100%; height: auto; border-radius: 38px 38px 0 0; }
+
+    .q-fit { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 56px; max-width: 940px; margin: 0 auto; padding: 0; }
+    .q-fit li { border-top: 1px solid #E8D9C6; padding-top: 24px; font-size: 1.05rem; color: #2E241D; display: grid; grid-template-columns: 48px 1fr; gap: 20px; align-items: start; }
+    .q-fit svg { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .q-truth { max-width: 640px; margin: 56px auto 28px; text-align: center; font-family: var(--font-heading); font-size: 1.45rem; line-height: 1.5; color: #3D2518; }
+    .q-alt { margin: 18px auto 0; font-size: 0.95rem; color: #5A5049; }
+    .q-alt a, .q-link { color: #A94A22; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+    .q-said { display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px; }
+    .q-said blockquote { margin: 0; background: #FFFFFF; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+    .q-said blockquote:first-child { grid-row: span 2; background: #3D2518; justify-content: center; padding: 44px; }
+    .q-said blockquote p { font-family: var(--font-heading); font-style: italic; font-size: 1.08rem; line-height: 1.65; color: #2E241D; }
+    .q-said blockquote:first-child p { font-size: 1.42rem; line-height: 1.6; color: #FFF6E6; }
+    .q-said cite { font-style: normal; font-size: 0.9rem; color: #5A5049; }
+    .q-said blockquote:first-child cite { color: #E9D3B8; }
+
+    .q-who { display: grid; grid-template-columns: 320px 1fr; gap: 64px; align-items: center; max-width: 960px; margin: 0 auto; }
+    .q-who img { width: 320px; height: 320px; border-radius: 50%; object-fit: cover; object-position: center top; }
+    .q-who h2 { margin-bottom: 18px; } .q-who p { margin-bottom: 14px; }
+
+    .q-buy { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 64px; align-items: start; }
+    .q-buy h2 { margin-bottom: 14px; }
+    .q-gets { padding: 0; margin: 0; }
+    .q-gets li { padding: 16px 0; border-bottom: 1px solid var(--divider); color: #4A4A4A; line-height: 1.65; }
+    .q-gets li:last-child { border-bottom: 0; }
+    .q-gets b { display: block; font-weight: 600; color: #1A1A1A; }
+    .q-price { position: sticky; top: 112px; background: #FAF7F2; border: 1px solid var(--divider); border-radius: 14px; padding: 36px 32px; text-align: center; box-shadow: 0 14px 40px rgba(61,37,24,0.09); }
+    .q-price__n { font-family: var(--font-heading); font-size: 3.4rem; line-height: 1; color: #1A1A1A; }
+    .q-price p { margin: 12px auto 0; font-size: 0.95rem; color: #5A5049; }
+    .q-price .btn { margin-top: 22px; width: 100%; text-align: center; }
+
+    .q-boss { background: #3D2518; }
+    .q-boss__in { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 56px; align-items: center; max-width: 1000px; margin: 0 auto; }
+    .q-boss h2 { color: #FFF6E6; font-size: clamp(2.1rem, 4.2vw, 3rem); line-height: 1.2; }
+    .q-boss p { color: #F0DEC6; font-size: 1.1rem; margin-bottom: 14px; } .q-boss p:last-child { margin-bottom: 0; }
+    .q-price .q-perk { margin-top: 14px; }
+
+    .q-faq { max-width: 720px; margin: 0 auto; }
+    .q-faq .faq { max-width: none; }
+
+    .q-hero a:focus-visible, main .btn:focus-visible, main a:focus-visible, .faq__question:focus-visible { outline: 3px solid #A94A22; outline-offset: 3px; }
+
+    @media (max-width: 1000px) {
+      .q-buy { grid-template-columns: 1fr; gap: 44px; }
+      .q-price { position: static; max-width: 520px; width: 100%; margin: 0 auto; }
+      .q-said { grid-template-columns: 1fr; } .q-said blockquote:first-child { grid-row: auto; }
+      .q-who { grid-template-columns: 240px 1fr; gap: 40px; } .q-who img { width: 240px; height: 240px; }
     }
-
-    /* Statement block */
-    .statement {
-      max-width: 620px; margin: 44px auto 0; text-align: center;
-      background: #FFFFFF; border: 1px solid var(--divider); border-radius: 14px;
-      padding: 38px 40px; box-shadow: 0 10px 36px rgba(61,37,24,0.06);
-    }
-    .statement__mark { display: block; color: var(--accent); font-size: 1rem; margin-bottom: 16px; letter-spacing: 6px; }
-    .statement p {
-      font-family: var(--font-heading); font-size: 1.28rem; line-height: 1.6;
-      color: #3D2518; margin: 0;
-    }
-    .statement strong { color: var(--accent); font-weight: 400; }
-
-    /* Price panel */
-    .quest-price {
-      max-width: 640px; margin: 0 auto; background: #FFFFFF;
-      border: 1px solid var(--divider); border-radius: 12px; padding: 40px 36px;
-      box-shadow: 0 10px 40px rgba(61,37,24,0.07);
-    }
-    .quest-price__amount { font-family: var(--font-heading); font-size: 3rem; color: #1A1A1A; line-height: 1; }
-    .quest-price__note { color: #6B6B6B; font-size: 0.95rem; margin-top: 10px; }
-
-    /* The global mobile stylesheet forces p sizing with !important, so match it */
+    /* The site's phone styles force text sizes and colours with !important, so these match it */
     @media (max-width: 768px) {
-      .hero__tagline { font-size: 21px !important; line-height: 1.35 !important; }
-      .statement { padding: 30px 24px; }
-      .statement p { font-size: 19px !important; line-height: 1.6 !important; color: #3D2518 !important; }
-      .statement strong { color: var(--accent) !important; }
-      .included__text { font-size: 17px; line-height: 1.8; }
-      .quest-price__note { font-size: 16px !important; line-height: 1.6 !important; }
-      .q-box { padding: 24px 20px !important; }
-      .taster__title { font-size: 22px; }
+      .q-hero { padding: 186px 0 0 !important; }
+      .q-hero h1 { font-size: 54px !important; margin-top: 0 !important; }
+      .q-hero .q-tag { font-size: 23px !important; line-height: 1.35 !important; color: #3D2518 !important; margin-bottom: 12px; }
+      .q-hero .q-sub { line-height: 1.6 !important; color: #3D2518 !important; margin-bottom: 22px; }
+      .q-kicker { font-size: 13px; letter-spacing: 0.12em; margin-bottom: 10px; }
+      .q-btns { flex-direction: column; gap: 12px; }
+      .q-btns .btn { width: 100%; }
+      .q-scene img { height: 300px; object-position: 24% 100%; }
+      .q-ground { padding-top: 4px !important; padding-bottom: 60px !important; }
+      .q-facts { grid-template-columns: 1fr 1fr; gap: 22px 0; margin-bottom: 52px; }
+      .q-facts li { font-size: 16px !important; line-height: 1.4 !important; color: #E9D3B8 !important; }
+      .q-facts li:nth-child(3) { border-left: 0; }
+      .q-facts b { font-size: 25px; }
+      .q-ground h2 { font-size: 34px !important; }
+      .q-ground p { color: #F0DEC6 !important; line-height: 1.7 !important; }
+      .q-climb p, .q-head p, .q-week p, .q-page p, .q-who p { line-height: 1.7 !important; }
+      .q-head { margin-bottom: 36px; text-align: left; }
+      .q-strip { margin: 0 -6px 44px; }
+      .q-day { font-size: 15px; }
+      .q-day span { font-size: 14px; padding: 7px 10px; }
+      .q-strip__note { font-size: 16px !important; line-height: 1.5 !important; margin: -26px 0 38px; text-align: left; }
+      .q-climb .q-wide { font-size: 20px !important; line-height: 1.55 !important; color: #3D2518 !important; padding-left: 18px; margin-top: 28px; }
+      .q-hold { font-size: 20px !important; line-height: 1.55 !important; color: #3D2518 !important; text-align: left; margin-top: 40px; }
+      .q-week { grid-template-columns: 1fr; gap: 32px; }
+      .q-week .q-when { font-size: 16px !important; color: #A94A22 !important; margin-bottom: 6px; }
+      .q-why { grid-template-columns: 1fr; gap: 40px; }
+      .q-dots { justify-self: center; max-width: 330px; }
+      .q-dots p { font-size: 21px !important; line-height: 1.45 !important; }
+      .q-page { padding-bottom: 0 !important; background: radial-gradient(circle at 50% 78%, #8F4F26 0, #4B2917 40%, #24120A 80%) #24120A; }
+      .q-page__in { grid-template-columns: 1fr; gap: 44px; }
+      .q-page__t { padding-bottom: 0; }
+      .q-page p { color: #F0DEC6 !important; }
+      .q-page .q-hush { font-size: 25px !important; line-height: 1.4 !important; color: #F6C77A !important; }
+      .q-phone { width: min(300px, 86%); margin: 0 auto; }
+      .q-fit { grid-template-columns: 1fr; gap: 22px; }
+      .q-fit li { line-height: 1.65 !important; padding-top: 20px; grid-template-columns: 42px 1fr; gap: 16px; }
+      .q-fit svg { width: 42px; height: 42px; }
+      .q-truth { font-size: 22px !important; line-height: 1.45 !important; color: #3D2518 !important; margin: 40px auto 24px; }
+      .q-alt { font-size: 16px !important; line-height: 1.6 !important; }
+      .q-said { gap: 18px; }
+      .q-said blockquote, .q-said blockquote:first-child { padding: 28px 24px; }
+      .q-said blockquote p { font-size: 18px !important; line-height: 1.6 !important; }
+      .q-said blockquote:first-child p { font-size: 21px !important; line-height: 1.55 !important; color: #FFF6E6 !important; }
+      .q-said blockquote:first-child cite { color: #E9D3B8 !important; }
+      .q-who { grid-template-columns: 1fr; gap: 28px; }
+      .q-who img { margin: 0 auto; }
+      .q-gets li { line-height: 1.6 !important; padding: 14px 0; }
+      .q-price { padding: 32px 22px; }
+      .q-boss__in { grid-template-columns: 1fr; gap: 18px; }
+      .q-boss h2 { font-size: 34px !important; }
+      .q-boss p { color: #F0DEC6 !important; font-size: 18px !important; line-height: 1.65 !important; }
+      .q-price p { font-size: 16px !important; line-height: 1.6 !important; }
+      .cta-strip .btn { width: 100%; }
     }
-
-    @media (max-width: 600px) {
-      .route__line { flex-direction: column; gap: 2px; }
-      .route__label { flex: none; padding-top: 0; }
-      .quest-price { padding: 32px 22px; }
-      .taster { padding: 28px 22px; }
-      .quality { padding: 8px 18px; font-size: 0.95rem; }
-      .statement { padding: 28px 22px; }
-      .statement p { font-size: 1.12rem; }
+    @media (max-width: 359px) {
+      .q-facts li { padding: 4px 8px; }
+      .q-facts b { font-size: 21px; }
+      .q-day { font-size: 14px; }
+      .q-day span { font-size: 12.5px; padding: 6px 7px; }
     }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://annamilaeva.com/#anna","name":"Anna Milaeva","url":"https://annamilaeva.com/about","image":"https://annamilaeva.com/anna-about.jpg","jobTitle":"IFS Coach for People in Transition & Teams","description":"IFS coach trained through all three levels at the IFS Institute and a certified Deep Transformational Coach, working with professionals, leaders, people in transition and teams.","knowsLanguage":[{"@type":"Language","name":"English"},{"@type":"Language","name":"Spanish"},{"@type":"Language","name":"Russian"}],"alumniOf":[{"@type":"Organization","name":"IFS Institute","url":"https://ifs-institute.com/"},{"@type":"CollegeOrUniversity","name":"Florida International University"}],"knowsAbout":["Internal Family Systems","IFS coaching","burnout","leadership","operations","career transition"],"sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT","https://www.goodreads.com/author/show/69908090.Anna_Milaeva","https://www.amazon.com/e/B0GXYDLZBF","https://fino.website/about/"],"worksFor":{"@id":"https://fino.website/#org"}},{"@type":"ProfessionalService","@id":"https://annamilaeva.com/#practice","name":"Anna Milaeva","url":"https://annamilaeva.com/","image":"https://annamilaeva.com/og-image.png","description":"IFS coaching for professionals, leaders, people in transition and teams. Online, in English, Spanish and Russian.","founder":{"@id":"https://annamilaeva.com/#anna"},"provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableLanguage":["en","es","ru"],"priceRange":"$105-$2550","currenciesAccepted":"USD","sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com"]},{"@type":"Service","name":"Self-Quest","description":"Un intensivo individual de ocho semanas a través de las ocho cualidades del liderazgo desde el Self en IFS.","url":"https://annamilaeva.com/es/self-quest","inLanguage":"es","serviceType":"IFS coaching intensive","provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://annamilaeva.com/es/self-quest","availableLanguage":["en","es","ru"]},"offers":[{"@type":"Offer","name":"Self-Quest","price":"1250","priceCurrency":"USD","availability":"https://schema.org/InStock"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Necesito saber de IFS antes de empezar?","acceptedAnswer":{"@type":"Answer","text":"No. La primera semana te enseña todo lo que necesitas. Hay quien llega habiendo leído todos los libros y quien llega sin haber escuchado nunca la palabra partes. A los dos les va bien."}},{"@type":"Question","name":"¿Esto es terapia?","acceptedAnswer":{"@type":"Answer","text":"No. Me formé en Terapia IFS hasta el Nivel 3 en el IFS Institute y traigo esa formación a mi trabajo como coach. Esto es coaching y autoexploración, y no sustituye a un tratamiento. Si estás en una crisis activa, empieza con un profesional de la salud mental y con gusto te ayudo a encontrar uno."}},{"@type":"Question","name":"¿Y si me pierdo una semana?","acceptedAnswer":{"@type":"Answer","text":"La movemos. La vida hace lo suyo, y ocho semanas pueden estirarse a diez sin perder nada. El orden del trabajo importa más que el calendario."}},{"@type":"Question","name":"¿Y si no hago la práctica diaria?","acceptedAnswer":{"@type":"Answer","text":"Saltarse días pasa, y detrás de eso suele haber una parte que vale la pena conocer. Lo que veo es simple: quienes más se llevan de estas ocho semanas son quienes le dan al menos quince minutos al día."}},{"@type":"Question","name":"¿La respiración es intensa?","acceptedAnswer":{"@type":"Answer","text":"Va creciendo. Las primeras prácticas son suaves y reguladoras. La ronda conectada más larga, en la semana cinco, puede mover bastante, y por eso llega después de cuatro semanas de preparación y nunca antes. Todo es guiado y ajustable. Cuéntame si hay embarazo, condiciones cardiovasculares, epilepsia, glaucoma o una cirugía reciente, y adaptamos la práctica."}},{"@type":"Question","name":"¿Puedo hacerlo mientras estoy en terapia?","acceptedAnswer":{"@type":"Answer","text":"Sí, y muchas veces funciona muy bien en paralelo. Cuéntale a tu terapeuta lo que estás haciendo. Si sirve, con gusto me coordino."}},{"@type":"Question","name":"¿En español o en inglés?","acceptedAnswer":{"@type":"Answer","text":"En el que quieras. Las sesiones, el diario y las prácticas existen en los dos. Todo ocurre por Zoom, así que puedes participar desde donde estés."}},{"@type":"Question","name":"¿Cuándo puedo empezar?","acceptedAnswer":{"@type":"Answer","text":"Empezamos cuando estés listo. Acompaño a pocas personas en Self-Quest a la vez, porque estas ocho semanas también me piden mucho a mí."}}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://annamilaeva.com/#anna","name":"Anna Milaeva","url":"https://annamilaeva.com/about","image":"https://annamilaeva.com/anna-about.jpg","jobTitle":"IFS Coach for People in Transition & Teams","description":"IFS coach trained through all three levels at the IFS Institute and a certified Deep Transformational Coach, working with professionals, leaders, people in transition and teams.","knowsLanguage":[{"@type":"Language","name":"English"},{"@type":"Language","name":"Spanish"},{"@type":"Language","name":"Russian"}],"alumniOf":[{"@type":"Organization","name":"IFS Institute","url":"https://ifs-institute.com/"},{"@type":"CollegeOrUniversity","name":"Florida International University"}],"knowsAbout":["Internal Family Systems","IFS coaching","burnout","leadership","operations","career transition"],"sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT","https://www.goodreads.com/author/show/69908090.Anna_Milaeva","https://www.amazon.com/e/B0GXYDLZBF","https://fino.website/about/"],"worksFor":{"@id":"https://fino.website/#org"}},{"@type":"ProfessionalService","@id":"https://annamilaeva.com/#practice","name":"Anna Milaeva","url":"https://annamilaeva.com/","image":"https://annamilaeva.com/og-image.png","description":"IFS coaching for professionals, leaders, people in transition and teams. Online, in English, Spanish and Russian.","founder":{"@id":"https://annamilaeva.com/#anna"},"provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableLanguage":["en","es","ru"],"priceRange":"$105-$2550","currenciesAccepted":"USD","sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com"]},{"@type":"Service","name":"Self-Quest","description":"Un programa individual de coaching IFS de ocho semanas. Una sesión de 60 minutos cada semana, una práctica semanal, El Diario de tus Partes y una página privada.","url":"https://annamilaeva.com/es/self-quest","inLanguage":"es","serviceType":"IFS coaching intensive","provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://annamilaeva.com/es/self-quest","availableLanguage":["en","es","ru"]},"offers":[{"@type":"Offer","name":"Self-Quest","price":"1250","priceCurrency":"USD","availability":"https://schema.org/InStock"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué pasa en la llamada gratuita?","acceptedAnswer":{"@type":"Answer","text":"30 minutos. Me cuentas qué está pasando. Te cuento cómo trabajo. Vemos si tiene sentido seguir."}},{"@type":"Question","name":"¿Necesito saber de IFS antes de empezar?","acceptedAnswer":{"@type":"Answer","text":"No. IFS significa Sistemas de Familia Interna, una manera de conocer a las partes de ti que llevan tus días. La primera semana te enseña todo lo que necesitas. Hay quien llega habiendo leído todos los libros y quien llega sin haber escuchado nunca la palabra “partes”. A los dos les va bien."}},{"@type":"Question","name":"¿Esto es terapia?","acceptedAnswer":{"@type":"Answer","text":"No. Me formé en Terapia IFS hasta el Nivel 3 en el IFS Institute y traigo esa formación a mi trabajo como coach. Esto es coaching y autoexploración, y no sustituye a un tratamiento. Si estás en una crisis activa, empieza con un profesional de la salud mental y con gusto te ayudo a encontrar uno."}},{"@type":"Question","name":"¿Qué pasa si me pierdo una semana?","acceptedAnswer":{"@type":"Answer","text":"La movemos. La vida hace lo suyo, y ocho semanas pueden estirarse a diez sin perder nada. El orden del trabajo importa más que el calendario."}},{"@type":"Question","name":"¿Qué pasa si no hago la práctica diaria?","acceptedAnswer":{"@type":"Answer","text":"Saltarse días pasa, y detrás de eso suele haber una parte que vale la pena conocer. Lo que veo es simple: quienes más se llevan de estas ocho semanas son quienes le dan al menos quince minutos al día."}},{"@type":"Question","name":"¿La respiración es intensa?","acceptedAnswer":{"@type":"Answer","text":"Cada práctica dura unos cinco minutos, con respiraciones lentas, y puedes parar cuando quieras. Cuéntame si hay embarazo, condiciones cardiovasculares, epilepsia, glaucoma o una cirugía reciente, y adaptamos la práctica."}},{"@type":"Question","name":"¿Puedo hacerlo mientras estoy en terapia?","acceptedAnswer":{"@type":"Answer","text":"Sí, y muchas veces funciona muy bien en paralelo. Cuéntale a tu terapeuta lo que estás haciendo. Si sirve, con gusto me coordino."}},{"@type":"Question","name":"¿En qué idioma?","acceptedAnswer":{"@type":"Answer","text":"Las sesiones son en español, inglés o ruso. El diario existe en español e inglés. My Practice y las respiraciones grabadas están en inglés. Nos vemos por Zoom, así que puedes participar desde donde estés."}},{"@type":"Question","name":"¿Cuándo puedo empezar?","acceptedAnswer":{"@type":"Answer","text":"Empezamos cuando tú digas. Acompaño a pocas personas en Self-Quest a la vez, porque estas ocho semanas también me piden mucho a mí."}}]}]}</script>
   <!-- Analytics: Umami, no cookies. The website ID comes from cloud.umami.is -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="d81dd3f9-1d51-4c90-a8b2-aab224a36bac" data-domains="annamilaeva.com"></script>
 </head>
@@ -224,381 +289,289 @@
   <main id="main">
 
   <!-- Hero -->
-  <section class="hero hero--compact" style="background: radial-gradient(ellipse at 60% 40%, #F0E8DE 0%, #FAF7F2 65%);">
+  <section class="q-hero">
     <div class="container">
-      <div class="hero__content hero__content--center fade-in">
-        <span style="display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 4px; color: var(--accent); margin-bottom: 18px;">Un programa de IFS de ocho semanas</span>
-        <h1 style="margin-bottom: 10px;">Self-Quest</h1>
-        <p class="hero__tagline">Ocho semanas. A fondo.</p>
-        <hr class="line-accent line-accent--center" style="width: 60px; height: 3px;">
-        <p class="hero__sub">Ocho semanas de trabajo interior enfocado. Una cualidad del liderazgo desde el Self cada semana, una sesi&oacute;n de IFS por semana, y una pr&aacute;ctica diaria que lo mantiene vivo entre una y otra.</p>
-        <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 8px;">
-          <a href="#the-route" class="btn btn--primary">C&oacute;mo funciona</a>
-          <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Hablemos primero</a>
-        </div>
+      <span class="q-kicker">Un programa de IFS de ocho semanas, uno a uno</span>
+      <h1>Self-Quest</h1>
+      <p class="q-tag">Ocho semanas. A fondo.</p>
+      <p class="q-sub">Conoce a las partes de ti que llevan tus hábitos, y practica una forma nueva un poco cada día. Estoy contigo las ocho semanas.</p>
+      <div class="q-btns">
+        <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Reservar una llamada gratuita</a>
+        <a href="#price" class="btn btn--outline">Lo que recibes</a>
+      </div>
+    </div>
+    <picture class="q-scene" style="display: block;">
+      <source media="(max-width: 768px)" srcset="/quest-scene-phone.webp" width="1000" height="701">
+      <img src="/quest-scene.webp" width="2000" height="683" alt="Un dibujo de una caminante con mochila y bufanda roja que cruza las colinas hacia una fila de montañas" fetchpriority="high">
+    </picture>
+  </section>
+
+  <!-- 168 hours -->
+  <section class="q-ground">
+    <div class="container">
+      <ul class="q-facts">
+        <li><b>8 semanas</b>uno a uno</li>
+        <li><b>8 sesiones</b>de 60 minutos, por Zoom</li>
+        <li><b>15 minutos</b>al día por tu cuenta</li>
+        <li><b>$1,250</b>todo incluido</li>
+      </ul>
+      <h2>Una semana tiene 168 horas.</h2>
+      <p>Casi todo el coaching ocurre en una de ellas. Self-Quest está construido alrededor de las otras 167, porque ahí es donde viven tus hábitos.</p>
+      <p>La idea es que para la semana ocho puedas hacerlo por tu cuenta, en medio de una mañana difícil.</p>
+    </div>
+  </section>
+
+  <!-- Why eight weeks -->
+  <section class="section">
+    <div class="container q-why">
+      <div class="q-climb fade-in">
+        <h2>Por qué ocho semanas</h2>
+        <p>Puedes darte cuenta de algo en una hora. Después la vida sigue, y eso se desvanece.</p>
+        <p>Ocho semanas le dan tiempo de quedarse. Practicas por la mañana y pruebas la forma nueva en situaciones reales de tu propia semana. Después miramos qué pasó, y lo intentas otra vez.</p>
+        <p>Los estudios sobre hábitos de salud muestran que uno nuevo puede empezar a formarse en unos dos meses, y que la práctica de la mañana suele sostenerse mejor. Por eso este trabajo es pequeño y diario.</p>
+        <p class="q-wide">Al final nos quedamos con las prácticas que de verdad vas a usar, y con eso te vas.</p>
+      </div>
+      <div class="q-dots fade-in">
+        <div class="q-dots__g" role="img" aria-label="Ocho semanas en puntos. 56 mañanas de práctica que ganan fuerza semana a semana, con una sesión en cada semana."><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="q-dots__w" aria-hidden="true"><span>Semana 1</span><span>Semana 8</span></div>
+        <p><b>56 mañanas</b> de práctica, <em>8 sesiones</em> conmigo.</p>
       </div>
     </div>
   </section>
 
-  <!-- Wave Divider -->
-  <div class="wave-divider" aria-hidden="true">
-    <svg viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-      <path d="M0 48h1440V24C1280 0 1120 48 960 36 800 24 640 0 480 12 320 24 160 48 0 36V48z" fill="#FFFFFF"/>
-    </svg>
-  </div>
-
-  <!-- What this is -->
-  <section class="section section--sm" style="background: #fff;">
-    <div class="container">
-      <div style="max-width: 720px; margin: 0 auto; text-align: center;" class="fade-in">
-        <h2>Un acompa&ntilde;amiento, de principio a fin.</h2>
-        <hr class="line-accent line-accent--center">
-        <p style="margin-top: 20px;">Una relaci&oacute;n de coaching con una estructura construida alrededor. Ocho semanas, una ruta clara, dos personas comprometidas, y una intenci&oacute;n que lo sostiene todo.</p>
-        <p>Una semana tiene 168 horas. Casi todo el coaching ocurre en una de ellas. Self-Quest est&aacute; construido alrededor de las otras 167. Para la semana ocho ya no me necesitas en la sala. Puedes hacerlo por tu cuenta, en medio de una ma&ntilde;ana dif&iacute;cil.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Wave Divider -->
-  <div class="wave-divider wave-divider--flip" aria-hidden="true">
-    <svg viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-      <path d="M0 48h1440V24C1280 0 1120 48 960 36 800 24 640 0 480 12 320 24 160 48 0 36V48z" fill="#FFFFFF"/>
-    </svg>
-  </div>
-
-  <!-- Before we begin -->
-  <section class="section section--sm">
-    <div class="container">
-      <div style="max-width: 720px; margin: 0 auto;" class="fade-in">
-        <div class="text-center">
-          <h2>Empieza antes de la primera sesi&oacute;n</h2>
-          <hr class="line-accent line-accent--center">
-          <p style="max-width: 560px; margin: 20px auto 0; color: var(--text-light);">Cuando reservas, recibes tu diario y cuatro preguntas. No hay nada que entregar. Solo deja que te acompa&ntilde;en unos d&iacute;as.</p>
-        </div>
-        <img width="720" height="632" src="/quest-start.png" alt="" aria-hidden="true" loading="lazy" style="display: block; width: 260px; max-width: 70%; height: auto; margin: 28px auto 4px;">
-        <div class="q-box" style="background: #FFFFFF; border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: 28px 32px; margin-top: 20px; box-shadow: 0 6px 24px rgba(61,37,24,0.06);">
-          <p style="margin-bottom: 14px;">&iquest;Qu&eacute; es lo que m&aacute;s deseas ahora para tu vida?</p>
-          <p style="margin-bottom: 14px;">&iquest;Qu&eacute; quieres sentir m&aacute;s?</p>
-          <p style="margin-bottom: 14px;">&iquest;Qu&eacute; necesita transformarse para crear eso?</p>
-          <p style="margin-bottom: 0;">&iquest;En qui&eacute;n te gustar&iacute;a convertirte a trav&eacute;s de este proceso?</p>
-        </div>
-        <p style="margin: 24px auto 0; text-align: center; color: var(--text-light); font-size: 0.95rem;">Tus respuestas se convierten en la intenci&oacute;n que sostenemos durante las ocho semanas. Todo lo dem&aacute;s se construye alrededor de ella.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Wave Divider -->
-  <div class="wave-divider" aria-hidden="true">
-    <svg viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-      <path d="M0 48h1440V24C1280 0 1120 48 960 36 800 24 640 0 480 12 320 24 160 48 0 36V48z" fill="#FFFFFF"/>
-    </svg>
-  </div>
-
-  <!-- How it moves -->
-  <section class="section" id="the-route" style="background: #fff;">
-    <div class="container">
-      <div class="text-center fade-in">
-        <h2>C&oacute;mo se mueven las ocho semanas</h2>
-        <hr class="line-accent line-accent--center">
-        <p style="max-width: 620px; margin: 20px auto 0; color: var(--text-light);">Esta es la forma de las ocho semanas. El detalle lo recorremos juntos.</p>
-      </div>
-
-      <div class="grid-3" style="margin-top: 48px;">
-        <div class="card fade-in" style="text-align: left;">
-          <span class="card__icon">I</span>
-          <h3>Aterrizar</h3>
-          <p>Empezamos por estabilizar tu sistema, porque todo lo que viene despu&eacute;s depende de eso. Escribimos a qu&eacute; viniste de verdad, y conoces a las partes que llevan tus d&iacute;as. Al final de estas semanas puedes sentir la diferencia entre ser una parte y estar con ella.</p>
-        </div>
-        <div class="card fade-in" style="text-align: left;">
-          <span class="card__icon">II</span>
-          <h3>Entrar</h3>
-          <p>Las semanas del medio son las profundas. Nos volvemos hacia las partes que han estado manejando tu vida, vemos tu sistema completo y no solo la pieza m&aacute;s ruidosa, y nos acercamos a eso a lo que llevas a&ntilde;os dando vueltas. A tu ritmo, y con el acuerdo de las partes que te protegen.</p>
-        </div>
-        <div class="card fade-in" style="text-align: left;">
-          <span class="card__icon">III</span>
-          <h3>Llevarlo a casa</h3>
-          <p>Las &uacute;ltimas semanas son para que se sostenga. Las partes que han trabajado de m&aacute;s pueden dar un paso atr&aacute;s, y pruebas la nueva forma de responder en situaciones reales de tu propia semana. Al final nos quedamos con las pr&aacute;cticas que de verdad vas a usar, y con eso te vas.</p>
-        </div>
-      </div>
-
-      <div class="text-center fade-in" style="margin-top: 72px;">
-        <h2>Ocho cualidades, una por semana</h2>
-        <hr class="line-accent line-accent--center">
-        <p style="max-width: 620px; margin: 20px auto 0; color: var(--text-light);">IFS describe ocho cualidades que aparecen cuando el Self lidera tu sistema. Cada semana pertenece a una de ellas, con una sesi&oacute;n, una pr&aacute;ctica diaria y una pr&aacute;ctica de respiraci&oacute;n construidas a su alrededor.</p>
-      </div>
-      <div class="qualities fade-in">
-        <span class="quality">Calma</span>
-        <span class="quality">Curiosidad</span>
-        <span class="quality">Compasi&oacute;n</span>
-        <span class="quality">Claridad</span>
-        <span class="quality">Valent&iacute;a</span>
-        <span class="quality">Confianza</span>
-        <span class="quality">Creatividad</span>
-        <span class="quality">Conexi&oacute;n</span>
-      </div>
-
-      <div class="taster fade-in">
-        <span class="taster__label">C&oacute;mo funciona de verdad</span>
-        <h3 class="taster__title">Una aventura, no un tour</h3>
-        <p>Nunca he hecho las mismas ocho semanas dos veces. Las cualidades son el terreno. Hacia d&oacute;nde vamos dentro de cada una depende de ti, de lo que traes, y de lo que traiga la semana.</p>
-        <p>Algunas semanas son tranquilas. Otras se abren de golpe y nos quedamos ah&iacute; el tiempo que haga falta. Sigo lo que est&aacute; vivo en ti, y por eso acompa&ntilde;o a pocas personas a la vez.</p>
-        <p style="margin-bottom: 0;">Lo que sostiene cada semana es lo mismo. Una sesi&oacute;n, una pr&aacute;ctica de respiraci&oacute;n ense&ntilde;ada en vivo, una p&aacute;gina para escribir, y alguien que camina el terreno a tu lado y ya lo cruz&oacute; antes.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- What a week looks like -->
-  <section class="section section--sm">
-    <div class="container">
-      <div class="text-center fade-in">
-        <h2>Lo que te pide una semana</h2>
-        <hr class="line-accent line-accent--center">
-        <p style="max-width: 560px; margin: 20px auto 0; color: var(--text-light);">En tiempo, quiero decir. Esto est&aacute; hecho para personas con trabajo y vidas llenas.</p>
-      </div>
-      <div class="grid-3" style="margin-top: 44px;">
-        <div class="card fade-in">
-          <span class="card__icon">60</span>
-          <h3>Minutos, una vez por semana</h3>
-          <p>Nuestra sesi&oacute;n, por Zoom, a una hora que fijamos al inicio y que se mantiene las ocho semanas.</p>
-        </div>
-        <div class="card fade-in">
-          <span class="card__icon">15+</span>
-          <h3>Minutos al d&iacute;a, como m&iacute;nimo</h3>
-          <p>Pr&aacute;ctica de respiraci&oacute;n y la p&aacute;gina del d&iacute;a. Quince minutos alcanzan. Cuanto m&aacute;s traes, m&aacute;s te devuelve. Algunas ma&ntilde;anas vas a querer una hora, y la p&aacute;gina la recibe.</p>
-        </div>
-        <div class="card fade-in">
-          <span class="card__icon">&#9993;</span>
-          <h3>Correo, entre sesiones</h3>
-          <p>Cuando algo aparece a mitad de semana, escribes y respondo. El trabajo sigue movi&eacute;ndose entre sesiones, y estoy ah&iacute; mientras eso pasa.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Wave Divider -->
-  <div class="wave-divider" aria-hidden="true">
-    <svg viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-      <path d="M0 48h1440V24C1280 0 1120 48 960 36 800 24 640 0 480 12 320 24 160 48 0 36V48z" fill="#FFFFFF"/>
-    </svg>
-  </div>
-
-  <!-- What's included -->
+  <!-- What a week feels like -->
   <section class="section" style="background: #fff;">
     <div class="container">
-      <div class="text-center fade-in">
-        <h2>Lo que recibes</h2>
-        <hr class="line-accent line-accent--center">
+      <div class="q-head fade-in">
+        <h2>Cómo se siente una semana</h2>
+        <p>Esto está hecho para personas con trabajo y vidas llenas. Nunca he hecho las mismas ocho semanas dos veces. Hacia dónde vamos depende de ti y de lo que traiga la semana.</p>
       </div>
-      <div class="included fade-in">
-        <div class="included__item">
-          <span class="included__mark">&#9670;</span>
-          <span class="included__text"><strong>Ocho sesiones de IFS 1:1 de 60 minutos.</strong> Una por semana, por Zoom, en espa&ntilde;ol, ingl&eacute;s o ruso.</span>
+      <div class="q-strip fade-in" role="img" aria-label="Una semana de ejemplo. Una práctica cada mañana, una sesión de 60 minutos el martes y un mensaje a Anna el viernes.">
+        <div class="q-day"><i></i>Lun</div>
+        <div class="q-day"><span>Nuestra sesión</span><i></i>Mar</div>
+        <div class="q-day"><i></i>Mié</div>
+        <div class="q-day"><i></i>Jue</div>
+        <div class="q-day"><span class="q-mail">Escribes y respondo</span><i></i>Vie</div>
+        <div class="q-day"><i></i>Sáb</div>
+        <div class="q-day"><i></i>Dom</div>
+      </div>
+      <p class="q-strip__note"><i></i>Tus quince minutos de la mañana</p>
+      <div class="q-week fade-in">
+        <div>
+          <h3>La sesión</h3>
+          <p class="q-when">60 minutos, una vez por semana</p>
+          <p>Nos vemos por Zoom, a la hora que elijas. Empezamos por ti y por lo que quieres, y desde ahí vamos paso a paso.</p>
         </div>
-        <div class="included__item">
-          <span class="included__mark">&#9670;</span>
-          <span class="included__text"><strong>Ocho pr&aacute;cticas de respiraci&oacute;n, ense&ntilde;adas en vivo.</strong> Te ense&ntilde;o cada una en sesi&oacute;n, la respiramos juntos, y te la llevas contigo.</span>
+        <div>
+          <h3>La mañana</h3>
+          <p class="q-when">Unos quince minutos al día</p>
+          <p>Empiezas el día con una meditación corta y gratitud, y sigues con la práctica de la semana. Es algo pequeño, para que puedas sostenerlo en un día lleno, y repetirlo es lo que trabaja el hábito.</p>
         </div>
-        <div class="included__item">
-          <span class="included__mark">&#9670;</span>
-          <span class="included__text"><strong>El Diario de tus Partes.</strong> Tu compa&ntilde;ero durante las ocho semanas, con las preguntas que corresponden a cada cualidad.</span>
-        </div>
-        <div class="included__item">
-          <span class="included__mark">&#9670;</span>
-          <span class="included__text"><strong>Una pr&aacute;ctica diaria, quince minutos o el tiempo que quieras.</strong> Escritura, respiraci&oacute;n y meditaci&oacute;n, elegidas para la semana en la que est&aacute;s.</span>
-        </div>
-        <div class="included__item">
-          <span class="included__mark">&#9670;</span>
-          <span class="included__text"><strong>Apoyo personal entre sesiones.</strong> Cuando algo se abre a mitad de semana, escribes y respondo. Algunos de los giros m&aacute;s profundos ocurren justo ah&iacute;, un mi&eacute;rcoles cualquiera.</span>
-        </div>
-        <div class="included__item">
-          <span class="included__mark">&#9670;</span>
-          <span class="included__text"><strong>Recursos elegidos para ti.</strong> Una lectura, una pr&aacute;ctica, una pieza de m&uacute;sica, elegidas para la semana que est&aacute;s viviendo.</span>
-        </div>
-        <div class="included__item">
-          <span class="included__mark">&#9670;</span>
-          <span class="included__text"><strong>Alguien que te sostiene el compromiso.</strong> S&eacute; a qu&eacute; te comprometiste, y te lo pregunto. Ocho semanas con alguien esper&aacute;ndote cambian lo que llevas hasta el final.</span>
+        <div>
+          <h3>El espacio entre sesiones</h3>
+          <p class="q-when">Cualquier día, por correo</p>
+          <p>Cuando algo aparece a mitad de semana, escribes y respondo. Algunos de los giros más profundos ocurren justo ahí, un miércoles cualquiera.</p>
         </div>
       </div>
+      <p class="q-hold fade-in">Todos necesitamos apoyo, y todos necesitamos a alguien que nos anime en los tramos en los que nuestra animadora interior está cansada.</p>
+    </div>
+  </section>
 
-      <div class="taster fade-in" style="background: #F5F0EA;">
-        <span class="taster__label">El diario</span>
-        <h3 class="taster__title">El mapa, y la persona que lo camina contigo</h3>
-        <p style="margin-bottom: 16px;">Tu diario viene con el programa, y tambi&eacute;n existe por su cuenta en Amazon. Ocho semanas de preguntas, una cualidad a la vez, tuyo cuando lo quieras.</p>
-        <p style="margin-bottom: 16px;">Caminarlo en soledad es otra cosa. En Self-Quest estoy contigo todo el camino. Una sesi&oacute;n cada semana donde conocemos a una parte y la escuchamos en voz alta. Respiraci&oacute;n ense&ntilde;ada en vivo y ajustada a tu cuerpo. Alguien que nota cuando la semana cinco se queda en silencio, y pregunta.</p>
-        <p style="margin-bottom: 0;">Todos necesitamos apoyo, y todos necesitamos a alguien que nos anime en los tramos en los que nuestra animadora interior est&aacute; cansada. El diario es el mapa. Esto es la expedici&oacute;n, y la hago contigo.</p>
-        <p style="margin: 20px 0 0;"><a data-umami-event="amazon-click" data-umami-event-product="diario-de-tus-partes" href="https://www.amazon.com/dp/B0H38NM77Y/" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none; font-weight: 600;">Ver el diario en Amazon &rarr;</a></p>
+  <!-- My Practice -->
+  <section class="section q-page">
+    <div class="container q-page__in">
+      <div class="q-page__t fade-in">
+        <h2>My Practice, tu propia página privada</h2>
+        <p>Durante las ocho semanas tienes una página tuya. La abres con tu correo.</p>
+        <p>Solo tú y yo podemos abrirla. Sigue abierta para ti después de la semana ocho.</p>
+        <p class="q-hush">Lo demás es una sorpresa.</p>
+      </div>
+      <div class="q-phone fade-in">
+        <img src="/quest-welcome.webp" width="660" height="973" loading="lazy" alt="My Practice en un teléfono. Una caminante en las colinas y una nota de bienvenida de Anna, en inglés: me alegra mucho que estés aquí. Durante las próximas ocho semanas esta página es nuestra, tuya y mía.">
       </div>
     </div>
   </section>
 
   <!-- Fit -->
-  <section class="section section--sm">
+  <section class="section">
     <div class="container">
-      <div class="text-center fade-in">
-        <h2>Para qui&eacute;n es este camino</h2>
-        <hr class="line-accent line-accent--center">
-      </div>
-      <div class="grid-2 fade-in" style="margin-top: 40px; align-items: center; gap: 48px;">
-        <div style="display: flex; justify-content: center;">
-          <img width="520" height="768" src="/quest-curiosity.png" alt="" aria-hidden="true" loading="lazy" style="width: 260px; max-width: 80%; height: auto;">
-        </div>
-      <div class="fit-col">
-        <ul>
-          <li>Ya hiciste trabajo interior antes, y quieres que viva en tus d&iacute;as comunes.</li>
-          <li>Algo en tu vida est&aacute; pidiendo una decisi&oacute;n, y quieres tomarla desde un lugar m&aacute;s firme.</li>
-          <li>Est&aacute;s entre una etapa y otra. Terminan los estudios, un trabajo o una relaci&oacute;n, y quieres elegir lo que viene con los pies en la tierra.</li>
-          <li>Te sientes estancado. Una parte de ti est&aacute; lista para moverse y otra tiene puesto el freno, y quieres entender a las dos.</li>
-          <li>Quieres una estructura que te sostenga durante ocho semanas, y a alguien dentro de ella contigo.</li>
-          <li>Est&aacute;s dispuesto a darle quince minutos al d&iacute;a, y m&aacute;s en las ma&ntilde;anas en que algo se abre.</li>
-        </ul>
-      </div>
-      </div>
-      <div class="statement fade-in">
-        <span class="statement__mark">&#9670; &#9670; &#9670;</span>
-        <p>No va a arreglar tu situaci&oacute;n mientras miras. T&uacute; haces el trabajo, y yo lo camino contigo. <strong>Ese es justamente el punto.</strong></p>
-      </div>
-      <div class="fade-in" style="text-align: center; margin-top: 28px;">
-        <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Me veo en esto. Hablemos</a><p style="margin: 16px auto 0; font-size: 0.9rem; color: var(--text-light);">&iquest;Ocho semanas te parece mucho por ahora? <a href="/es/coaching#pricing" style="color: var(--accent); font-weight: 600;">Empieza con una sesi&oacute;n suelta</a>.</p>
+      <div class="q-head fade-in"><h2>Para quién es este camino</h2></div>
+      <ul class="q-fit fade-in">
+        <li><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M24 14c-4-3-9-4-17-4v26c8 0 13 1 17 4 4-3 9-4 17-4V10c-8 0-13 1-17 4z"/><path d="M24 14v26"/><path d="M31 10.800v11l3.200-2.600 3.200 2.600V10.200"/></svg><span>Estás entre una etapa y otra. Termina un trabajo o una relación, y quieres elegir lo que viene con los pies en la tierra.</span></li>
+        <li><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M5 24h22"/><path d="M19.500 15.500 28 24l-8.500 8.5"/><path d="M35 11v26M42 11v26"/></svg><span>Sientes que no avanzas. Una parte de ti quiere moverse y otra tiene puesto el freno, y quieres entender a las dos.</span></li>
+        <li><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M9 20h24v11a9 9 0 0 1-9 9h-6a9 9 0 0 1-9-9z"/><path d="M33 23h2.500a5 5 0 0 1 0 10h-2.800"/><path d="M16.500 14c-2-3 2-4 0-7M25.500 14c-2-3 2-4 0-7"/></svg><span>Ya hiciste trabajo interior antes, y quieres que viva en tus días comunes.</span></li>
+        <li><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M5 21 24 7l19 14"/><circle cx="16.5" cy="25.5" r="3.600"/><circle cx="31.5" cy="25.5" r="3.600"/><path d="M9.500 41c0-6 2.800-9 7-9s7 3 7 9M24.500 41c0-6 2.800-9 7-9s7 3 7 9"/></svg><span>Quieres una estructura que te sostenga durante ocho semanas, y a alguien dentro de ella contigo.</span></li>
+      </ul>
+      <div class="fade-in" style="text-align: center;">
+        <p class="q-truth">No va a transformar tu vida mientras miras. Tú haces el trabajo, y yo lo camino contigo.</p>
+        <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Me veo en esto. Hablemos</a>
+        <p class="q-alt">¿Ocho semanas te parece mucho por ahora? <a href="/es/coaching#pricing">Empieza con una sesión suelta</a>.</p>
       </div>
     </div>
   </section>
 
-  <!-- Testimonials -->
-  <section class="section" style="background: #fff;">
+  <!-- What clients say -->
+  <section class="section" style="background: #F5EFE6;">
     <div class="container">
-      <div class="text-center fade-in">
-        <h2>Dos personas que lo caminaron</h2>
-        <hr class="line-accent line-accent--center">
-      </div>
-      <div class="grid-2 fade-in" style="margin-top: 44px; gap: 28px; align-items: start;">
-        <div class="card" style="text-align: left;">
-          <p style="font-family: var(--font-heading); font-style: italic; font-size: 1.05rem; line-height: 1.7; color: var(--text);">Lleg&oacute; en medio de una transici&oacute;n. Postulando a trabajos que le daban miedo, todav&iacute;a procesando el que hab&iacute;a dejado, y con una voz dura por dentro casi todos los d&iacute;as. Las ocho semanas le dieron claridad y algo firme donde pararse mientras todo se mov&iacute;a. Consigui&oacute; el trabajo. La energ&iacute;a y la confianza volvieron con &eacute;l.</p>
-          <p style="margin-top: 16px; font-size: 0.85rem; color: var(--text-light);"><strong style="color: var(--text);">Cliente de Self-Quest</strong>, Florida, EE. UU.</p>
-        </div>
-        <div class="card" style="text-align: left;">
-          <p style="font-family: var(--font-heading); font-style: italic; font-size: 1.05rem; line-height: 1.7; color: var(--text);">Vino a reencontrarse en medio de una transici&oacute;n en su matrimonio, y a encontrar cu&aacute;l era el paso siguiente. Trabajamos la claridad, construimos pr&aacute;cticas que sosten&iacute;an sus d&iacute;as, y soltamos algunas creencias que no le dejaban avanzar. Su &aacute;nimo subi&oacute;, su energ&iacute;a volvi&oacute;, y la relaci&oacute;n con su esposa mejor&oacute; de forma notoria.</p>
-          <p style="margin-top: 16px; font-size: 0.85rem; color: var(--text-light);"><strong style="color: var(--text);">Cliente de Self-Quest</strong>, Texas, EE. UU.</p>
-        </div>
+      <div class="q-head fade-in"><h2>Lo que dicen mis clientes</h2></div>
+      <div class="q-said fade-in">
+        <blockquote>
+          <p>“Anna fue clave durante mi transición laboral y personal. Recibí más de lo que esperaba. Gracias por el apoyo y la paciencia en los momentos en que no sabía qué hacer ni hacia dónde ir, y por la claridad y la calma.”</p>
+          <cite>Cliente, EE. UU.</cite>
+        </blockquote>
+        <blockquote>
+          <p>“Su capacidad de escuchar con curiosidad y sin juicio la convierte en una gran detectora de partes. Deja que mi proceso se despliegue orgánicamente, y confía en mi instinto incluso cuando yo todavía no me animo a hacerlo.”</p>
+          <cite>Yailen, Líder Senior de Analítica</cite>
+        </blockquote>
+        <blockquote>
+          <p>“Recomiendo muchísimo a Anna si buscas desafiarte y mirar hacia adentro. Pude verme tomando esos riesgos, y después revisar con ella qué había pasado y cómo seguir afinando.”</p>
+          <cite>Caroline, Directora Asociada de Asesoría, EE. UU.</cite>
+        </blockquote>
       </div>
     </div>
   </section>
 
   <!-- Who you walk with -->
-  <section class="section section--sm">
+  <section class="section">
     <div class="container">
-      <div class="grid-2 fade-in" style="align-items: center;">
-        <div style="display: flex; justify-content: center;">
-          <img src="/anna-about.jpg?v=20260502" alt="Anna Milaeva" class="circle-photo" style="width: 340px; height: 340px; max-width: 100%; border-radius: 50%; object-fit: cover; object-position: center top;">
-        </div>
+      <div class="q-who fade-in">
+        <img src="/anna-about.jpg?v=20260502" width="320" height="320" alt="Anna Milaeva" loading="lazy">
         <div>
-          <h2>Con qui&eacute;n lo caminas</h2>
-          <hr class="line-accent">
-          <p>Soy Anna. Me form&eacute; en Terapia IFS hasta el Nivel 3 en el IFS Institute, trabajo como coach certificada en Transformaci&oacute;n Profunda, y he acompa&ntilde;ado a clientes en m&aacute;s de 15 pa&iacute;ses.</p>
-          <p>Nada de lo que ofrezco exige tanto, ni a ti ni a m&iacute;, y por eso acompa&ntilde;o a pocas personas a la vez. Cuando est&aacute;s en tus ocho semanas, tienes toda mi atenci&oacute;n durante las ocho.</p>
-          <a href="/es/sobre-mi" class="btn btn--ghost">M&aacute;s sobre m&iacute;</a>
+          <h2>Con quién lo caminas</h2>
+          <p>Soy Anna. Me formé en el IFS Institute hasta el Nivel 3, el más alto, y trabajo como coach certificada en Transformación Profunda. Mis clientes viven en más de 15 países.</p>
+          <p>Hago mi propio trabajo interior desde los veintitantos, así que conozco este terreno por dentro.</p>
+          <p>Nada más de lo que ofrezco pide tanto, ni de ti ni de mí, y por eso acompaño a pocas personas a la vez. Cuando estás en tus ocho semanas, tienes toda mi atención durante las ocho.</p>
+          <a href="/es/sobre-mi" class="btn btn--ghost">Más sobre mí</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Price -->
-  <section class="section">
-    <div class="container text-center">
-      <h2 class="fade-in">El precio</h2>
-      <hr class="line-accent line-accent--center">
-      <div class="quest-price fade-in" style="margin-top: 44px;">
-        <div class="quest-price__amount">$1,250</div>
-        <p class="quest-price__note">Ocho semanas, con todo lo anterior incluido. Planes de pago disponibles. Precios en USD. Precio en euros a pedido.</p>
-        <a data-umami-event="checkout" data-umami-event-package="88572" href="https://app.paperbell.com/checkout/packages/88572" target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="margin-top: 24px;">Comenzar Self-Quest</a>
-        <p style="margin-top: 16px; font-size: 0.9rem;"><a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none; font-weight: 600;">O reserva primero una llamada gratuita &rarr;</a></p>
+  <!-- Employer -->
+  <section class="section q-boss" id="employer">
+    <div class="container">
+      <div class="q-boss__in fade-in">
+        <h2>Puede que tu empresa lo cubra.</h2>
+        <div>
+          <p>Muchas empresas tienen presupuestos de formación y desarrollo que cada año quedan sin usar. Un programa de coaching de ocho semanas suele entrar como desarrollo de liderazgo o efectividad personal.</p>
+          <p>Entrego facturas y documentación de las sesiones. Vale la pena escribirle un correo a tu jefe o a Recursos Humanos.</p>
+        </div>
       </div>
-      <p style="max-width: 560px; margin: 24px auto 0; border-left: 3px solid var(--accent); padding: 12px 18px; background: #FAF7F3; color: #4A4A4A; font-size: 1rem; line-height: 1.6; border-radius: 0 6px 6px 0; text-align: left;" class="fade-in">Si el costo es lo &uacute;nico que se interpone, d&iacute;melo. Guardo algunos lugares con precio ajustado y encontramos la manera.</p>
-      <div class="fade-in" style="background: #F5F0EA; border-radius: 8px; padding: 32px; max-width: 700px; margin: 32px auto 0; text-align: left;">
-        <span style="display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 3px; color: var(--accent); margin-bottom: 12px;">Vale la pena saberlo</span>
-        <h3 style="font-family: var(--font-heading); font-size: 1.2rem; color: #1A1A1A; margin-bottom: 12px;">Puede que tu empresa lo cubra.</h3>
-        <p style="color: #6B6B6B; font-size: 0.95rem; line-height: 1.7;">Muchas empresas tienen presupuestos de formaci&oacute;n y desarrollo que cada a&ntilde;o quedan sin usar. Un programa de coaching de ocho semanas suele entrar como desarrollo de liderazgo o efectividad personal. Entrego facturas y documentaci&oacute;n de las sesiones. Vale la pena escribirle un correo a tu jefe o a Recursos Humanos.</p>
+    </div>
+  </section>
+
+  <!-- What you get and the price -->
+  <section class="section" id="price" style="background: #fff; scroll-margin-top: 60px;">
+    <div class="container">
+      <div class="q-buy">
+        <div>
+          <h2>Lo que recibes</h2>
+          <ul class="q-gets">
+            <li><b>Ocho sesiones conmigo, uno a uno</b>Una hora a la semana que es solo para ti. Conocemos a la parte que está detrás del patrón y la escuchamos hasta el final, para que puedas elegir algo nuevo. Por Zoom, en español, inglés o ruso.</li>
+            <li><b>Prácticas semanales para renovar tus hábitos</b>Una práctica nueva cada semana, con una meditación por la mañana y gratitud para empezar el día. Unos quince minutos. Aquí es donde el cambio se repite.</li>
+            <li><b>El Diario de tus Partes</b>Escribir a mano te ayuda a escuchar lo que pasa por dentro. Después de ocho semanas puedes releer lo que se movió. Viene con el programa.</li>
+            <li><b>My Practice</b>Tu propia página privada, en inglés, para tener tu práctica a un toque cuando la necesites. Sigue abierta para ti después de la semana ocho.</li>
+            <li><b>Yo, entre sesiones</b>No tienes que esperar una semana cuando algo aparece. Escribes y respondo.</li>
+            <li><b>Alguien que te sostiene el compromiso</b>Sé a qué te comprometiste, y te pregunto cómo te fue. Ocho semanas con alguien esperándote cambian lo que llevas hasta el final.</li>
+          </ul>
+        </div>
+        <div class="q-price">
+          <div class="q-price__n">$1,250</div>
+          <p>Ocho semanas, con todo lo de esta página incluido. Planes de pago disponibles. Precios en USD. Precio en euros a pedido.</p>
+          <p class="q-perk"><a class="q-link" href="#employer">Puede que tu empresa lo cubra</a></p>
+          <a data-umami-event="checkout" data-umami-event-package="88572" href="https://app.paperbell.com/checkout/packages/88572" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Comenzar Self-Quest</a>
+          <p><a class="q-link" data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer">O reserva primero una llamada gratuita</a></p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section class="section section--sm" style="background: #fff;">
+  <section class="section">
     <div class="container">
-      <div class="text-center fade-in">
-        <h2>Preguntas que me hacen</h2>
-        <hr class="line-accent line-accent--center">
-      </div>
-      <div class="faq fade-in" style="margin-top: 40px;">
-        <div class="faq__item">
-          <button class="faq__question" aria-expanded="false">
-            <span>&iquest;Necesito saber de IFS antes de empezar?</span>
-            <span class="faq__icon">+</span>
-          </button>
-          <div class="faq__answer">
-            <p>No. La primera semana te ense&ntilde;a todo lo que necesitas. Hay quien llega habiendo le&iacute;do todos los libros y quien llega sin haber escuchado nunca la palabra partes. A los dos les va bien.</p>
+      <div class="q-head fade-in" style="margin-bottom: 28px;"><h2>Preguntas que me hacen</h2></div>
+      <div class="q-faq fade-in">
+        <div class="faq">
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>¿Qué pasa en la llamada gratuita?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>30 minutos. Me cuentas qué está pasando. Te cuento cómo trabajo. Vemos si tiene sentido seguir.</p>
+            </div>
           </div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__question" aria-expanded="false">
-            <span>&iquest;Esto es terapia?</span>
-            <span class="faq__icon">+</span>
-          </button>
-          <div class="faq__answer">
-            <p>No. Me form&eacute; en Terapia IFS hasta el Nivel 3 en el IFS Institute y traigo esa formaci&oacute;n a mi trabajo como coach. Esto es coaching y autoexploraci&oacute;n, y no sustituye a un tratamiento. Si est&aacute;s en una crisis activa, empieza con un profesional de la salud mental y con gusto te ayudo a encontrar uno.</p>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>¿Necesito saber de IFS antes de empezar?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>No. IFS significa Sistemas de Familia Interna, una manera de conocer a las partes de ti que llevan tus días. La primera semana te enseña todo lo que necesitas. Hay quien llega habiendo leído todos los libros y quien llega sin haber escuchado nunca la palabra “partes”. A los dos les va bien.</p>
+            </div>
           </div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__question" aria-expanded="false">
-            <span>&iquest;Y si me pierdo una semana?</span>
-            <span class="faq__icon">+</span>
-          </button>
-          <div class="faq__answer">
-            <p>La movemos. La vida hace lo suyo, y ocho semanas pueden estirarse a diez sin perder nada. El orden del trabajo importa m&aacute;s que el calendario.</p>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>¿Esto es terapia?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>No. Me formé en Terapia IFS hasta el Nivel 3 en el IFS Institute y traigo esa formación a mi trabajo como coach. Esto es coaching y autoexploración, y no sustituye a un tratamiento. Si estás en una crisis activa, empieza con un profesional de la salud mental y con gusto te ayudo a encontrar uno.</p>
+            </div>
           </div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__question" aria-expanded="false">
-            <span>&iquest;Y si no hago la pr&aacute;ctica diaria?</span>
-            <span class="faq__icon">+</span>
-          </button>
-          <div class="faq__answer">
-            <p>Saltarse d&iacute;as pasa, y detr&aacute;s de eso suele haber una parte que vale la pena conocer. Lo que veo es simple: quienes m&aacute;s se llevan de estas ocho semanas son quienes le dan al menos quince minutos al d&iacute;a.</p>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>¿Qué pasa si me pierdo una semana?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>La movemos. La vida hace lo suyo, y ocho semanas pueden estirarse a diez sin perder nada. El orden del trabajo importa más que el calendario.</p>
+            </div>
           </div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__question" aria-expanded="false">
-            <span>&iquest;La respiraci&oacute;n es intensa?</span>
-            <span class="faq__icon">+</span>
-          </button>
-          <div class="faq__answer">
-            <p>Va creciendo. Las primeras pr&aacute;cticas son suaves y reguladoras. La ronda conectada m&aacute;s larga, en la semana cinco, puede mover bastante, y por eso llega despu&eacute;s de cuatro semanas de preparaci&oacute;n y nunca antes. Todo es guiado y ajustable. Cu&eacute;ntame si hay embarazo, condiciones cardiovasculares, epilepsia, glaucoma o una cirug&iacute;a reciente, y adaptamos la pr&aacute;ctica.</p>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>¿Qué pasa si no hago la práctica diaria?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>Saltarse días pasa, y detrás de eso suele haber una parte que vale la pena conocer. Lo que veo es simple: quienes más se llevan de estas ocho semanas son quienes le dan al menos quince minutos al día.</p>
+            </div>
           </div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__question" aria-expanded="false">
-            <span>&iquest;Puedo hacerlo mientras estoy en terapia?</span>
-            <span class="faq__icon">+</span>
-          </button>
-          <div class="faq__answer">
-            <p>S&iacute;, y muchas veces funciona muy bien en paralelo. Cu&eacute;ntale a tu terapeuta lo que est&aacute;s haciendo. Si sirve, con gusto me coordino.</p>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>¿La respiración es intensa?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>Cada práctica dura unos cinco minutos, con respiraciones lentas, y puedes parar cuando quieras. Cuéntame si hay embarazo, condiciones cardiovasculares, epilepsia, glaucoma o una cirugía reciente, y adaptamos la práctica.</p>
+            </div>
           </div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__question" aria-expanded="false">
-            <span>&iquest;En qu&eacute; idioma?</span>
-            <span class="faq__icon">+</span>
-          </button>
-          <div class="faq__answer">
-            <p>Las sesiones son en espa&ntilde;ol, ingl&eacute;s o ruso. El diario y las pr&aacute;cticas existen en espa&ntilde;ol e ingl&eacute;s. Todo ocurre por Zoom, as&iacute; que puedes participar desde donde est&eacute;s.</p>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>¿Puedo hacerlo mientras estoy en terapia?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>Sí, y muchas veces funciona muy bien en paralelo. Cuéntale a tu terapeuta lo que estás haciendo. Si sirve, con gusto me coordino.</p>
+            </div>
           </div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__question" aria-expanded="false">
-            <span>&iquest;Cu&aacute;ndo puedo empezar?</span>
-            <span class="faq__icon">+</span>
-          </button>
-          <div class="faq__answer">
-            <p>Empezamos cuando est&eacute;s listo. Acompa&ntilde;o a pocas personas en Self-Quest a la vez, porque estas ocho semanas tambi&eacute;n me piden mucho a m&iacute;.</p>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>¿En qué idioma?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>Las sesiones son en español, inglés o ruso. El diario existe en español e inglés. My Practice y las respiraciones grabadas están en inglés. Nos vemos por Zoom, así que puedes participar desde donde estés.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>¿Cuándo puedo empezar?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>Empezamos cuando tú digas. Acompaño a pocas personas en Self-Quest a la vez, porque estas ocho semanas también me piden mucho a mí.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -608,11 +581,11 @@
   <!-- CTA Strip -->
   <section class="cta-strip">
     <div class="container fade-in">
-      <h2 style="margin-bottom: 20px;">Ocho semanas, una cualidad a la vez.</h2>
+      <h2 style="margin-bottom: 20px;">Ocho semanas. A fondo.</h2>
       <p style="margin: 0 auto 32px;">Si quieres conversarlo antes de decidir, para eso es la llamada.</p>
-      <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;">
-        <a data-umami-event="checkout" data-umami-event-package="88572" href="https://app.paperbell.com/checkout/packages/88572" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Comenzar Self-Quest</a>
-        <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Reservar una llamada gratuita</a>
+      <div class="q-btns">
+        <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Reservar una llamada gratuita</a>
+        <a data-umami-event="checkout" data-umami-event-package="88572" href="https://app.paperbell.com/checkout/packages/88572" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Comenzar Self-Quest</a>
       </div>
     </div>
   </section>
