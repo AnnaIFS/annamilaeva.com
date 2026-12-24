@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="ru" href="https://annamilaeva.com/ru/self-quest">
   <link rel="alternate" hreflang="x-default" href="https://annamilaeva.com/self-quest">
   <title>Self-Quest. An 8-Week IFS Program. Anna Milaeva</title>
-  <meta name="description" content="Eight weeks, one to one. An IFS session every week, breath practices, The Self Journal, and your own private page between sessions.">
+  <meta name="description" content="Eight weeks, one to one, to work on the habits that run your days. An IFS session every week, weekly practices, The Self Journal, and your own private page.">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -59,7 +59,7 @@
     .q-climb { max-width: 660px; margin: 0 auto; }
     .q-climb h2, .q-head h2 { margin-bottom: 18px; }
     .q-climb p { font-size: 1.08rem; margin-bottom: 18px; }
-    .q-climb .q-wide { font-family: var(--font-heading); font-size: 1.3rem; line-height: 1.6; color: #3D2518; border-left: 3px solid var(--accent); padding-left: 24px; margin: 0; }
+    .q-climb .q-wide { font-family: var(--font-heading); font-size: 1.3rem; line-height: 1.6; color: #3D2518; border-left: 3px solid var(--accent); padding-left: 24px; margin: 36px 0 0; }
 
     .q-head { max-width: 660px; margin: 0 auto 52px; text-align: center; }
     .q-head p { margin: 0 auto; color: #4A4A4A; }
@@ -79,14 +79,34 @@
     .q-week h3 { margin-bottom: 2px; }
     .q-week .q-when { font-size: 0.92rem; font-weight: 500; color: #A94A22; margin-bottom: 10px; }
     .q-week p { color: #4A4A4A; }
+    .q-hold { max-width: 720px; text-align: center; font-family: var(--font-heading); font-size: 1.3rem; line-height: 1.6; color: #3D2518; margin: 64px auto 0; }
 
-    .q-page { background: #F3E6D3; }
-    .q-page__t { max-width: 660px; margin: 0 auto; text-align: center; }
-    .q-page h2 { margin-bottom: 18px; }
-    .q-page p { margin-bottom: 14px; color: #3D2518; }
+
+    .q-why { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px 88px; align-items: center; max-width: 1040px; }
+    .q-why .q-climb { margin: 0; }
+    .q-dots { max-width: 360px; width: 100%; justify-self: end; }
+    .q-dots__g { display: flex; justify-content: space-between; }
+    .q-dots__g div { display: grid; gap: 15px; justify-items: center; }
+    .q-dots__g i { width: 22px; height: 22px; border-radius: 50%; background: #E8A020; }
+    .q-dots__g div:nth-child(1) i { opacity: 0.2; } .q-dots__g div:nth-child(2) i { opacity: 0.3; } .q-dots__g div:nth-child(3) i { opacity: 0.4; } .q-dots__g div:nth-child(4) i { opacity: 0.52; }
+    .q-dots__g div:nth-child(5) i { opacity: 0.64; } .q-dots__g div:nth-child(6) i { opacity: 0.76; } .q-dots__g div:nth-child(7) i { opacity: 0.88; }
+    .q-dots__g div i.s { background: var(--accent); opacity: 1; }
+    .q-dots__w { display: flex; justify-content: space-between; font-size: 0.85rem; color: #6B5A4E; margin-top: 14px; }
+    .q-dots p { margin: 18px 0 0; font-family: var(--font-heading); font-size: 1.25rem; line-height: 1.45; color: #3D2518; }
+    .q-dots p b { font-weight: 500; color: #8A5A00; } .q-dots p b, .q-dots p em { white-space: nowrap; } .q-dots p em { font-style: normal; color: #B04A1E; }
+
+    .q-page { background: radial-gradient(circle at 72% 62%, #8F4F26 0, #4B2917 36%, #24120A 78%) #24120A; padding-bottom: 0; overflow: hidden; }
+    .q-page__in { display: grid; grid-template-columns: 1fr 340px; gap: 40px 88px; align-items: center; max-width: 1000px; }
+    .q-page__t { padding-bottom: 84px; }
+    .q-page h2 { color: #FFF6E6; margin-bottom: 22px; }
+    .q-page p { color: #F0DEC6; font-size: 1.08rem; margin-bottom: 14px; }
+    .q-page .q-hush { font-family: var(--font-heading); font-style: italic; font-size: 1.6rem; color: #F6C77A; margin: 28px 0 0; }
+    .q-phone { background: #120A05; border-radius: 48px 48px 0 0; padding: 11px 11px 0; box-shadow: 0 0 0 1.5px #7A5540, 0 0 110px rgba(250, 200, 120, 0.34); }
+    .q-phone img { display: block; width: 100%; height: auto; border-radius: 38px 38px 0 0; }
 
     .q-fit { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 56px; max-width: 940px; margin: 0 auto; padding: 0; }
-    .q-fit li { border-top: 2px solid var(--accent); padding-top: 16px; font-size: 1.05rem; color: #2E241D; }
+    .q-fit li { border-top: 1px solid #E8D9C6; padding-top: 24px; font-size: 1.05rem; color: #2E241D; display: grid; grid-template-columns: 48px 1fr; gap: 20px; align-items: start; }
+    .q-fit svg { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
     .q-truth { max-width: 640px; margin: 56px auto 28px; text-align: center; font-family: var(--font-heading); font-size: 1.45rem; line-height: 1.5; color: #3D2518; }
     .q-alt { margin: 18px auto 0; font-size: 0.95rem; color: #5A5049; }
     .q-alt a, .q-link { color: #A94A22; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
@@ -113,9 +133,12 @@
     .q-price__n { font-family: var(--font-heading); font-size: 3.4rem; line-height: 1; color: #1A1A1A; }
     .q-price p { margin: 12px auto 0; font-size: 0.95rem; color: #5A5049; }
     .q-price .btn { margin-top: 22px; width: 100%; text-align: center; }
-    .q-boss { background: #F3E6D3; border-radius: 12px; padding: 28px 32px; margin-top: 48px; }
-    .q-boss h3 { font-size: 1.25rem; margin-bottom: 8px; }
-    .q-boss p { max-width: none; color: #4A3A2E; }
+
+    .q-boss { background: #3D2518; }
+    .q-boss__in { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 56px; align-items: center; max-width: 1000px; margin: 0 auto; }
+    .q-boss h2 { color: #FFF6E6; font-size: clamp(2.1rem, 4.2vw, 3rem); line-height: 1.2; }
+    .q-boss p { color: #F0DEC6; font-size: 1.1rem; margin-bottom: 14px; } .q-boss p:last-child { margin-bottom: 0; }
+    .q-price .q-perk { margin-top: 14px; }
 
     .q-faq { max-width: 720px; margin: 0 auto; }
     .q-faq .faq { max-width: none; }
@@ -152,11 +175,21 @@
       .q-day span { font-size: 14px; padding: 7px 10px; }
       .q-strip__note { font-size: 16px !important; line-height: 1.5 !important; margin: -26px 0 38px; text-align: left; }
       .q-climb .q-wide { font-size: 20px !important; line-height: 1.55 !important; color: #3D2518 !important; padding-left: 18px; margin-top: 28px; }
-      .q-page__t { text-align: left; }
+      .q-hold { font-size: 20px !important; line-height: 1.55 !important; color: #3D2518 !important; text-align: left; margin-top: 40px; }
       .q-week { grid-template-columns: 1fr; gap: 32px; }
       .q-week .q-when { font-size: 16px !important; color: #A94A22 !important; margin-bottom: 6px; }
+      .q-why { grid-template-columns: 1fr; gap: 40px; }
+      .q-dots { justify-self: center; max-width: 330px; }
+      .q-dots p { font-size: 21px !important; line-height: 1.45 !important; }
+      .q-page { padding-bottom: 0 !important; background: radial-gradient(circle at 50% 78%, #8F4F26 0, #4B2917 40%, #24120A 80%) #24120A; }
+      .q-page__in { grid-template-columns: 1fr; gap: 44px; }
+      .q-page__t { padding-bottom: 0; }
+      .q-page p { color: #F0DEC6 !important; }
+      .q-page .q-hush { font-size: 25px !important; line-height: 1.4 !important; color: #F6C77A !important; }
+      .q-phone { width: min(300px, 86%); margin: 0 auto; }
       .q-fit { grid-template-columns: 1fr; gap: 22px; }
-      .q-fit li { line-height: 1.65 !important; padding-top: 14px; }
+      .q-fit li { line-height: 1.65 !important; padding-top: 20px; grid-template-columns: 42px 1fr; gap: 16px; }
+      .q-fit svg { width: 42px; height: 42px; }
       .q-truth { font-size: 22px !important; line-height: 1.45 !important; color: #3D2518 !important; margin: 40px auto 24px; }
       .q-alt { font-size: 16px !important; line-height: 1.6 !important; }
       .q-said { gap: 18px; }
@@ -168,9 +201,10 @@
       .q-who img { margin: 0 auto; }
       .q-gets li { line-height: 1.6 !important; padding: 14px 0; }
       .q-price { padding: 32px 22px; }
+      .q-boss__in { grid-template-columns: 1fr; gap: 18px; }
+      .q-boss h2 { font-size: 34px !important; }
+      .q-boss p { color: #F0DEC6 !important; font-size: 18px !important; line-height: 1.65 !important; }
       .q-price p { font-size: 16px !important; line-height: 1.6 !important; }
-      .q-boss { padding: 26px 22px; margin-top: 36px; }
-      .q-boss p { font-size: 17px !important; line-height: 1.65 !important; }
       .cta-strip .btn { width: 100%; }
     }
     @media (max-width: 359px) {
@@ -180,7 +214,7 @@
       .q-day span { font-size: 12.5px; padding: 6px 7px; }
     }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://annamilaeva.com/#anna","name":"Anna Milaeva","url":"https://annamilaeva.com/about","image":"https://annamilaeva.com/anna-about.jpg","jobTitle":"IFS Coach for People in Transition & Teams","description":"IFS coach trained through all three levels at the IFS Institute and a certified Deep Transformational Coach, working with professionals, leaders, people in transition and teams.","knowsLanguage":[{"@type":"Language","name":"English"},{"@type":"Language","name":"Spanish"},{"@type":"Language","name":"Russian"}],"alumniOf":[{"@type":"Organization","name":"IFS Institute","url":"https://ifs-institute.com/"},{"@type":"CollegeOrUniversity","name":"Florida International University"}],"knowsAbout":["Internal Family Systems","IFS coaching","burnout","leadership","operations","career transition"],"sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT","https://www.goodreads.com/author/show/69908090.Anna_Milaeva","https://www.amazon.com/e/B0GXYDLZBF","https://fino.website/about/"],"worksFor":{"@id":"https://fino.website/#org"}},{"@type":"ProfessionalService","@id":"https://annamilaeva.com/#practice","name":"Anna Milaeva","url":"https://annamilaeva.com/","image":"https://annamilaeva.com/og-image.png","description":"IFS coaching for professionals, leaders, people in transition and teams. Online, in English, Spanish and Russian.","founder":{"@id":"https://annamilaeva.com/#anna"},"provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableLanguage":["en","es","ru"],"priceRange":"$105-$2550","currenciesAccepted":"USD","sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT"]},{"@type":"Service","name":"Self-Quest","description":"An eight-week one to one IFS coaching program. A 60-minute session every week, breath practices, The Self Journal and a private page.","url":"https://annamilaeva.com/self-quest","inLanguage":"en","serviceType":"IFS coaching intensive","provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://annamilaeva.com/self-quest","availableLanguage":["en","es","ru"]},"offers":[{"@type":"Offer","name":"Self-Quest","price":"1250","priceCurrency":"USD","availability":"https://schema.org/InStock"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What happens on the free call?","acceptedAnswer":{"@type":"Answer","text":"30 minutes. You tell me what's going on. I tell you how I work. We figure out if it's a good fit."}},{"@type":"Question","name":"Do I need to know IFS already?","acceptedAnswer":{"@type":"Answer","text":"No. IFS stands for Internal Family Systems, a way of getting to know the parts of you that run your days. Week one teaches you everything you need. People arrive having read all the books and people arrive having never heard the word \"parts.\" Both do well."}},{"@type":"Question","name":"Is this therapy?","acceptedAnswer":{"@type":"Answer","text":"No. I trained in IFS Therapy through Level 3 at the IFS Institute and I bring that training into coaching. This is coaching and self-exploration, and it is not a substitute for treatment. If you are in active crisis, start with a licensed therapist and I am glad to help you find one."}},{"@type":"Question","name":"What if I miss a week?","acceptedAnswer":{"@type":"Answer","text":"We move it. Life does what it does, and eight weeks can stretch to ten without losing anything. The order of the work matters more than the calendar."}},{"@type":"Question","name":"What if I don't do the daily practice?","acceptedAnswer":{"@type":"Answer","text":"Missing days happens, and there is usually a part worth meeting behind the missing. What I see is simple: the people who get the most out of these eight weeks are the ones who give it at least fifteen minutes a day."}},{"@type":"Question","name":"Is the breathwork intense?","acceptedAnswer":{"@type":"Answer","text":"Each practice takes about five minutes, with slow breaths, and you can stop at any time. Tell me about pregnancy, cardiovascular conditions, epilepsy, glaucoma, or recent surgery and we adapt the practice."}},{"@type":"Question","name":"Can I do this while I'm in therapy?","acceptedAnswer":{"@type":"Answer","text":"Yes, and it often works well alongside. Let your therapist know what you are doing. If it is useful, I am happy to coordinate."}},{"@type":"Question","name":"Which language?","acceptedAnswer":{"@type":"Answer","text":"Sessions are in English, Spanish or Russian. The journal exists in English and Spanish. My Practice and the recorded breaths are in English. We meet on Zoom, so you can join from anywhere."}},{"@type":"Question","name":"When can I start?","acceptedAnswer":{"@type":"Answer","text":"We start when you are ready. I hold only a few Self-Quest clients at a time, because these eight weeks ask a lot of me as well."}}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://annamilaeva.com/#anna","name":"Anna Milaeva","url":"https://annamilaeva.com/about","image":"https://annamilaeva.com/anna-about.jpg","jobTitle":"IFS Coach for People in Transition & Teams","description":"IFS coach trained through all three levels at the IFS Institute and a certified Deep Transformational Coach, working with professionals, leaders, people in transition and teams.","knowsLanguage":[{"@type":"Language","name":"English"},{"@type":"Language","name":"Spanish"},{"@type":"Language","name":"Russian"}],"alumniOf":[{"@type":"Organization","name":"IFS Institute","url":"https://ifs-institute.com/"},{"@type":"CollegeOrUniversity","name":"Florida International University"}],"knowsAbout":["Internal Family Systems","IFS coaching","burnout","leadership","operations","career transition"],"sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT","https://www.goodreads.com/author/show/69908090.Anna_Milaeva","https://www.amazon.com/e/B0GXYDLZBF","https://fino.website/about/"],"worksFor":{"@id":"https://fino.website/#org"}},{"@type":"ProfessionalService","@id":"https://annamilaeva.com/#practice","name":"Anna Milaeva","url":"https://annamilaeva.com/","image":"https://annamilaeva.com/og-image.png","description":"IFS coaching for professionals, leaders, people in transition and teams. Online, in English, Spanish and Russian.","founder":{"@id":"https://annamilaeva.com/#anna"},"provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableLanguage":["en","es","ru"],"priceRange":"$105-$2550","currenciesAccepted":"USD","sameAs":["https://www.linkedin.com/in/anna-milaeva/","https://www.instagram.com/anna_milaeva_ifs/","https://annamilaeva.substack.com","https://www.youtube.com/@anna_milaeva_ifs","https://open.spotify.com/show/69LzXrTWNCCYFtUnXvPQoT"]},{"@type":"Service","name":"Self-Quest","description":"An eight-week one to one IFS coaching program. A 60-minute session every week, a weekly practice, The Self Journal and a private page.","url":"https://annamilaeva.com/self-quest","inLanguage":"en","serviceType":"IFS coaching intensive","provider":{"@id":"https://annamilaeva.com/#anna"},"areaServed":{"@type":"Place","name":"Worldwide, online"},"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://annamilaeva.com/self-quest","availableLanguage":["en","es","ru"]},"offers":[{"@type":"Offer","name":"Self-Quest","price":"1250","priceCurrency":"USD","availability":"https://schema.org/InStock"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What happens on the free call?","acceptedAnswer":{"@type":"Answer","text":"30 minutes. You tell me what's going on. I tell you how I work. We figure out if it's a good fit."}},{"@type":"Question","name":"Do I need to know IFS already?","acceptedAnswer":{"@type":"Answer","text":"No. IFS stands for Internal Family Systems, a way of getting to know the parts of you that run your days. Week one teaches you everything you need. People arrive having read all the books and people arrive having never heard the word \"parts.\" Both do well."}},{"@type":"Question","name":"Is this therapy?","acceptedAnswer":{"@type":"Answer","text":"No. I trained in IFS Therapy through Level 3 at the IFS Institute and I bring that training into coaching. This is coaching and self-exploration, and it is not a substitute for treatment. If you are in active crisis, start with a licensed therapist and I am glad to help you find one."}},{"@type":"Question","name":"What if I miss a week?","acceptedAnswer":{"@type":"Answer","text":"We move it. Life does what it does, and eight weeks can stretch to ten without losing anything. The order of the work matters more than the calendar."}},{"@type":"Question","name":"What if I don't do the daily practice?","acceptedAnswer":{"@type":"Answer","text":"Missing days happens, and there is usually a part worth meeting behind the missing. What I see is simple: the people who get the most out of these eight weeks are the ones who give it at least fifteen minutes a day."}},{"@type":"Question","name":"Is the breathwork intense?","acceptedAnswer":{"@type":"Answer","text":"Each practice takes about five minutes, with slow breaths, and you can stop at any time. Tell me about pregnancy, cardiovascular conditions, epilepsy, glaucoma, or recent surgery and we adapt the practice."}},{"@type":"Question","name":"Can I do this while I'm in therapy?","acceptedAnswer":{"@type":"Answer","text":"Yes, and it often works well alongside. Let your therapist know what you are doing. If it is useful, I am happy to coordinate."}},{"@type":"Question","name":"Which language?","acceptedAnswer":{"@type":"Answer","text":"Sessions are in English, Spanish or Russian. The journal exists in English and Spanish. My Practice and the recorded breaths are in English. We meet on Zoom, so you can join from anywhere."}},{"@type":"Question","name":"When can I start?","acceptedAnswer":{"@type":"Answer","text":"We start when you are ready. I hold only a few Self-Quest clients at a time, because these eight weeks ask a lot of me as well."}}]}]}</script>
   <!-- Analytics: Umami, no cookies. The website ID comes from cloud.umami.is -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="d81dd3f9-1d51-4c90-a8b2-aab224a36bac" data-domains="annamilaeva.com"></script>
 </head>
@@ -270,7 +304,7 @@
       <span class="q-kicker">An eight-week IFS program, one to one</span>
       <h1>Self-Quest</h1>
       <p class="q-tag">Eight weeks. All in.</p>
-      <p class="q-sub">An hour with me every week and about fifteen minutes a day on your own.</p>
+      <p class="q-sub">Meet the parts of you that run your habits, and practice a new way a little every day. I'm with you for all eight weeks.</p>
       <div class="q-btns">
         <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Book a free call</a>
         <a href="#price" class="btn btn--outline">What you get</a>
@@ -292,16 +326,25 @@
         <li><b>$1,250</b>everything included</li>
       </ul>
       <h2>A week has 168 hours.</h2>
-      <p>Most coaching happens in one of them. Self-Quest is built around the other 167.</p>
+      <p>Most coaching happens in one of them. Self-Quest is built around the other 167, because that's where your habits live.</p>
       <p>The aim is that by week eight you can do this on your own, in the middle of a bad morning.</p>
     </div>
   </section>
 
-  <!-- Your eight weeks -->
+  <!-- Why eight weeks -->
   <section class="section">
-    <div class="container">
+    <div class="container q-why">
       <div class="q-climb fade-in">
-        <p class="q-wide">I have never run the same eight weeks twice. Where we go inside each one depends on you and on what the week brings. We go at your pace, and with the agreement of the parts that protect you.</p>
+        <h2>Why eight weeks</h2>
+        <p>An insight can arrive in an hour. Then life resumes and it fades.</p>
+        <p>Eight weeks give it time to stay. You practice in the morning and try the new way in real situations from your own week. Then we look at what happened, and you go again.</p>
+        <p>Studies on health habits find that a new one can start to form in about two months, and that morning practice tends to hold better. That's why this work is small and daily.</p>
+        <p class="q-wide">At the end we keep the practices you will actually use, and those are what you leave with.</p>
+      </div>
+      <div class="q-dots fade-in">
+        <div class="q-dots__g" role="img" aria-label="Eight weeks as dots. 56 mornings of practice that grow stronger week by week, with one session in each week."><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="q-dots__w" aria-hidden="true"><span>Week 1</span><span>Week 8</span></div>
+        <p><b>56 mornings</b> of practice, <em>8 sessions</em> with me.</p>
       </div>
     </div>
   </section>
@@ -311,7 +354,7 @@
     <div class="container">
       <div class="q-head fade-in">
         <h2>What a week feels like</h2>
-        <p>This is built for people with jobs and full lives.</p>
+        <p>This is built for people with jobs and full lives. I have never run the same eight weeks twice. Where we go depends on you and on what the week brings.</p>
       </div>
       <div class="q-strip fade-in" role="img" aria-label="A sample week. A morning practice every day, a 60 minute session on Tuesday, and a message to Anna on Friday.">
         <div class="q-day"><i></i>Mon</div>
@@ -327,29 +370,34 @@
         <div>
           <h3>The session</h3>
           <p class="q-when">60 minutes, once a week</p>
-          <p>We meet on Zoom, at a time we fix at the start so it holds the whole eight weeks. A part gets met and heard out loud.</p>
+          <p>We meet on Zoom, at a time you pick. We start with you and what you want, then take it one step at a time.</p>
         </div>
         <div>
           <h3>The morning</h3>
           <p class="q-when">About fifteen minutes a day</p>
-          <p>Fifteen minutes will hold it. Some mornings you will want an hour, and the page will take it.</p>
+          <p>You start the day with a short meditation and gratitude, then the week's practice. It's small enough to keep on a busy day, and repeating it is what works on the habit.</p>
         </div>
         <div>
           <h3>The space between</h3>
           <p class="q-when">Any day, by email</p>
-          <p>When something lands mid-week, you write and I answer. The work keeps moving between sessions, and I am there while it does.</p>
+          <p>When something lands mid-week, you write and I answer. Some of the deepest turns happen right there, on an ordinary Wednesday.</p>
         </div>
       </div>
+      <p class="q-hold fade-in">We all need support, and we all need a cheerleader for the stretches when our own inner cheerleader is tired.</p>
     </div>
   </section>
 
   <!-- My Practice -->
   <section class="section q-page">
-    <div class="container">
+    <div class="container q-page__in">
       <div class="q-page__t fade-in">
         <h2>My Practice, your own private page</h2>
         <p>For the eight weeks you get a page of your own. You open it with your email.</p>
         <p>Only the two of us can open it. It stays open to you after week eight.</p>
+        <p class="q-hush">The rest is a surprise.</p>
+      </div>
+      <div class="q-phone fade-in">
+        <img src="quest-welcome.webp" width="660" height="973" loading="lazy" alt="My Practice on a phone. A walker on the hills, the word Welcome, and a note from Anna: I'm so happy you're here. For the next eight weeks this page is ours, yours and mine.">
       </div>
     </div>
   </section>
@@ -359,13 +407,13 @@
     <div class="container">
       <div class="q-head fade-in"><h2>Who walks this</h2></div>
       <ul class="q-fit fade-in">
-        <li>You're between chapters. A job is ending, or a relationship is, and you want to choose the next one from steadier ground.</li>
-        <li>You feel stuck. Part of you is ready to move and another part is holding the brakes, and you want to understand both.</li>
-        <li>You have done inner work before, and you want it to live in your ordinary days.</li>
-        <li>You want a structure that holds you for eight weeks, and someone inside it with you.</li>
+        <li><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M24 14c-4-3-9-4-17-4v26c8 0 13 1 17 4 4-3 9-4 17-4V10c-8 0-13 1-17 4z"/><path d="M24 14v26"/><path d="M31 10.800v11l3.200-2.600 3.200 2.600V10.200"/></svg><span>You're between chapters. A job is ending, or a relationship is, and you want to choose the next one from steadier ground.</span></li>
+        <li><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M5 24h22"/><path d="M19.500 15.500 28 24l-8.500 8.5"/><path d="M35 11v26M42 11v26"/></svg><span>You feel stuck. Part of you is ready to move and another part is holding the brakes, and you want to understand both.</span></li>
+        <li><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M9 20h24v11a9 9 0 0 1-9 9h-6a9 9 0 0 1-9-9z"/><path d="M33 23h2.500a5 5 0 0 1 0 10h-2.800"/><path d="M16.500 14c-2-3 2-4 0-7M25.500 14c-2-3 2-4 0-7"/></svg><span>You have done inner work before, and you want it to live in your ordinary days.</span></li>
+        <li><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M5 21 24 7l19 14"/><circle cx="16.5" cy="25.5" r="3.600"/><circle cx="31.5" cy="25.5" r="3.600"/><path d="M9.500 41c0-6 2.800-9 7-9s7 3 7 9M24.500 41c0-6 2.800-9 7-9s7 3 7 9"/></svg><span>You want a structure that holds you for eight weeks, and someone inside it with you.</span></li>
       </ul>
       <div class="fade-in" style="text-align: center;">
-        <p class="q-truth">It will not fix your situation while you watch. You do the work, and I walk it with you.</p>
+        <p class="q-truth">It will not transform your life while you watch. You do the work, and I walk it with you.</p>
         <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--primary">This sounds like me. Let's talk</a>
         <p class="q-alt">Not ready for eight weeks? <a href="coaching#pricing">Start with a single session</a>.</p>
       </div>
@@ -402,8 +450,21 @@
           <h2>Who you walk it with</h2>
           <p>I am Anna. I trained at the IFS Institute through Level 3, its highest, and I work as a certified Deep Transformational Coach. My clients live in more than 15 countries.</p>
           <p>I have been doing my own inner work since my twenties, so I know this terrain from the inside.</p>
-          <p>Nothing else I offer asks this much, of you or of me, which is why I take only a few people at a time.</p>
+          <p>Nothing else I offer asks this much, of you or of me, which is why I take only a few people at a time. When you are in your eight weeks, you have my full attention for all of them.</p>
           <a href="about" class="btn btn--ghost">More about me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Employer -->
+  <section class="section q-boss" id="employer">
+    <div class="container">
+      <div class="q-boss__in fade-in">
+        <h2>Your employer may cover this.</h2>
+        <div>
+          <p>Many companies have learning and development budgets that go unused every year. An eight-week coaching program usually qualifies under leadership development or personal effectiveness.</p>
+          <p>I provide invoices and session documentation. It is worth one email to your manager.</p>
         </div>
       </div>
     </div>
@@ -416,23 +477,21 @@
         <div>
           <h2>What you get</h2>
           <ul class="q-gets">
-            <li><b>Eight sessions with me, one to one</b>60 minutes each, on Zoom, in English, Spanish or Russian.</li>
-            <li><b>Breath practices</b>About five minutes each, recorded so you can come back to them.</li>
-            <li><b>The Self Journal</b>It comes with the program.</li>
-            <li><b>My Practice</b>Your own private page. It stays open to you after week eight.</li>
-            <li><b>Me, between sessions</b>When something lands mid-week, you write and I answer.</li>
+            <li><b>Eight sessions with me, one to one</b>An hour a week that is only about you. We meet the part behind the pattern and hear it out, so you can choose something new. On Zoom, in English, Spanish or Russian.</li>
+            <li><b>Weekly practices to reset your habits</b>A new practice every week, with a morning meditation and gratitude to start the day. About fifteen minutes. This is where the change gets its repetitions.</li>
+            <li><b>The Self Journal</b>Writing by hand helps you hear what is going on inside. After eight weeks you can read back what shifted. It comes with the program, ready to print.</li>
+            <li><b>My Practice</b>Your own private page, so your practice is one tap away when you need it. It stays open to you after week eight.</li>
+            <li><b>Me, between sessions</b>You don't have to wait a week when something lands. You write and I answer.</li>
+            <li><b>Accountability that means something</b>I know what you committed to, and I ask how it went. Eight weeks of someone expecting you changes what you follow through on.</li>
           </ul>
         </div>
         <div class="q-price">
           <div class="q-price__n">$1,250</div>
           <p>Eight weeks, everything on this page included. Payment plans available. Prices are in USD. Euro pricing on request.</p>
+          <p class="q-perk"><a class="q-link" href="#employer">Your employer may cover this</a></p>
           <a data-umami-event="checkout" data-umami-event-package="88572" href="https://app.paperbell.com/checkout/packages/88572" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Start the Quest</a>
           <p><a class="q-link" data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer">Or book a free call first</a></p>
         </div>
-      </div>
-      <div class="q-boss fade-in">
-        <h3>Your employer may cover this.</h3>
-        <p>Many companies have learning and development budgets that go unused every year. An eight-week coaching program usually qualifies under leadership development or personal effectiveness. I provide invoices and session documentation. It is worth one email to your manager.</p>
       </div>
     </div>
   </section>
