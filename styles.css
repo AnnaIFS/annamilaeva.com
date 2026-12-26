@@ -2814,3 +2814,15 @@ p {
   .nav__links { gap: 20px; }
   .nav__lang { gap: 6px; margin-left: 10px; padding-left: 10px; font-size: 0.78rem; }
 }
+
+/* Client login: the way to a client own page. It stands over the languages, so the menu keeps its width */
+@media (min-width: 769px) {
+  .nav__side { display: flex; flex-direction: column; align-items: flex-end; gap: 7px; margin-left: 18px; }
+  .nav__side .nav__lang { margin-left: 0; padding-left: 0; border-left: 0; }
+  .nav__login { padding: 6px 16px; border: 1px solid var(--accent); border-radius: 999px; font-size: 0.85rem; line-height: 1.25; color: var(--accent); white-space: nowrap; transition: color 0.25s ease, background 0.25s ease; }
+  .nav__login:hover, .nav__login:focus-visible { background: var(--accent); color: #fff; }
+}
+@media (max-width: 768px) {
+  .nav__side { display: contents; }
+  .nav__login { display: none; }
+}
