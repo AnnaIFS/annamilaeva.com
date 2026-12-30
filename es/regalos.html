@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap">
-  <link rel="stylesheet" href="/styles.css?v=52">
+  <link rel="stylesheet" href="/styles.css?v=53">
   <style>
     .kit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px;text-align:left}
     .kit{display:flex;flex-direction:column;gap:10px;margin:0}
@@ -96,7 +96,10 @@
         <a href="/es/contacto">Contacto</a>
       </div>
       <div class="nav__side">
-      <a data-umami-event="client-login" href="https://practice.annamilaeva.com" class="nav__login">Acceso clientes</a>
+      <div class="nav__pair">
+        <a data-umami-event="book-prices" data-umami-event-place="menu" href="#sessions" class="nav__book">Reservar</a>
+        <a data-umami-event="client-login" href="https://practice.annamilaeva.com" class="nav__login">Acceso clientes</a>
+      </div>
       <div class="nav__lang" aria-label="Idioma">
         <a href="/gifts" lang="en" hreflang="en">English</a>
         <span class="nav__lang-sep">|</span>
@@ -184,7 +187,7 @@
   </section>
 
   <!-- Sesiones de coaching IFS -->
-  <section class="section" style="padding-top: 24px;">
+  <section id="sessions" class="section" style="padding-top: 24px;">
     <div class="container text-center">
       <p class="fade-in" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 3px; color: var(--accent); margin-bottom: 12px;">Regala una experiencia</p>
       <h2 class="fade-in">Sesiones de coaching IFS</h2>

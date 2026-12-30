@@ -35,7 +35,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600&amp;display=swap">
-  <link rel="stylesheet" href="/styles.css?v=52">
+  <link rel="stylesheet" href="/styles.css?v=53">
   <style>
     /* Composite cards: flip on desktop hover/click, crossfade on touch.
        Grid stacking sizes the card to the taller face so nothing clips. */
@@ -238,7 +238,10 @@
         <a href="/ru/contact">Контакт</a>
       </div>
       <div class="nav__side">
-      <a data-umami-event="client-login" href="https://practice.annamilaeva.com" class="nav__login">Вход для клиентов</a>
+      <div class="nav__pair">
+        <a data-umami-event="book-prices" data-umami-event-place="menu" href="/ru/coaching#pricing" class="nav__book">Записаться</a>
+        <a data-umami-event="client-login" href="https://practice.annamilaeva.com" class="nav__login">Вход для клиентов</a>
+      </div>
       <div class="nav__lang" aria-label="Язык">
         <a href="/" lang="en" hreflang="en">English</a>
         <span class="nav__lang-sep">|</span>

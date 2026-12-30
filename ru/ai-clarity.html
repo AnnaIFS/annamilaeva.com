@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600&amp;display=swap">
-  <link rel="stylesheet" href="/styles.css?v=52">
+  <link rel="stylesheet" href="/styles.css?v=53">
   <style>
     /* Two circles, one mark. On the outer card the ring breathes and sends a
        ring outward; on the inner card the core does, half a cycle later, so
@@ -125,7 +125,10 @@
         <a href="/ru/contact">Контакт</a>
       </div>
       <div class="nav__side">
-      <a data-umami-event="client-login" href="https://practice.annamilaeva.com" class="nav__login">Вход для клиентов</a>
+      <div class="nav__pair">
+        <a data-umami-event="book-prices" data-umami-event-place="menu" href="#pricing" class="nav__book">Записаться</a>
+        <a data-umami-event="client-login" href="https://practice.annamilaeva.com" class="nav__login">Вход для клиентов</a>
+      </div>
       <div class="nav__lang" aria-label="Язык">
         <a href="/ai-clarity" lang="en" hreflang="en">English</a>
         <span class="nav__lang-sep">|</span>
@@ -185,7 +188,10 @@
         <h1>ИИ приведёт вас туда, куда вы его направите. Сначала давайте разберёмся, куда вы идёте.</h1>
         <hr class="line-accent line-accent--center" style="width: 60px; height: 3px;">
         <p class="hero__sub">Когда меняется работа или жизнь, ИИ может взять на себя многое. Но если вы сами не понимаете, чего хотите, дел просто становится больше. Я работаю со специалистами, которые хотят пользоваться им по-настоящему: настроить всё просто, выработать привычки, которые приживутся, и понять внутреннее сопротивление, которое мешает.</p>
-        <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Записаться на бесплатную встречу-знакомство</a>
+        <div class="hero__buttons" style="justify-content: center;">
+          <a data-umami-event="book-prices" data-umami-event-place="ai-top" href="#pricing" class="btn btn--primary">Записаться на сессию</a>
+          <a data-umami-event="book-call" data-umami-event-place="ai-top" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Записаться на бесплатную встречу-знакомство</a>
+        </div>
       </div>
     </div>
   </section>
@@ -333,7 +339,7 @@
   </section>
 
   <!-- Pricing -->
-  <section class="section" style="background: #fff;">
+  <section id="pricing" class="section" style="background: #fff;">
     <div class="container text-center">
       <h2 class="fade-in">Цены</h2>
       <hr class="line-accent line-accent--center">

@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600&amp;display=swap">
-  <link rel="stylesheet" href="/styles.css?v=52">
+  <link rel="stylesheet" href="/styles.css?v=53">
   <style>
     /* Self-Quest page, Dec 2026. Everything here starts with q- so nothing else on the site changes */
     .q-hero { padding: 124px 0 0; text-align: center; overflow: hidden;
@@ -43,6 +43,7 @@
     .q-kicker { display: block; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #A94A22; margin-bottom: 14px; }
     .q-hero .q-tag { font-family: var(--font-heading); font-size: clamp(1.35rem, 2.6vw, 1.8rem); color: #3D2518; margin: 0 auto 16px; }
     .q-hero .q-sub { max-width: 660px; margin: 0 auto 28px; font-size: 1.1rem; text-wrap: balance; color: #3D2518; }
+    .q-hero .q-more { margin: 18px auto 0; }
     .q-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
     .q-hero .btn--outline { background: #FFFCF6; color: #A94A22; border-color: #A94A22; }
     .q-hero .btn--outline:hover { background: #A94A22; color: #fff; }
@@ -299,7 +300,10 @@
         <a href="/ru/contact">Контакт</a>
       </div>
       <div class="nav__side">
-      <a data-umami-event="client-login" href="https://practice.annamilaeva.com" class="nav__login">Вход для клиентов</a>
+      <div class="nav__pair">
+        <a data-umami-event="book-prices" data-umami-event-place="menu" href="#price" class="nav__book">Записаться</a>
+        <a data-umami-event="client-login" href="https://practice.annamilaeva.com" class="nav__login">Вход для клиентов</a>
+      </div>
       <div class="nav__lang" aria-label="Язык">
         <a href="/self-quest" lang="en" hreflang="en">English</a>
         <span class="nav__lang-sep">|</span>
@@ -359,9 +363,10 @@
       <p class="q-tag">Восемь недель. С полным погружением.</p>
       <p class="q-sub">Познакомьтесь с частями, которые управляют вашими привычками, и каждый день понемногу пробуйте действовать иначе. Я рядом все восемь недель.</p>
       <div class="q-btns">
-        <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Записаться на бесплатную встречу-знакомство</a>
-        <a href="#price" class="btn btn--outline">Что входит в программу</a>
+        <a data-umami-event="checkout" data-umami-event-package="88572" data-umami-event-place="self-quest-top" href="https://practice.annamilaeva.com/#buy=self-quest" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Записаться на Self-Quest</a>
+        <a data-umami-event="book-call" href="https://calendly.com/annamilaeva/discovery-call-with-anna" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Записаться на бесплатную встречу-знакомство</a>
       </div>
+      <p class="q-more"><a class="q-link" href="#price">Что входит в программу</a></p>
     </div>
     <picture class="q-scene" style="display: block;">
       <source media="(max-width: 768px)" srcset="/quest-scene-phone.webp" width="1000" height="701">

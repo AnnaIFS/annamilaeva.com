@@ -2826,3 +2826,17 @@ p {
   .nav__side { display: contents; }
   .nav__login { display: none; }
 }
+
+/* Book: one press away on every page, at any point of the page. It leads to the prices of the page, or of coaching */
+.nav__book { background: var(--accent); color: #fff; border: 1px solid var(--accent); border-radius: 999px; font-weight: 500; line-height: 1.25; white-space: nowrap; transition: background 0.25s ease; }
+.nav__book:hover, .nav__book:focus-visible { background: var(--accent-hover); color: #fff; }
+#pricing, #sessions, #packages, #current-cohort { scroll-margin-top: 40px; }
+@media (min-width: 769px) {
+  .nav__pair { display: flex; align-items: center; gap: 8px; }
+  .nav__book { padding: 6px 16px; font-size: 0.85rem; }
+}
+@media (max-width: 768px) {
+  .nav__pair { display: contents; }
+  .nav__book { order: 2; flex: none; padding: 11px 18px; font-size: 16px; }
+  .nav__book-more { display: none; }
+}
