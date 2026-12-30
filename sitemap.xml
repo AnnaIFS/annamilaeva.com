@@ -344,4 +344,31 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://annamilaeva.com/ru/privacy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://annamilaeva.com/privacy"/>
   </url>
+  <url>
+    <loc>https://annamilaeva.com/gifts</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://annamilaeva.com/gifts"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://annamilaeva.com/es/regalos"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://annamilaeva.com/ru/gifts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://annamilaeva.com/gifts"/>
+  </url>
+  <url>
+    <loc>https://annamilaeva.com/es/regalos</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://annamilaeva.com/gifts"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://annamilaeva.com/es/regalos"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://annamilaeva.com/ru/gifts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://annamilaeva.com/gifts"/>
+  </url>
+  <url>
+    <loc>https://annamilaeva.com/ru/gifts</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://annamilaeva.com/gifts"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://annamilaeva.com/es/regalos"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://annamilaeva.com/ru/gifts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://annamilaeva.com/gifts"/>
+  </url>
 </urlset>
